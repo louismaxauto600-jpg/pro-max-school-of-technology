@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <html lang="ht">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
@@ -11,1124 +12,31 @@
 
 <link rel="icon" type="image/png" href="pro-max-school-of-technology.png">
 
-<style>
+<link rel="stylesheet" href="style.css">
 
-/* =========================================
-   PRO-MAX SCHOOL OF TECHNOLOGY
-   BSS1815 PRO-MAX DMP
-   ORANGE APRICOT & BLACK FADE ONLY
-========================================= */
+<script src="javascript.js" defer></script>
 
-:root{
-  --orange:#ff8c00;
-  --apricot:#ffb347;
-  --light-orange:#ffca91;
-  --dark-orange:#a54b00;
-  --black:#000000;
-  --background:#080808;
-  --panel:#101010;
-  --border:#6b350d;
-  --shadow:rgba(255,140,0,.20);
-}
-
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-}
-
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:150px;
-}
-
-body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:
-    radial-gradient(ellipse at top,#251204 0%,#080808 35%,#000000 80%);
-  color:var(--apricot);
-  line-height:1.65;
-  overflow-x:hidden;
-  min-height:100vh;
-}
-
-button,input,select,textarea{
-  font:inherit;
-}
-
-button,a{
-  -webkit-tap-highlight-color:transparent;
-}
-
-button{
-  cursor:pointer;
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-img{
-  max-width:100%;
-  display:block;
-}
-
-button:focus-visible,
-a:focus-visible{
-  outline:2px solid var(--apricot);
-  outline-offset:5px;
-}
-
-::selection{
-  color:#000;
-  background:var(--orange);
-}
-
-.container{
-  width:min(1400px,94%);
-  margin:auto;
-}
-
-/* TOP BAR */
-
-.topbar{
-  background:#000;
-  border-bottom:1px solid var(--border);
-  padding:10px 0;
-}
-
-.topbar-inner{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:10px;
-}
-
-.topbar-text{
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:2px;
-  color:var(--orange);
-}
-
-.language-switcher{
-  display:flex;
-  gap:6px;
-}
-
-.lang-btn{
-  background:#080808;
-  border:1px solid var(--border);
-  border-radius:5px;
-  color:var(--apricot);
-  padding:5px 12px;
-  font-size:11px;
-  font-weight:900;
-  transition:.25s;
-}
-
-.lang-btn:hover,
-.lang-btn.active{
-  background:linear-gradient(
-    135deg,var(--apricot),var(--orange)
-  );
-  color:#000;
-  border-color:var(--orange);
-}
-
-/* HEADER */
-
-.header{
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:rgba(5,5,5,.97);
-  border-bottom:1px solid var(--border);
-  box-shadow:0 8px 35px rgba(0,0,0,.7);
-}
-
-.header-inner{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:25px;
-  min-height:100px;
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:14px;
-  flex-shrink:0;
-}
-
-.brand img{
-  width:78px;
-  height:78px;
-  object-fit:contain;
-  border-radius:14px;
-}
-
-.brand-name{
-  font-size:22px;
-  line-height:1.1;
-  font-weight:900;
-  color:var(--orange);
-  letter-spacing:1px;
-}
-
-.brand-subtitle{
-  font-size:10px;
-  color:var(--apricot);
-  letter-spacing:1.5px;
-  font-weight:900;
-  margin-top:5px;
-}
-
-.nav{
-  display:flex;
-  align-items:center;
-  justify-content:flex-end;
-  flex-wrap:wrap;
-  gap:20px;
-}
-
-.nav a{
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:.7px;
-  transition:.25s;
-}
-
-.nav a:hover{
-  color:var(--orange);
-}
-
-.menu-toggle{
-  display:none;
-  background:#000;
-  color:var(--orange);
-  border:1px solid var(--border);
-  border-radius:8px;
-  font-size:24px;
-  width:44px;
-  height:44px;
-}
-
-/* BUTTONS */
-
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  gap:8px;
-  padding:14px 23px;
-  border-radius:7px;
-  border:1px solid var(--orange);
-  font-size:12px;
-  font-weight:900;
-  letter-spacing:1px;
-  transition:.3s;
-}
-
-.btn-primary{
-  color:#000;
-  background:linear-gradient(
-    135deg,var(--light-orange),var(--orange)
-  );
-  box-shadow:0 5px 25px var(--shadow);
-}
-
-.btn-outline{
-  color:var(--apricot);
-  background:#080808;
-}
-
-.btn:hover{
-  transform:translateY(-3px);
-  box-shadow:0 8px 30px var(--shadow);
-}
-
-.btn-small{
-  padding:11px 15px;
-  font-size:11px;
-}
-
-/* HERO */
-
-.hero{
-  position:relative;
-  isolation:isolate;
-  min-height:650px;
-  display:flex;
-  align-items:center;
-  padding:80px 0;
-  overflow:hidden;
-  border-bottom:1px solid var(--border);
-}
-
-.hero::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:-2;
-  background:
-    linear-gradient(
-      rgba(255,140,0,.045) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      90deg,
-      rgba(255,140,0,.045) 1px,
-      transparent 1px
-    );
-  background-size:45px 45px;
-  mask-image:linear-gradient(
-    to bottom,#000,transparent
-  );
-}
-
-.hero::after{
-  content:"";
-  position:absolute;
-  width:600px;
-  height:600px;
-  right:-100px;
-  top:0;
-  z-index:-1;
-  background:radial-gradient(
-    circle,
-    rgba(255,140,0,.14),
-    transparent 65%
-  );
-}
-
-.hero-grid{
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  align-items:center;
-  gap:50px;
-}
-
-.eyebrow{
-  display:inline-block;
-  border:1px solid var(--border);
-  background:#120900;
-  color:var(--orange);
-  border-radius:50px;
-  padding:8px 17px;
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:2px;
-  margin-bottom:22px;
-}
-
-.hero h1{
-  font-size:clamp(44px,6vw,88px);
-  line-height:1.02;
-  letter-spacing:-2px;
-  font-weight:900;
-  color:var(--orange);
-}
-
-.hero h1 span{
-  display:block;
-  color:var(--apricot);
-  font-size:.52em;
-  letter-spacing:2px;
-  margin-top:10px;
-}
-
-.hero-tagline{
-  color:var(--orange);
-  font-size:clamp(12px,1.6vw,17px);
-  font-weight:900;
-  letter-spacing:2px;
-  margin:25px 0 16px;
-}
-
-.hero-description{
-  color:var(--light-orange);
-  max-width:650px;
-  font-size:16px;
-}
-
-.hero-buttons{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:30px;
-}
-
-.hero-visual{
-  position:relative;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  min-width:0;
-}
-
-.hero-logo{
-  width:min(100%,530px);
-  border-radius:22px;
-  filter:drop-shadow(
-    0 0 30px rgba(255,140,0,.26)
-  );
-  animation:logoFloat 6s ease-in-out infinite;
-}
-
-@keyframes logoFloat{
-  0%,100%{
-    transform:translateY(0);
-  }
-  50%{
-    transform:translateY(-10px);
-  }
-}
-
-/* STATS */
-
-.stats{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  background:linear-gradient(
-    135deg,#1c0e03,#050505
-  );
-  border:1px solid var(--border);
-  border-radius:14px;
-  margin:28px auto;
-  overflow:hidden;
-}
-
-.stat{
-  text-align:center;
-  padding:25px 12px;
-  border-right:1px solid var(--border);
-}
-
-.stat:last-child{
-  border-right:0;
-}
-
-.stat-number{
-  display:block;
-  font-size:38px;
-  font-weight:900;
-  color:var(--orange);
-  line-height:1.2;
-}
-
-.stat-label{
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:1.5px;
-}
-
-/* SECTIONS */
-
-.section{
-  padding:90px 0;
-}
-
-.section-dark{
-  background:linear-gradient(
-    145deg,#100800,#050505 65%
-  );
-  border-top:1px solid var(--border);
-  border-bottom:1px solid var(--border);
-}
-
-.section-heading{
-  max-width:850px;
-  margin:0 auto 45px;
-  text-align:center;
-}
-
-.section-label{
-  display:block;
-  color:var(--orange);
-  font-size:11px;
-  font-weight:900;
-  letter-spacing:4px;
-  margin-bottom:10px;
-}
-
-.section-heading h2{
-  font-size:clamp(30px,4vw,50px);
-  line-height:1.2;
-  font-weight:900;
-  color:var(--apricot);
-  margin-bottom:15px;
-}
-
-.section-heading p{
-  color:var(--light-orange);
-  font-size:15px;
-}
-
-.heading-line{
-  width:100px;
-  height:3px;
-  background:linear-gradient(
-    90deg,transparent,var(--orange),transparent
-  );
-  margin:20px auto;
-}
-
-/* ABOUT */
-
-.about-grid{
-  display:grid;
-  grid-template-columns:1.2fr .8fr;
-  align-items:center;
-  gap:35px;
-}
-
-.about-card{
-  background:linear-gradient(
-    145deg,#170b02,#080808
-  );
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:35px;
-}
-
-.about-card h3{
-  color:var(--orange);
-  font-size:25px;
-  margin-bottom:15px;
-}
-
-.about-card p{
-  margin-bottom:15px;
-}
-
-.vision{
-  display:grid;
-  gap:14px;
-}
-
-.vision-item{
-  padding:20px;
-  border-left:3px solid var(--orange);
-  background:#0b0b0b;
-  border-radius:0 9px 9px 0;
-}
-
-.vision-item strong{
-  color:var(--orange);
-  display:block;
-  margin-bottom:5px;
-}
-
-/* PROGRAMS */
-
-.programs-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:20px;
-}
-
-.program-card{
-  position:relative;
-  display:flex;
-  flex-direction:column;
-  overflow:hidden;
-  min-width:0;
-  background:linear-gradient(
-    150deg,#190c03,#080808 75%
-  );
-  border:1px solid var(--border);
-  border-radius:13px;
-  padding:25px;
-  transition:.35s;
-}
-
-.program-card::before{
-  content:"";
-  position:absolute;
-  height:3px;
-  top:0;
-  left:0;
-  right:0;
-  background:linear-gradient(
-    90deg,transparent,var(--orange),transparent
-  );
-}
-
-.program-card:hover{
-  transform:translateY(-7px);
-  border-color:var(--orange);
-  box-shadow:0 10px 35px var(--shadow);
-}
-
-.program-top{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:22px;
-}
-
-.program-icon,
-.center-icon{
-  width:58px;
-  height:58px;
-  display:grid;
-  place-items:center;
-  background:#1e0f03;
-  border:1px solid var(--border);
-  border-radius:12px;
-  color:var(--orange);
-}
-
-.program-icon svg,
-.center-icon svg{
-  width:31px;
-  height:31px;
-}
-
-.program-number{
-  font-size:28px;
-  font-weight:900;
-  color:#b85d18;
-}
-
-.program-card h3{
-  font-size:19px;
-  line-height:1.3;
-  color:var(--orange);
-  margin-bottom:13px;
-}
-
-.program-card p{
-  font-size:14px;
-  color:var(--light-orange);
-  margin-bottom:20px;
-  flex:1;
-}
-
-.program-card .btn{
-  width:100%;
-}
-
-/* DIGITAL CENTERS */
-
-.centers-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-
-.center-card{
-  display:flex;
-  flex-direction:column;
-  align-items:flex-start;
-  background:linear-gradient(
-    135deg,#170c03,#080808
-  );
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:25px;
-  transition:.3s;
-}
-
-.center-card:hover{
-  border-color:var(--orange);
-  transform:translateY(-4px);
-}
-
-.center-icon{
-  margin-bottom:17px;
-}
-
-.center-card h3{
-  font-size:20px;
-  color:var(--orange);
-  margin-bottom:10px;
-}
-
-.center-card p{
-  font-size:14px;
-  margin-bottom:20px;
-  flex:1;
-}
-
-/* AI CENTER */
-
-.ai-panel{
-  position:relative;
-  isolation:isolate;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:40px;
-  background:
-    radial-gradient(
-      ellipse at right,#3b1c03,transparent 60%
-    ),
-    linear-gradient(145deg,#120900,#000);
-  border:1px solid var(--orange);
-  border-radius:20px;
-  padding:45px;
-  box-shadow:0 0 50px rgba(255,140,0,.10);
-}
-
-.ai-panel h2{
-  color:var(--orange);
-  font-size:clamp(28px,4vw,48px);
-  line-height:1.1;
-  margin-bottom:20px;
-}
-
-.ai-panel p{
-  color:var(--light-orange);
-  margin-bottom:22px;
-}
-
-.ai-features{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
-  margin-bottom:25px;
-}
-
-.ai-feature{
-  background:#0c0702;
-  border:1px solid var(--border);
-  border-radius:6px;
-  padding:12px;
-  font-size:12px;
-  font-weight:900;
-}
-
-.ai-visual{
-  min-height:330px;
-  display:grid;
-  place-items:center;
-  position:relative;
-}
-
-.ai-core{
-  position:relative;
-  z-index:2;
-  display:grid;
-  place-items:center;
-  width:145px;
-  height:145px;
-  border:3px solid var(--orange);
-  border-radius:25px;
-  color:var(--orange);
-  background:linear-gradient(
-    145deg,#401e03,#050505
-  );
-  font-size:65px;
-  font-weight:900;
-  box-shadow:
-    0 0 35px var(--shadow),
-    inset 0 0 30px var(--shadow);
-}
-
-.ai-ring{
-  position:absolute;
-  width:240px;
-  height:240px;
-  border:2px dashed var(--orange);
-  border-radius:50%;
-  opacity:.65;
-  animation:rotate 18s linear infinite;
-}
-
-.ai-ring.outer{
-  width:310px;
-  height:310px;
-  border:1px solid var(--dark-orange);
-  animation-direction:reverse;
-  animation-duration:25s;
-}
-
-@keyframes rotate{
-  to{
-    transform:rotate(360deg);
-  }
-}
-
-/* ADMISSIONS */
-
-.admission-panel{
-  text-align:center;
-  padding:50px 25px;
-  background:linear-gradient(
-    135deg,#1f0f02,#050505
-  );
-  border:1px solid var(--border);
-  border-radius:18px;
-}
-
-.admission-panel h2{
-  font-size:clamp(28px,4vw,45px);
-  color:var(--orange);
-  margin-bottom:15px;
-}
-
-.admission-panel p{
-  max-width:750px;
-  margin:0 auto 25px;
-  color:var(--light-orange);
-}
-
-.admission-actions{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:12px;
-}
-
-/* MANIFESTO */
-
-.manifesto{
-  padding:65px 20px;
-  text-align:center;
-  border-top:1px solid var(--border);
-  border-bottom:1px solid var(--border);
-  background:radial-gradient(
-    ellipse at center,#2a1302,#000 70%
-  );
-}
-
-.manifesto h2{
-  font-size:clamp(30px,5vw,65px);
-  color:var(--orange);
-  font-weight:900;
-  letter-spacing:2px;
-  line-height:1.2;
-  text-shadow:0 0 25px var(--shadow);
-}
-
-.manifesto p{
-  font-weight:900;
-  letter-spacing:3px;
-  margin-top:15px;
-}
-
-/* FOOTER */
-
-.footer{
-  background:#000;
-  padding:45px 0 20px;
-}
-
-.footer-grid{
-  display:grid;
-  grid-template-columns:1.4fr 1fr 1fr;
-  gap:35px;
-}
-
-.footer-logo{
-  width:125px;
-  border-radius:12px;
-  margin-bottom:15px;
-}
-
-.footer h3{
-  font-size:16px;
-  color:var(--orange);
-  margin-bottom:15px;
-}
-
-.footer p,
-.footer a{
-  font-size:13px;
-}
-
-.footer-links{
-  display:flex;
-  flex-direction:column;
-  gap:9px;
-  align-items:flex-start;
-}
-
-.footer a:hover{
-  color:var(--orange);
-}
-
-.copyright{
-  text-align:center;
-  border-top:1px solid var(--border);
-  margin-top:35px;
-  padding-top:20px;
-  font-size:11px;
-}
-
-/* MODAL */
-
-dialog{
-  position:fixed;
-  inset:0;
-  margin:auto;
-  width:min(650px,92vw);
-  max-height:85vh;
-  overflow-y:auto;
-  background:linear-gradient(
-    150deg,#1b0e03,#080808
-  );
-  color:var(--apricot);
-  border:1px solid var(--orange);
-  border-radius:15px;
-  padding:30px;
-  box-shadow:0 0 60px var(--shadow);
-}
-
-dialog::backdrop{
-  background:rgba(0,0,0,.88);
-}
-
-.modal-close{
-  display:block;
-  margin-left:auto;
-  background:#000;
-  border:1px solid var(--border);
-  color:var(--orange);
-  width:35px;
-  height:35px;
-  border-radius:7px;
-  font-size:21px;
-}
-
-dialog h2{
-  color:var(--orange);
-  font-size:28px;
-  margin:12px 0 15px;
-}
-
-.modal-content{
-  font-size:15px;
-  color:var(--light-orange);
-}
-
-.modal-content ul{
-  margin:20px 0;
-  padding-left:25px;
-}
-
-.modal-content li{
-  margin-bottom:10px;
-}
-
-.modal-action{
-  margin-top:20px;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:1200px){
-
-  .programs-grid{
-    grid-template-columns:repeat(3,1fr);
-  }
-
-  .menu-toggle{
-    display:block;
-  }
-
-  .nav{
-    display:none;
-    position:absolute;
-    left:0;
-    top:100%;
-    width:100%;
-    padding:20px 5%;
-    background:#080808;
-    border-bottom:1px solid var(--border);
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-  }
-
-  .nav.open{
-    display:flex;
-    max-height:70vh;
-    overflow-y:auto;
-  }
-
-  .nav a{
-    padding:13px 0;
-    border-bottom:1px solid var(--border);
-  }
-
-}
-
-@media(max-width:900px){
-
-  .hero-grid,
-  .about-grid,
-  .ai-panel{
-    grid-template-columns:1fr;
-  }
-
-  .hero{
-    min-height:auto;
-    padding:55px 0;
-  }
-
-  .hero-content{
-    text-align:center;
-  }
-
-  .hero-description{
-    margin:auto;
-  }
-
-  .hero-buttons{
-    justify-content:center;
-  }
-
-  .hero-logo{
-    max-width:390px;
-  }
-
-  .programs-grid,
-  .centers-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .footer-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
-}
-
-@media(max-width:550px){
-
-  .topbar-inner{
-    justify-content:center;
-  }
-
-  .topbar-text{
-    text-align:center;
-    font-size:9px;
-    letter-spacing:1px;
-  }
-
-  .header-inner{
-    min-height:80px;
-  }
-
-  .brand img{
-    width:58px;
-    height:58px;
-  }
-
-  .brand{
-    gap:8px;
-  }
-
-  .brand-name{
-    font-size:18px;
-  }
-
-  .brand-subtitle{
-    font-size:8px;
-    letter-spacing:1px;
-  }
-
-  .hero h1{
-    font-size:54px;
-  }
-
-  .hero h1 span{
-    font-size:24px;
-  }
-
-  .programs-grid,
-  .centers-grid,
-  .footer-grid{
-    grid-template-columns:1fr;
-  }
-
-  .stats{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .stat{
-    border-bottom:1px solid var(--border);
-  }
-
-  .stat:nth-child(2){
-    border-right:0;
-  }
-
-  .stat:nth-child(3),
-  .stat:nth-child(4){
-    border-bottom:0;
-  }
-
-  .section{
-    padding:55px 0;
-  }
-
-  .ai-panel,
-  .about-card{
-    padding:25px;
-  }
-
-  .ai-ring.outer{
-    width:240px;
-    height:240px;
-  }
-
-  .ai-ring{
-    width:190px;
-    height:190px;
-  }
-
-  .ai-core{
-    width:115px;
-    height:115px;
-    font-size:50px;
-  }
-
-  .hero-buttons .btn{
-    width:100%;
-  }
-
-}
-
-@media(prefers-reduced-motion:reduce){
-
-  html{
-    scroll-behavior:auto;
-  }
-
-  *,
-  *::before,
-  *::after{
-    animation:none!important;
-    transition:none!important;
-  }
-
-}
-
-</style>
 </head>
 
 <body>
 
+<!-- =====================================
+     PRO-MAX SCHOOL OF TECHNOLOGY
+     PRO-MAX ACADÉMIE
+     BSS1815 PRO-MAX DMP
+====================================== -->
+
 <!-- TOP BAR -->
 
 <div class="topbar">
+
   <div class="container topbar-inner">
 
     <div class="topbar-text">
-      BSS1815 PRO-MAX DMP |
-      PRO-MAX ACADÉMIE
+      BSS1815 PRO-MAX DMP | PRO-MAX ACADÉMIE
     </div>
 
-    <div class="language-switcher"
-         aria-label="Language">
+    <div class="language-switcher" aria-label="Language">
 
       <button type="button"
               class="lang-btn active"
@@ -1159,7 +67,9 @@ dialog h2{
       </button>
 
     </div>
+
   </div>
+
 </div>
 
 <!-- HEADER -->
@@ -1176,6 +86,7 @@ dialog h2{
            height="78">
 
       <div>
+
         <div class="brand-name">
           PRO-MAX
         </div>
@@ -1183,6 +94,7 @@ dialog h2{
         <div class="brand-subtitle">
           SCHOOL OF TECHNOLOGY
         </div>
+
       </div>
 
     </a>
@@ -1193,17 +105,36 @@ dialog h2{
             aria-label="Menu"
             aria-controls="navigation"
             aria-expanded="false">
+
       &#9776;
+
     </button>
 
     <nav class="nav" id="navigation">
 
-      <a href="#home" data-i18n="home">AKÈY</a>
-      <a href="#about" data-i18n="about">LEKÒL LA</a>
-      <a href="#programs" data-i18n="programs">PWOGRAM</a>
-      <a href="#centers" data-i18n="centers">SANT DIJITAL</a>
-      <a href="#ai-center">AI CENTER</a>
-      <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
+      <a href="#home" data-i18n="home">
+        AKÈY
+      </a>
+
+      <a href="#about" data-i18n="about">
+        LEKÒL LA
+      </a>
+
+      <a href="#programs" data-i18n="programs">
+        PWOGRAM
+      </a>
+
+      <a href="#centers" data-i18n="centers">
+        SANT DIJITAL
+      </a>
+
+      <a href="#ai-center">
+        AI CENTER
+      </a>
+
+      <a href="#admissions" data-i18n="admission">
+        ENSKRIPSYON
+      </a>
 
     </nav>
 
@@ -1222,23 +153,32 @@ dialog h2{
     <div class="hero-content">
 
       <div class="eyebrow" data-i18n="heroBadge">
+
         LEKÒL ENFÒMATIK 100% ANLIY
+
       </div>
 
       <h1>
+
         PRO-MAX
+
         <span>SCHOOL OF TECHNOLOGY</span>
+
       </h1>
 
       <div class="hero-tagline" data-i18n="tagline">
+
         ENFÒMATIK • INOVASYON • ENTÈLIJANS ATIFISYÈL
+
       </div>
 
       <p class="hero-description" data-i18n="heroDesc">
+
         Dekouvri yon nouvo jenerasyon edikasyon dijital.
         Devlope konpetans ou nan enfòmatik,
         teknoloji ak entèlijans atifisyèl
         avèk PRO-MAX ACADÉMIE.
+
       </p>
 
       <div class="hero-buttons">
@@ -1246,18 +186,24 @@ dialog h2{
         <a href="#programs"
            class="btn btn-primary"
            data-i18n="explore">
+
           DEKOUVRI PWOGRAM YO
+
         </a>
 
         <a href="#admissions"
            class="btn btn-outline"
            data-i18n="admission">
+
           ENSKRIPSYON
+
         </a>
 
         <a href="#centers"
            class="btn btn-outline">
+
           STUDENT PORTAL
+
         </a>
 
       </div>
@@ -1284,36 +230,64 @@ dialog h2{
 <div class="container stats">
 
   <div class="stat">
-    <span class="stat-number">08</span>
+
+    <span class="stat-number">
+      08
+    </span>
+
     <span class="stat-label" data-i18n="statPrograms">
+
       PWOGRAM FÒMASYON
+
     </span>
+
   </div>
 
   <div class="stat">
-    <span class="stat-number">04</span>
+
+    <span class="stat-number">
+      04
+    </span>
+
     <span class="stat-label" data-i18n="statLanguages">
+
       LANG SOU PLATFÒM NAN
+
     </span>
+
   </div>
 
   <div class="stat">
-    <span class="stat-number">100%</span>
+
+    <span class="stat-number">
+      100%
+    </span>
+
     <span class="stat-label" data-i18n="statOnline">
+
       FÒMASYON ANLIY
+
     </span>
+
   </div>
 
   <div class="stat">
-    <span class="stat-number">AI</span>
-    <span class="stat-label" data-i18n="statAI">
-      ASISTANS ENTÈLIJAN
+
+    <span class="stat-number">
+      AI
     </span>
+
+    <span class="stat-label" data-i18n="statAI">
+
+      ASISTANS ENTÈLIJAN
+
+    </span>
+
   </div>
 
 </div>
 
-<!-- ABOUT -->
+<!-- ABOUT SCHOOL -->
 
 <section class="section" id="about">
 
@@ -1322,17 +296,23 @@ dialog h2{
     <div class="section-heading">
 
       <span class="section-label">
+
         PRO-MAX ACADÉMIE
+
       </span>
 
       <h2 data-i18n="aboutTitle">
+
         Yon nouvo vizyon pou edikasyon
+
       </h2>
 
       <div class="heading-line"></div>
 
       <p data-i18n="aboutSubtitle">
+
         Fòmasyon dijital pou prepare jenerasyon demen an.
+
       </p>
 
     </div>
@@ -1341,25 +321,35 @@ dialog h2{
 
       <article class="about-card">
 
-        <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+        <h3>
+
+          PRO-MAX SCHOOL OF TECHNOLOGY
+
+        </h3>
 
         <p data-i18n="aboutText">
+
           Yon lekòl enfòmatik ki fèt pou bay tout moun
           opòtinite aprann teknoloji, soti nan nivo
           debitan rive nan konpetans avanse.
+
         </p>
 
         <p data-i18n="aboutText2">
+
           Lekòl la fè pati PRO-MAX ACADÉMIE,
           nan ekosistèm BSS1815 PRO-MAX DMP.
           Objektif li se mete edikasyon dijital
           ak inovasyon nan sèvis kominote a.
+
         </p>
 
         <a href="#programs"
            class="btn btn-primary"
            data-i18n="explore">
+
           DEKOUVRI PWOGRAM YO
+
         </a>
 
       </article>
@@ -1367,24 +357,51 @@ dialog h2{
       <div class="vision">
 
         <div class="vision-item">
-          <strong data-i18n="mission">MISYON NOU</strong>
+
+          <strong data-i18n="mission">
+
+            MISYON NOU
+
+          </strong>
+
           <span data-i18n="missionText">
+
             Rann konesans teknolojik aksesib pou tout moun.
+
           </span>
+
         </div>
 
         <div class="vision-item">
-          <strong data-i18n="vision">VIZYON NOU</strong>
+
+          <strong data-i18n="vision">
+
+            VIZYON NOU
+
+          </strong>
+
           <span data-i18n="visionText">
+
             Prepare pwofesyonèl pou ekonomi dijital demen an.
+
           </span>
+
         </div>
 
         <div class="vision-item">
-          <strong data-i18n="objective">OBJEKTIF NOU</strong>
+
+          <strong data-i18n="objective">
+
+            OBJEKTIF NOU
+
+          </strong>
+
           <span data-i18n="objectiveText">
+
             Konbine teyori, pratik, inovasyon ak AI.
+
           </span>
+
         </div>
 
       </div>
@@ -1395,7 +412,7 @@ dialog h2{
 
 </section>
 
-<!-- PROGRAMS -->
+<!-- EIGHT TRAINING PROGRAMS -->
 
 <section class="section section-dark" id="programs">
 
@@ -1404,21 +421,41 @@ dialog h2{
     <div class="section-heading">
 
       <span class="section-label">
+
         PRO-MAX TECHNOLOGY
+
       </span>
 
       <h2 data-i18n="programTitle">
+
         8 pwogram fòmasyon
+
       </h2>
 
       <div class="heading-line"></div>
 
       <p data-i18n="programSubtitle">
+
         Chwazi domèn ou vle aprann nan epi dekouvri
         kontni chak pwogram.
+
       </p>
 
     </div>
+
+    <!--
+      Eight training programs are rendered
+      automatically by javascript.js.
+
+      01 - Computer Fundamentals
+      02 - Office and Productivity
+      03 - Programming and Web
+      04 - Artificial Intelligence
+      05 - Cybersecurity
+      06 - Computer Maintenance
+      07 - Networking and Cloud
+      08 - Graphic Design and Multimedia
+    -->
 
     <div class="programs-grid" id="programsGrid"></div>
 
@@ -1435,21 +472,42 @@ dialog h2{
     <div class="section-heading">
 
       <span class="section-label">
+
         DIGITAL LEARNING ECOSYSTEM
+
       </span>
 
       <h2 data-i18n="centerTitle">
+
         Sant dijital lekòl la
+
       </h2>
 
       <div class="heading-line"></div>
 
       <p data-i18n="centerSubtitle">
+
         Dekouvri sèvis ak zouti edikatif
         ki prevwa pou akonpaye etidyan yo.
+
       </p>
 
     </div>
+
+    <!--
+      Nine digital centers are rendered
+      automatically by javascript.js.
+
+      01 - Registration Center
+      02 - Student Portal
+      03 - Student Dashboard
+      04 - Virtual Classroom
+      05 - Practical Lab
+      06 - Digital Library
+      07 - Exam Center
+      08 - Certificate Center
+      09 - Admin Dashboard
+    -->
 
     <div class="centers-grid" id="centersGrid"></div>
 
@@ -1457,7 +515,7 @@ dialog h2{
 
 </section>
 
-<!-- AI CENTER -->
+<!-- CENTRAL AI CENTER -->
 
 <section class="section section-dark" id="ai-center">
 
@@ -1468,33 +526,49 @@ dialog h2{
       <div>
 
         <span class="section-label">
+
           BSS1815 PRO-MAX DMP
+
         </span>
 
-        <h2>AI CENTER<br>PROF AVATAR</h2>
+        <h2>
+
+          AI CENTER<br>PROF AVATAR
+
+        </h2>
 
         <p data-i18n="aiDescription">
+
           Yon asistans edikatif entèlijan ki prevwa
           pou ede etidyan konprann leson,
           pratike enfòmatik ak devlope konpetans yo.
+
         </p>
 
         <div class="ai-features">
 
           <div class="ai-feature" data-i18n="ai1">
+
             ASISTANS AKADEMIK
+
           </div>
 
           <div class="ai-feature" data-i18n="ai2">
+
             KOREKSYON KÒD
+
           </div>
 
           <div class="ai-feature" data-i18n="ai3">
+
             EGZÈSIS PRATIK
+
           </div>
 
           <div class="ai-feature" data-i18n="ai4">
+
             ASISTANS PLIZYÈ LANG
+
           </div>
 
         </div>
@@ -1503,7 +577,9 @@ dialog h2{
            href="https://bss1815promaxdmp.com/ai-center.html"
            class="btn btn-primary"
            data-i18n="aiButton">
+
           AKSÈ AI CENTER SANTRAL
+
         </a>
 
       </div>
@@ -1511,8 +587,14 @@ dialog h2{
       <div class="ai-visual" aria-hidden="true">
 
         <div class="ai-ring outer"></div>
+
         <div class="ai-ring"></div>
-        <div class="ai-core">AI</div>
+
+        <div class="ai-core">
+
+          AI
+
+        </div>
 
       </div>
 
@@ -1522,7 +604,7 @@ dialog h2{
 
 </section>
 
-<!-- ADMISSIONS -->
+<!-- REGISTRATION CENTER -->
 
 <section class="section" id="admissions">
 
@@ -1531,16 +613,22 @@ dialog h2{
     <div class="admission-panel">
 
       <span class="section-label">
+
         REGISTRATION CENTER
+
       </span>
 
       <h2 data-i18n="admissionTitle">
+
         Prepare avni ou nan teknoloji
+
       </h2>
 
       <p data-i18n="admissionText">
+
         Dekouvri pwogram fòmasyon ou vle suiv la.
         Sant enskripsyon lekòl la an preparasyon.
+
       </p>
 
       <div class="admission-actions">
@@ -1548,12 +636,16 @@ dialog h2{
         <a href="#programs"
            class="btn btn-primary"
            data-i18n="chooseProgram">
+
           CHWAZI YON PWOGRAM
+
         </a>
 
         <a href="https://bss1815promaxdmp.com/"
            class="btn btn-outline">
+
           BSS1815 PRO-MAX DMP
+
         </a>
 
       </div>
@@ -1564,16 +656,20 @@ dialog h2{
 
 </section>
 
-<!-- MANIFESTO -->
+<!-- OFFICIAL MANIFESTO -->
 
 <section class="manifesto">
 
   <h2>
+
     DEVAN DEVAN NÈT
+
   </h2>
 
   <p>
+
     BATI POU JODI A, PARE POU DEMEN.
+
   </p>
 
 </section>
@@ -1597,30 +693,60 @@ dialog h2{
              width="125"
              height="125">
 
-        <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+        <h3>
+
+          PRO-MAX SCHOOL OF TECHNOLOGY
+
+        </h3>
 
         <p data-i18n="footerText">
+
           Yon lekòl PRO-MAX ACADÉMIE,
           entegre nan vizyon BSS1815 PRO-MAX DMP.
+
         </p>
 
       </div>
 
       <div>
 
-        <h3 data-i18n="quickLinks">LYEN RAPID</h3>
+        <h3 data-i18n="quickLinks">
+
+          LYEN RAPID
+
+        </h3>
 
         <div class="footer-links">
 
-          <a href="#home" data-i18n="home">AKÈY</a>
+          <a href="#home" data-i18n="home">
 
-          <a href="#about" data-i18n="about">LEKÒL LA</a>
+            AKÈY
 
-          <a href="#programs" data-i18n="programs">PWOGRAM</a>
+          </a>
 
-          <a href="#centers" data-i18n="centers">SANT DIJITAL</a>
+          <a href="#about" data-i18n="about">
 
-          <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
+            LEKÒL LA
+
+          </a>
+
+          <a href="#programs" data-i18n="programs">
+
+            PWOGRAM
+
+          </a>
+
+          <a href="#centers" data-i18n="centers">
+
+            SANT DIJITAL
+
+          </a>
+
+          <a href="#admissions" data-i18n="admission">
+
+            ENSKRIPSYON
+
+          </a>
 
         </div>
 
@@ -1628,19 +754,37 @@ dialog h2{
 
       <div>
 
-        <h3>PRO-MAX ACADÉMIE</h3>
+        <h3>
+
+          PRO-MAX ACADÉMIE
+
+        </h3>
 
         <div class="footer-links">
 
           <a href="https://bss1815promaxdmp.com/">
+
             BSS1815 PRO-MAX DMP
+
           </a>
 
-          <a href="#ai-center">AI CENTER</a>
+          <a href="#ai-center">
 
-          <a href="#centers">STUDENT PORTAL</a>
+            AI CENTER
 
-          <a href="#admissions">REGISTRATION CENTER</a>
+          </a>
+
+          <a href="#centers">
+
+            STUDENT PORTAL
+
+          </a>
+
+          <a href="#admissions">
+
+            REGISTRATION CENTER
+
+          </a>
 
         </div>
 
@@ -1651,11 +795,14 @@ dialog h2{
     <div class="copyright">
 
       © <span id="year"></span>
+
       PRO-MAX SCHOOL OF TECHNOLOGY |
       BSS1815 PRO-MAX DMP.
 
       <span data-i18n="rights">
+
         Tout dwa rezève.
+
       </span>
 
     </div>
@@ -1672,11 +819,15 @@ dialog h2{
           class="modal-close"
           id="closeModal"
           aria-label="Close">
+
     &times;
+
   </button>
 
   <span class="section-label">
+
     PRO-MAX SCHOOL OF TECHNOLOGY
+
   </span>
 
   <h2 id="modalTitle"></h2>
@@ -1687,1005 +838,26 @@ dialog h2{
      id="modalAction"
      class="btn btn-primary modal-action"
      data-i18n="admission">
+
     ENSKRIPSYON
+
   </a>
 
 </dialog>
 
-<script>
-"use strict";
+<!-- =====================================
+     END INDEX.HTML
 
-/* =========================================
-   LANGUAGE SYSTEM
-========================================= */
+     PRO-MAX SCHOOL OF TECHNOLOGY
+     PRO-MAX ACADÉMIE
+     BSS1815 PRO-MAX DMP
 
-const translations = {
+     ORANGE APRICOT & BLACK FADE
 
-  ht:{
-    home:"AKÈY",
-    about:"LEKÒL LA",
-    programs:"PWOGRAM",
-    centers:"SANT DIJITAL",
-    admission:"ENSKRIPSYON",
-    heroBadge:"LEKÒL ENFÒMATIK 100% ANLIY",
-    tagline:"ENFÒMATIK • INOVASYON • ENTÈLIJANS ATIFISYÈL",
-    heroDesc:"Dekouvri yon nouvo jenerasyon edikasyon dijital. Devlope konpetans ou nan enfòmatik, teknoloji ak entèlijans atifisyèl avèk PRO-MAX ACADÉMIE.",
-    explore:"DEKOUVRI PWOGRAM YO",
-    statPrograms:"PWOGRAM FÒMASYON",
-    statLanguages:"LANG SOU PLATFÒM NAN",
-    statOnline:"FÒMASYON ANLIY",
-    statAI:"ASISTANS ENTÈLIJAN",
-    aboutTitle:"Yon nouvo vizyon pou edikasyon",
-    aboutSubtitle:"Fòmasyon dijital pou prepare jenerasyon demen an.",
-    aboutText:"Yon lekòl enfòmatik ki fèt pou bay tout moun opòtinite aprann teknoloji, soti nan nivo debitan rive nan konpetans avanse.",
-    aboutText2:"Lekòl la fè pati PRO-MAX ACADÉMIE, nan ekosistèm BSS1815 PRO-MAX DMP. Objektif li se mete edikasyon dijital ak inovasyon nan sèvis kominote a.",
-    mission:"MISYON NOU",
-    missionText:"Rann konesans teknolojik aksesib pou tout moun.",
-    vision:"VIZYON NOU",
-    visionText:"Prepare pwofesyonèl pou ekonomi dijital demen an.",
-    objective:"OBJEKTIF NOU",
-    objectiveText:"Konbine teyori, pratik, inovasyon ak AI.",
-    programTitle:"8 pwogram fòmasyon",
-    programSubtitle:"Chwazi domèn ou vle aprann nan epi dekouvri kontni chak pwogram.",
-    centerTitle:"Sant dijital lekòl la",
-    centerSubtitle:"Dekouvri sèvis ak zouti edikatif ki prevwa pou akonpaye etidyan yo.",
-    aiDescription:"Yon asistans edikatif entèlijan ki prevwa pou ede etidyan konprann leson, pratike enfòmatik ak devlope konpetans yo.",
-    ai1:"ASISTANS AKADEMIK",
-    ai2:"KOREKSYON KÒD",
-    ai3:"EGZÈSIS PRATIK",
-    ai4:"ASISTANS PLIZYÈ LANG",
-    aiButton:"AKSÈ AI CENTER SANTRAL",
-    admissionTitle:"Prepare avni ou nan teknoloji",
-    admissionText:"Dekouvri pwogram fòmasyon ou vle suiv la. Sant enskripsyon lekòl la an preparasyon.",
-    chooseProgram:"CHWAZI YON PWOGRAM",
-    footerText:"Yon lekòl PRO-MAX ACADÉMIE, entegre nan vizyon BSS1815 PRO-MAX DMP.",
-    quickLinks:"LYEN RAPID",
-    rights:"Tout dwa rezève.",
-    discover:"DEKOUVRI PWOGRAM NAN",
-    centerButton:"DEKOUVRI SANT LAN",
-    curriculum:"Kontni fòmasyon ki prevwa:",
-    preparation:"Pwogram sa a an preparasyon.",
-    centerStatus:"Sant dijital sa a an preparasyon. Aksè etidyan ap disponib apre entegrasyon sistèm nan.",
-    close:"Fèmen"
-  },
-
-  fr:{
-    home:"ACCUEIL",
-    about:"L'ÉCOLE",
-    programs:"PROGRAMMES",
-    centers:"CENTRES DIGITAUX",
-    admission:"INSCRIPTION",
-    heroBadge:"ÉCOLE D'INFORMATIQUE 100% EN LIGNE",
-    tagline:"INFORMATIQUE • INNOVATION • INTELLIGENCE ARTIFICIELLE",
-    heroDesc:"Découvrez une nouvelle génération d'éducation numérique. Développez vos compétences en informatique, technologie et intelligence artificielle avec PRO-MAX ACADÉMIE.",
-    explore:"DÉCOUVRIR LES PROGRAMMES",
-    statPrograms:"PROGRAMMES DE FORMATION",
-    statLanguages:"LANGUES DE LA PLATEFORME",
-    statOnline:"FORMATION EN LIGNE",
-    statAI:"ASSISTANCE INTELLIGENTE",
-    aboutTitle:"Une nouvelle vision de l'éducation",
-    aboutSubtitle:"Une formation numérique pour préparer la génération de demain.",
-    aboutText:"Une école d'informatique conçue pour offrir à tous la possibilité d'apprendre la technologie, du niveau débutant aux compétences avancées.",
-    aboutText2:"L'école fait partie de PRO-MAX ACADÉMIE, dans l'écosystème BSS1815 PRO-MAX DMP. Son objectif est de mettre l'éducation numérique et l'innovation au service de la communauté.",
-    mission:"NOTRE MISSION",
-    missionText:"Rendre les connaissances technologiques accessibles à tous.",
-    vision:"NOTRE VISION",
-    visionText:"Préparer les professionnels à l'économie numérique de demain.",
-    objective:"NOTRE OBJECTIF",
-    objectiveText:"Combiner théorie, pratique, innovation et IA.",
-    programTitle:"8 programmes de formation",
-    programSubtitle:"Choisissez votre domaine et découvrez le contenu de chaque programme.",
-    centerTitle:"Les centres digitaux de l'école",
-    centerSubtitle:"Découvrez les services et outils éducatifs prévus pour accompagner les étudiants.",
-    aiDescription:"Une assistance pédagogique intelligente destinée à aider les étudiants à comprendre les cours, pratiquer l'informatique et développer leurs compétences.",
-    ai1:"ASSISTANCE ACADÉMIQUE",
-    ai2:"CORRECTION DE CODE",
-    ai3:"EXERCICES PRATIQUES",
-    ai4:"ASSISTANCE MULTILINGUE",
-    aiButton:"ACCÉDER AU CENTRE IA CENTRAL",
-    admissionTitle:"Préparez votre avenir technologique",
-    admissionText:"Découvrez votre programme de formation. Le centre d'inscription de l'école est en préparation.",
-    chooseProgram:"CHOISIR UN PROGRAMME",
-    footerText:"Une école de PRO-MAX ACADÉMIE intégrée à la vision BSS1815 PRO-MAX DMP.",
-    quickLinks:"LIENS RAPIDES",
-    rights:"Tous droits réservés.",
-    discover:"DÉCOUVRIR LE PROGRAMME",
-    centerButton:"DÉCOUVRIR LE CENTRE",
-    curriculum:"Contenu de formation prévu :",
-    preparation:"Ce programme est en préparation.",
-    centerStatus:"Ce centre digital est en préparation. L'accès étudiant sera disponible après l'intégration du système.",
-    close:"Fermer"
-  },
-
-  en:{
-    home:"HOME",
-    about:"ABOUT",
-    programs:"PROGRAMS",
-    centers:"DIGITAL CENTERS",
-    admission:"ADMISSIONS",
-    heroBadge:"100% ONLINE COMPUTER SCHOOL",
-    tagline:"COMPUTING • INNOVATION • ARTIFICIAL INTELLIGENCE",
-    heroDesc:"Discover a new generation of digital education. Develop your skills in computing, technology and artificial intelligence with PRO-MAX ACADÉMIE.",
-    explore:"EXPLORE PROGRAMS",
-    statPrograms:"TRAINING PROGRAMS",
-    statLanguages:"PLATFORM LANGUAGES",
-    statOnline:"ONLINE LEARNING",
-    statAI:"INTELLIGENT ASSISTANCE",
-    aboutTitle:"A new vision for education",
-    aboutSubtitle:"Digital education for the next generation.",
-    aboutText:"A computer school designed to make technology education accessible to everyone, from beginner to advanced levels.",
-    aboutText2:"The school is part of PRO-MAX ACADÉMIE within the BSS1815 PRO-MAX DMP ecosystem, bringing digital education and innovation to the community.",
-    mission:"OUR MISSION",
-    missionText:"Make technology knowledge accessible to everyone.",
-    vision:"OUR VISION",
-    visionText:"Prepare professionals for tomorrow's digital economy.",
-    objective:"OUR OBJECTIVE",
-    objectiveText:"Combine theory, practice, innovation and AI.",
-    programTitle:"8 training programs",
-    programSubtitle:"Choose your field and discover the content of each program.",
-    centerTitle:"School digital centers",
-    centerSubtitle:"Explore the planned educational tools and services designed to support students.",
-    aiDescription:"Intelligent educational assistance designed to help students understand lessons, practice computing and develop their skills.",
-    ai1:"ACADEMIC ASSISTANCE",
-    ai2:"CODE REVIEW",
-    ai3:"PRACTICAL EXERCISES",
-    ai4:"MULTILINGUAL ASSISTANCE",
-    aiButton:"ACCESS CENTRAL AI CENTER",
-    admissionTitle:"Prepare your future in technology",
-    admissionText:"Explore your training program. The school's registration center is under development.",
-    chooseProgram:"CHOOSE A PROGRAM",
-    footerText:"A school of PRO-MAX ACADÉMIE, integrated into the BSS1815 PRO-MAX DMP vision.",
-    quickLinks:"QUICK LINKS",
-    rights:"All rights reserved.",
-    discover:"EXPLORE PROGRAM",
-    centerButton:"EXPLORE CENTER",
-    curriculum:"Planned curriculum:",
-    preparation:"This program is under development.",
-    centerStatus:"This digital center is under development. Student access will become available after system integration.",
-    close:"Close"
-  },
-
-  es:{
-    home:"INICIO",
-    about:"LA ESCUELA",
-    programs:"PROGRAMAS",
-    centers:"CENTROS DIGITALES",
-    admission:"INSCRIPCIÓN",
-    heroBadge:"ESCUELA DE INFORMÁTICA 100% EN LÍNEA",
-    tagline:"INFORMÁTICA • INNOVACIÓN • INTELIGENCIA ARTIFICIAL",
-    heroDesc:"Descubre una nueva generación de educación digital. Desarrolla tus habilidades en informática, tecnología e inteligencia artificial con PRO-MAX ACADÉMIE.",
-    explore:"EXPLORAR PROGRAMAS",
-    statPrograms:"PROGRAMAS DE FORMACIÓN",
-    statLanguages:"IDIOMAS DE LA PLATAFORMA",
-    statOnline:"FORMACIÓN EN LÍNEA",
-    statAI:"ASISTENCIA INTELIGENTE",
-    aboutTitle:"Una nueva visión de la educación",
-    aboutSubtitle:"Educación digital para preparar a la próxima generación.",
-    aboutText:"Una escuela de informática diseñada para facilitar el aprendizaje tecnológico desde el nivel inicial hasta el avanzado.",
-    aboutText2:"La escuela forma parte de PRO-MAX ACADÉMIE dentro del ecosistema BSS1815 PRO-MAX DMP, al servicio de la educación digital y la comunidad.",
-    mission:"NUESTRA MISIÓN",
-    missionText:"Hacer accesible el conocimiento tecnológico para todos.",
-    vision:"NUESTRA VISIÓN",
-    visionText:"Preparar profesionales para la economía digital del futuro.",
-    objective:"NUESTRO OBJETIVO",
-    objectiveText:"Combinar teoría, práctica, innovación e IA.",
-    programTitle:"8 programas de formación",
-    programSubtitle:"Elige tu especialidad y descubre el contenido de cada programa.",
-    centerTitle:"Centros digitales de la escuela",
-    centerSubtitle:"Descubre las herramientas y servicios educativos previstos para apoyar a los estudiantes.",
-    aiDescription:"Asistencia educativa inteligente diseñada para ayudar a los estudiantes a comprender las lecciones, practicar informática y desarrollar sus habilidades.",
-    ai1:"ASISTENCIA ACADÉMICA",
-    ai2:"REVISIÓN DE CÓDIGO",
-    ai3:"EJERCICIOS PRÁCTICOS",
-    ai4:"ASISTENCIA MULTILINGÜE",
-    aiButton:"ACCEDER AL CENTRO IA CENTRAL",
-    admissionTitle:"Prepara tu futuro en tecnología",
-    admissionText:"Explora tu programa de formación. El centro de inscripción está en desarrollo.",
-    chooseProgram:"ELEGIR UN PROGRAMA",
-    footerText:"Una escuela de PRO-MAX ACADÉMIE integrada en la visión BSS1815 PRO-MAX DMP.",
-    quickLinks:"ENLACES RÁPIDOS",
-    rights:"Todos los derechos reservados.",
-    discover:"EXPLORAR PROGRAMA",
-    centerButton:"EXPLORAR CENTRO",
-    curriculum:"Contenido de formación previsto:",
-    preparation:"Este programa está en desarrollo.",
-    centerStatus:"Este centro digital está en desarrollo. El acceso estudiantil estará disponible después de la integración del sistema.",
-    close:"Cerrar"
-  }
-
-};
-
-/* =========================================
-   ORANGE TECHNOLOGY SVG ICONS
-========================================= */
-
-const icons = {
-
-  computer:
-    '<rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v5M7 21h10"/>',
-
-  office:
-    '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
-
-  code:
-    '<path d="m8 5-7 7 7 7M16 5l7 7-7 7M14 3l-4 18"/>',
-
-  ai:
-    '<rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/><circle cx="12" cy="12" r="3"/>',
-
-  shield:
-    '<path d="M12 2 3 6v6c0 5 4 8 9 10 5-2 9-5 9-10V6z"/><path d="m8 12 3 3 5-6"/>',
-
-  tools:
-    '<path d="m14 6 4-4 4 4-4 4M13 7l4 4L7 21l-4-4z"/><path d="m3 3 7 7M3 3l4 1-3 3z"/>',
-
-  cloud:
-    '<path d="M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5 5 0 0 1 0 11z"/><path d="M12 11v10m-3-3 3 3 3-3"/>',
-
-  design:
-    '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 17 6-5 4 4 3-5 5 6"/>',
-
-  user:
-    '<circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/>',
-
-  dashboard:
-    '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
-
-  book:
-    '<path d="M12 5C8 2 4 2 2 3v16c4-1 7 0 10 2 3-2 6-3 10-2V3c-2-1-6-1-10 2zM12 5v16"/>',
-
-  exam:
-    '<rect x="4" y="3" width="16" height="19" rx="2"/><path d="m7 8 2 2 3-4M14 9h3M7 15h10M7 18h10"/>',
-
-  certificate:
-    '<rect x="3" y="3" width="18" height="14" rx="2"/><path d="M7 7h10M7 10h6"/><circle cx="16" cy="15" r="3"/><path d="m14 17-1 5 3-2 3 2-1-5"/>'
-
-};
-
-function svgIcon(name){
-
-  return '<svg viewBox="0 0 24 24" fill="none" ' +
-         'stroke="currentColor" stroke-width="1.7" ' +
-         'stroke-linecap="round" stroke-linejoin="round" ' +
-         'aria-hidden="true">' +
-         (icons[name] || icons.computer) +
-         '</svg>';
-
-}
-
-/* =========================================
-   EIGHT TECHNOLOGY PROGRAMS
-========================================= */
-
-const programs = [
-
-  {
-    id:"fundamentals",
-    icon:"computer",
-
-    ht:[
-      "Enfòmatik fondamantal",
-      "Aprann itilize òdinatè ak zouti dijital nan lavi chak jou.",
-      ["Entwodiksyon nan enfòmatik","Windows ak macOS","Jesyon fichye ak dosye","Entènèt ak imèl","Sekirite dijital debaz","Egzèsis pratik"]
-    ],
-
-    fr:[
-      "Informatique fondamentale",
-      "Apprenez à utiliser un ordinateur et les outils numériques.",
-      ["Introduction à l'informatique","Windows et macOS","Gestion des fichiers","Internet et e-mail","Sécurité numérique de base","Exercices pratiques"]
-    ],
-
-    en:[
-      "Computer Fundamentals",
-      "Learn to use computers and everyday digital tools.",
-      ["Introduction to computing","Windows and macOS","File management","Internet and email","Basic digital security","Practical exercises"]
-    ],
-
-    es:[
-      "Informática fundamental",
-      "Aprende a utilizar computadoras y herramientas digitales.",
-      ["Introducción a la informática","Windows y macOS","Gestión de archivos","Internet y correo electrónico","Seguridad digital básica","Ejercicios prácticos"]
-    ]
-  },
-
-  {
-    id:"office",
-    icon:"office",
-
-    ht:[
-      "Biwotik ak pwodiktivite",
-      "Metrize zouti travay biwo ak jesyon dokiman.",
-      ["Microsoft Word","Microsoft Excel","Microsoft PowerPoint","Google Docs","Google Sheets","Pwojè biwo pratik"]
-    ],
-
-    fr:[
-      "Bureautique et productivité",
-      "Maîtrisez les outils de bureau et la gestion documentaire.",
-      ["Microsoft Word","Microsoft Excel","Microsoft PowerPoint","Google Docs","Google Sheets","Projet bureautique"]
-    ],
-
-    en:[
-      "Office and Productivity",
-      "Master office software and document management.",
-      ["Microsoft Word","Microsoft Excel","Microsoft PowerPoint","Google Docs","Google Sheets","Practical office project"]
-    ],
-
-    es:[
-      "Ofimática y productividad",
-      "Domina las herramientas de oficina y gestión documental.",
-      ["Microsoft Word","Microsoft Excel","Microsoft PowerPoint","Google Docs","Google Sheets","Proyecto práctico"]
-    ]
-  },
-
-  {
-    id:"programming",
-    icon:"code",
-
-    ht:[
-      "Pwogramasyon ak Web",
-      "Aprann ekri kòd, kreye sit entènèt ak aplikasyon.",
-      ["HTML","CSS","JavaScript","Python","Git ak GitHub","Pwojè devlopman Web"]
-    ],
-
-    fr:[
-      "Programmation et Web",
-      "Apprenez à coder et à créer des sites et applications.",
-      ["HTML","CSS","JavaScript","Python","Git et GitHub","Projet de développement Web"]
-    ],
-
-    en:[
-      "Programming and Web",
-      "Learn coding and build websites and applications.",
-      ["HTML","CSS","JavaScript","Python","Git and GitHub","Web development project"]
-    ],
-
-    es:[
-      "Programación y Web",
-      "Aprende a programar y crear sitios y aplicaciones.",
-      ["HTML","CSS","JavaScript","Python","Git y GitHub","Proyecto de desarrollo Web"]
-    ]
-  },
-
-  {
-    id:"artificial-intelligence",
-    icon:"ai",
-
-    ht:[
-      "Entèlijans atifisyèl",
-      "Aprann itilize AI pou inovasyon ak pwodiktivite.",
-      ["Fondasyon AI","ChatGPT ak Gemini","Prompt Engineering","Automatisation","AI Agents","Itilizasyon AI responsab"]
-    ],
-
-    fr:[
-      "Intelligence artificielle",
-      "Exploitez l'IA pour l'innovation et la productivité.",
-      ["Fondements de l'IA","ChatGPT et Gemini","Prompt Engineering","Automatisation","Agents IA","Utilisation responsable de l'IA"]
-    ],
-
-    en:[
-      "Artificial Intelligence",
-      "Explore AI for innovation and productivity.",
-      ["AI fundamentals","ChatGPT and Gemini","Prompt Engineering","Automation","AI Agents","Responsible AI"]
-    ],
-
-    es:[
-      "Inteligencia artificial",
-      "Utiliza la IA para la innovación y productividad.",
-      ["Fundamentos de IA","ChatGPT y Gemini","Prompt Engineering","Automatización","Agentes IA","Uso responsable de IA"]
-    ]
-  },
-
-  {
-    id:"cybersecurity",
-    icon:"shield",
-
-    ht:[
-      "Sibèsekirite",
-      "Aprann pwoteje sistèm, kont ak enfòmasyon dijital.",
-      ["Fondasyon sibèsekirite","Pwoteksyon modpas","Sekirite rezo","Prevansyon phishing","Pwoteksyon done","Laboratwa sekirite otorize"]
-    ],
-
-    fr:[
-      "Cybersécurité",
-      "Apprenez à protéger les systèmes, comptes et données.",
-      ["Fondements de la cybersécurité","Protection des mots de passe","Sécurité réseau","Prévention du phishing","Protection des données","Laboratoire de sécurité autorisé"]
-    ],
-
-    en:[
-      "Cybersecurity",
-      "Learn to protect systems, accounts and digital information.",
-      ["Cybersecurity fundamentals","Password security","Network security","Phishing prevention","Data protection","Authorized security lab"]
-    ],
-
-    es:[
-      "Ciberseguridad",
-      "Aprende a proteger sistemas, cuentas y datos digitales.",
-      ["Fundamentos de ciberseguridad","Protección de contraseñas","Seguridad de redes","Prevención de phishing","Protección de datos","Laboratorio de seguridad autorizado"]
-    ]
-  },
-
-  {
-    id:"maintenance",
-    icon:"tools",
-
-    ht:[
-      "Antretyen enfòmatik",
-      "Aprann dyagnostike ak rezoud pwoblèm òdinatè.",
-      ["Konpozan òdinatè","Hardware","Software","Enstalasyon sistèm","Dyagnostik teknik","Antretyen prevantif"]
-    ],
-
-    fr:[
-      "Maintenance informatique",
-      "Apprenez à diagnostiquer et résoudre les problèmes informatiques.",
-      ["Composants informatiques","Matériel","Logiciels","Installation de systèmes","Diagnostic technique","Maintenance préventive"]
-    ],
-
-    en:[
-      "Computer Maintenance",
-      "Learn to diagnose and resolve computer problems.",
-      ["Computer components","Hardware","Software","System installation","Technical troubleshooting","Preventive maintenance"]
-    ],
-
-    es:[
-      "Mantenimiento informático",
-      "Aprende a diagnosticar y resolver problemas informáticos.",
-      ["Componentes informáticos","Hardware","Software","Instalación de sistemas","Diagnóstico técnico","Mantenimiento preventivo"]
-    ]
-  },
-
-  {
-    id:"networking",
-    icon:"cloud",
-
-    ht:[
-      "Rezo ak Cloud Computing",
-      "Dekouvri rezo, serveurs ak enfrastrikti Cloud.",
-      ["Fondasyon rezo","TCP/IP","Wi-Fi","Serveurs","Cloud Computing","Administrasyon rezo debaz"]
-    ],
-
-    fr:[
-      "Réseaux et Cloud Computing",
-      "Découvrez les réseaux, serveurs et infrastructures Cloud.",
-      ["Fondements des réseaux","TCP/IP","Wi-Fi","Serveurs","Cloud Computing","Administration réseau de base"]
-    ],
-
-    en:[
-      "Networking and Cloud",
-      "Explore networks, servers and cloud infrastructure.",
-      ["Networking fundamentals","TCP/IP","Wi-Fi","Servers","Cloud Computing","Basic network administration"]
-    ],
-
-    es:[
-      "Redes y Cloud Computing",
-      "Descubre redes, servidores e infraestructura Cloud.",
-      ["Fundamentos de redes","TCP/IP","Wi-Fi","Servidores","Cloud Computing","Administración básica de redes"]
-    ]
-  },
-
-  {
-    id:"multimedia",
-    icon:"design",
-
-    ht:[
-      "Design grafik ak miltimedya",
-      "Kreye logo, flyer, videyo ak kontni dijital.",
-      ["Fondasyon design","Tipografi ak koulè","Kreyasyon logo","Design flyer","Montaj videyo","Pwojè miltimedya"]
-    ],
-
-    fr:[
-      "Design graphique et multimédia",
-      "Créez des logos, flyers, vidéos et contenus numériques.",
-      ["Fondements du design","Typographie et couleurs","Création de logos","Design de flyers","Montage vidéo","Projet multimédia"]
-    ],
-
-    en:[
-      "Graphic Design and Multimedia",
-      "Create logos, flyers, videos and digital content.",
-      ["Design fundamentals","Typography and color","Logo creation","Flyer design","Video editing","Multimedia project"]
-    ],
-
-    es:[
-      "Diseño gráfico y multimedia",
-      "Crea logotipos, flyers, vídeos y contenido digital.",
-      ["Fundamentos del diseño","Tipografía y color","Creación de logotipos","Diseño de flyers","Edición de vídeo","Proyecto multimedia"]
-    ]
-  }
-
-];
-
-/* =========================================
-   DIGITAL EDUCATION CENTERS
-========================================= */
-
-const centers = [
-
-  {
-    name:"REGISTRATION CENTER",
-    icon:"user",
-    ht:"Sant enskripsyon ak admisyon etidyan.",
-    fr:"Centre d'inscription et d'admission des étudiants.",
-    en:"Student registration and admissions center.",
-    es:"Centro de inscripción y admisión estudiantil."
-  },
-
-  {
-    name:"STUDENT PORTAL",
-    icon:"user",
-    ht:"Espas pèsonèl pou aksè nan fòmasyon ak dosye etidyan.",
-    fr:"Espace personnel pour les cours et dossiers étudiants.",
-    en:"Personal access to courses and student records.",
-    es:"Acceso personal a cursos y expedientes estudiantiles."
-  },
-
-  {
-    name:"STUDENT DASHBOARD",
-    icon:"dashboard",
-    ht:"Swiv pwogrè, rezilta ak aktivite akademik.",
-    fr:"Suivi des progrès, résultats et activités académiques.",
-    en:"Track progress, results and academic activities.",
-    es:"Seguimiento del progreso y resultados académicos."
-  },
-
-  {
-    name:"VIRTUAL CLASSROOM",
-    icon:"computer",
-    ht:"Sal klas vityèl pou leson ak fòmasyon anliy.",
-    fr:"Salle virtuelle pour les cours et formations en ligne.",
-    en:"Virtual classroom for online lessons and training.",
-    es:"Aula virtual para clases y formación en línea."
-  },
-
-  {
-    name:"PRACTICAL LAB",
-    icon:"code",
-    ht:"Laboratwa pou egzèsis enfòmatik ak pwojè pratik.",
-    fr:"Laboratoire pour les exercices et projets informatiques.",
-    en:"Laboratory for computing exercises and practical projects.",
-    es:"Laboratorio de ejercicios y proyectos informáticos."
-  },
-
-  {
-    name:"DIGITAL LIBRARY",
-    icon:"book",
-    ht:"Resous edikatif, dokiman ak referans teknolojik.",
-    fr:"Ressources éducatives, documents et références.",
-    en:"Educational resources, documents and technology references.",
-    es:"Recursos educativos, documentos y referencias."
-  },
-
-  {
-    name:"EXAM CENTER",
-    icon:"exam",
-    ht:"Sant egzamen, quiz ak evalyasyon akademik.",
-    fr:"Centre d'examens, quiz et évaluations académiques.",
-    en:"Examinations, quizzes and academic assessments.",
-    es:"Centro de exámenes y evaluaciones académicas."
-  },
-
-  {
-    name:"CERTIFICATE CENTER",
-    icon:"certificate",
-    ht:"Sant sètifika finisman fòmasyon lekòl la.",
-    fr:"Centre des certificats de fin de formation.",
-    en:"School course completion certificate center.",
-    es:"Centro de certificados de finalización de cursos."
-  },
-
-  {
-    name:"ADMIN DASHBOARD",
-    icon:"dashboard",
-    ht:"Jesyon administrasyon ak aktivite lekòl la.",
-    fr:"Gestion administrative et activités de l'école.",
-    en:"School administration and activity management.",
-    es:"Administración y gestión de actividades escolares."
-  }
-
-];
-
-/* =========================================
-   APPLICATION STATE
-========================================= */
-
-let currentLang = "ht";
-let activeModal = null;
-
-const modal = document.getElementById("infoModal");
-const modalTitle = document.getElementById("modalTitle");
-const modalContent = document.getElementById("modalContent");
-
-const menuToggle = document.getElementById("menuToggle");
-const navigation = document.getElementById("navigation");
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-function t(key){
-
-  return translations[currentLang][key] ||
-         translations.ht[key] ||
-         key;
-
-}
-
-/* =========================================
-   RENDER PROGRAMS
-========================================= */
-
-function renderPrograms(){
-
-  const grid = document.getElementById("programsGrid");
-
-  grid.innerHTML = programs.map((program,index)=>{
-
-    const data = program[currentLang];
-
-    return `
-      <article class="program-card">
-
-        <div class="program-top">
-
-          <div class="program-icon">
-            ${svgIcon(program.icon)}
-          </div>
-
-          <span class="program-number">
-            ${String(index+1).padStart(2,"0")}
-          </span>
-
-        </div>
-
-        <h3>${data[0]}</h3>
-
-        <p>${data[1]}</p>
-
-        <button type="button"
-                class="btn btn-outline btn-small"
-                data-program="${index}">
-
-          ${t("discover")}
-
-        </button>
-
-      </article>
-    `;
-
-  }).join("");
-
-}
-
-/* =========================================
-   RENDER DIGITAL CENTERS
-========================================= */
-
-function renderCenters(){
-
-  const grid = document.getElementById("centersGrid");
-
-  grid.innerHTML = centers.map((center,index)=>`
-
-    <article class="center-card">
-
-      <div class="center-icon">
-        ${svgIcon(center.icon)}
-      </div>
-
-      <h3>${center.name}</h3>
-
-      <p>${center[currentLang]}</p>
-
-      <button type="button"
-              class="btn btn-outline btn-small"
-              data-center="${index}">
-
-        ${t("centerButton")}
-
-      </button>
-
-    </article>
-
-  `).join("");
-
-}
-
-/* =========================================
-   PROGRAM AND CENTER INFORMATION
-========================================= */
-
-function updateModal(){
-
-  if(!activeModal) return;
-
-  if(activeModal.type === "program"){
-
-    const program = programs[activeModal.index];
-
-    if(!program) return;
-
-    const data = program[currentLang];
-
-    modalTitle.textContent = data[0];
-
-    modalContent.innerHTML = `
-      <p>${data[1]}</p>
-
-      <p style="margin-top:20px">
-        <strong>${t("curriculum")}</strong>
-      </p>
-
-      <ul>
-        ${data[2].map(lesson=>`<li>${lesson}</li>`).join("")}
-      </ul>
-
-      <p>${t("preparation")}</p>
-    `;
-
-  }
-
-  if(activeModal.type === "center"){
-
-    const center = centers[activeModal.index];
-
-    if(!center) return;
-
-    modalTitle.textContent = center.name;
-
-    modalContent.innerHTML = `
-      <p>${center[currentLang]}</p>
-      <p style="margin-top:20px">${t("centerStatus")}</p>
-    `;
-
-  }
-
-}
-
-function openInformation(type,index){
-
-  activeModal = {type,index};
-
-  updateModal();
-
-  if(!modal.open){
-
-    modal.showModal();
-
-  }
-
-}
-
-function closeInformation(){
-
-  if(modal.open){
-
-    modal.close();
-
-  }
-
-  activeModal = null;
-
-}
-
-document.getElementById("programsGrid")
-  .addEventListener("click",event=>{
-
-    const button = event.target.closest("[data-program]");
-
-    if(button){
-
-      openInformation(
-        "program",
-        Number(button.dataset.program)
-      );
-
-    }
-
-  });
-
-document.getElementById("centersGrid")
-  .addEventListener("click",event=>{
-
-    const button = event.target.closest("[data-center]");
-
-    if(button){
-
-      openInformation(
-        "center",
-        Number(button.dataset.center)
-      );
-
-    }
-
-  });
-
-document.getElementById("closeModal")
-  .addEventListener("click",closeInformation);
-
-document.getElementById("modalAction")
-  .addEventListener("click",closeInformation);
-
-modal.addEventListener("close",()=>{
-
-  activeModal = null;
-
-});
-
-modal.addEventListener("click",event=>{
-
-  if(event.target !== modal) return;
-
-  const rect = modal.getBoundingClientRect();
-
-  if(
-    event.clientX < rect.left ||
-    event.clientX > rect.right ||
-    event.clientY < rect.top ||
-    event.clientY > rect.bottom
-  ){
-
-    closeInformation();
-
-  }
-
-});
-
-/* =========================================
-   ACTIVE LANGUAGE SWITCHER
-========================================= */
-
-function setLanguage(lang){
-
-  if(!Object.prototype.hasOwnProperty.call(
-    translations,lang
-  )) return;
-
-  currentLang = lang;
-
-  document.documentElement.lang = lang;
-
-  document.querySelectorAll("[data-i18n]")
-    .forEach(element=>{
-
-      element.textContent = t(
-        element.dataset.i18n
-      );
-
-    });
-
-  document.querySelectorAll(".lang-btn")
-    .forEach(button=>{
-
-      const isActive =
-        button.dataset.lang === lang;
-
-      button.classList.toggle("active",isActive);
-
-      button.setAttribute(
-        "aria-pressed",
-        String(isActive)
-      );
-
-    });
-
-  document.getElementById("closeModal")
-    .setAttribute("aria-label",t("close"));
-
-  renderPrograms();
-  renderCenters();
-
-  if(modal.open){
-
-    updateModal();
-
-  }
-
-  try{
-
-    localStorage.setItem(
-      "promax-technology-language",
-      lang
-    );
-
-  }catch(error){
-
-    /* Continue without browser storage. */
-
-  }
-
-}
-
-document.querySelectorAll(".lang-btn")
-  .forEach(button=>{
-
-    button.addEventListener("click",()=>{
-
-      setLanguage(button.dataset.lang);
-
-    });
-
-  });
-
-/* =========================================
-   RESPONSIVE MOBILE NAVIGATION
-========================================= */
-
-function closeMenu(){
-
-  navigation.classList.remove("open");
-
-  menuToggle.setAttribute(
-    "aria-expanded","false"
-  );
-
-  menuToggle.textContent = "\u2630";
-
-}
-
-menuToggle.addEventListener("click",()=>{
-
-  const opened =
-    navigation.classList.toggle("open");
-
-  menuToggle.setAttribute(
-    "aria-expanded",String(opened)
-  );
-
-  menuToggle.textContent =
-    opened ? "\u00D7" : "\u2630";
-
-});
-
-navigation.querySelectorAll("a")
-  .forEach(link=>{
-
-    link.addEventListener("click",closeMenu);
-
-  });
-
-document.addEventListener("keydown",event=>{
-
-  if(event.key === "Escape"){
-
-    closeMenu();
-
-  }
-
-});
-
-window.addEventListener("resize",()=>{
-
-  if(window.innerWidth > 1200){
-
-    closeMenu();
-
-  }
-
-});
-
-/* =========================================
-   INITIALIZATION
-========================================= */
-
-let savedLanguage = "ht";
-
-try{
-
-  savedLanguage =
-    localStorage.getItem(
-      "promax-technology-language"
-    ) || "ht";
-
-}catch(error){
-
-  savedLanguage = "ht";
-
-}
-
-setLanguage(
-  Object.prototype.hasOwnProperty.call(
-    translations,savedLanguage
-  ) ? savedLanguage : "ht"
-);
-
-</script>
+     BATI POU JODI A, PARE POU DEMEN.
+     DEVAN DEVAN NÈT.
+====================================== -->
 
 </body>
+
 </html>
