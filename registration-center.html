@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+
+<title>Registration Center | PRO-MAX SCHOOL OF TECHNOLOGY</title>
+
+<link rel="icon"
+      href="pro-max-school-of-technology.png"
+      type="image/png">
+
+<style>
+
+:root{
+  color-scheme:dark;
+  --orange:#ff8c00;
+  --apricot:#ffb347;
+  --ink:#ffca91;
+  --border:#87420d;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font:16px/1.6 Arial,sans-serif;
+  color:var(--ink);
+  background:radial-gradient(
+    ellipse at top,#281305,#080808 55%,#000
+  );
+}
+
+header,main,footer{
+  max-width:1100px;
+  margin:auto;
+  padding:24px;
+}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+  border-bottom:1px solid var(--border);
+}
+
+a{
+  color:var(--apricot);
+  text-decoration:none;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--orange);
+  font-weight:bold;
+}
+
+.brand img{
+  width:78px;
+  height:78px;
+  object-fit:contain;
+  border-radius:12px;
+}
+
+.brand small{
+  display:block;
+  letter-spacing:1px;
+}
+
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+}
+
+button,.btn{
+  display:inline-block;
+  font:inherit;
+  font-weight:bold;
+  color:var(--apricot);
+  background:#100800;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:9px 14px;
+  cursor:pointer;
+}
+
+button:hover,
+.btn:hover,
+button[aria-pressed=true],
+.primary{
+  background:var(--orange);
+  color:#000;
+}
+
+:focus-visible{
+  outline:2px solid var(--apricot);
+  outline-offset:3px;
+}
+
+.panel{
+  background:linear-gradient(
+    135deg,#1b0d03,#080808
+  );
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:24px;
+  margin:20px 0;
+}
+
+h1,h2{
+  color:var(--orange);
+  line-height:1.2;
+}
+
+h1{
+  font-size:clamp(30px,5vw,54px);
+  margin:12px 0;
+}
+
+h2{
+  font-size:23px;
+}
+
+.tag{
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+  color:var(--orange);
+}
+
+.notice{
+  border-left:3px solid var(--orange);
+  background:#100800;
+  padding:12px 16px;
+}
+
+.fields{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+
+label{
+  display:block;
+  font-weight:bold;
+  color:var(--apricot);
+  margin-bottom:6px;
+}
+
+input,select{
+  width:100%;
+  min-width:0;
+  background:#080808;
+  color:var(--ink);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:12px;
+  font:inherit;
+}
+
+.check{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  margin:20px 0;
+}
+
+.check input{
+  width:auto;
+  accent-color:var(--orange);
+  margin-top:7px;
+}
+
+#status{
+  min-height:26px;
+  font-weight:bold;
+  overflow-wrap:anywhere;
+}
+
+dl{
+  margin:0;
+}
+
+dt{
+  font-weight:bold;
+  color:var(--orange);
+}
+
+dd{
+  margin:0 0 12px;
+  overflow-wrap:anywhere;
+}
+
+footer{
+  text-align:center;
+  border-top:1px solid var(--border);
+  color:var(--orange);
+  font-size:13px;
+  font-weight:bold;
+}
+
+[hidden]{
+  display:none!important;
+}
+
+@media(max-width:650px){
+
+  header,main,footer{
+    padding:16px;
+  }
+
+  .fields{
+    grid-template-columns:1fr;
+  }
+
+  .panel{
+    padding:18px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <a class="brand" href="index.html">
+
+    <img src="pro-max-school-of-technology.png"
+         alt="PRO-MAX SCHOOL OF TECHNOLOGY"
+         width="78"
+         height="78">
+
+    <div>
+      PRO-MAX
+      <small>SCHOOL OF TECHNOLOGY</small>
+    </div>
+
+  </a>
+
+  <div class="actions"
+       id="languages"
+       aria-label="Language">
+
+    <button type="button"
+            data-lang="ht"
+            aria-pressed="true">
+      KRE
+    </button>
+
+    <button type="button"
+            data-lang="fr"
+            aria-pressed="false">
+      FRA
+    </button>
+
+    <button type="button"
+            data-lang="en"
+            aria-pressed="false">
+      ENG
+    </button>
+
+    <button type="button"
+            data-lang="es"
+            aria-pressed="false">
+      ESP
+    </button>
+
+  </div>
+
+</header>
+
+<main>
+
+<a class="btn"
+   href="index.html"
+   data-t="home">
+  ← AKÈY
+</a>
+
+<section class="panel">
+
+  <div class="tag">
+    PRO-MAX ACADÉMIE • REGISTRATION CENTER
+  </div>
+
+  <h1 data-t="title">
+    Sant enskripsyon
+  </h1>
+
+  <p data-t="intro"></p>
+
+  <p class="notice"
+     data-t="notice"></p>
+
+</section>
+
+<!-- REGISTRATION FORM -->
+
+<section class="panel">
+
+  <h2 data-t="formTitle"></h2>
+
+  <form id="registration" method="post">
+
+    <div class="fields">
+
+      <div>
+
+        <label for="first"
+               data-t="first"></label>
+
+        <input id="first"
+               name="first"
+               autocomplete="given-name"
+               required
+               maxlength="80">
+
+      </div>
+
+      <div>
+
+        <label for="last"
+               data-t="last"></label>
+
+        <input id="last"
+               name="last"
+               autocomplete="family-name"
+               required
+               maxlength="80">
+
+      </div>
+
+      <div>
+
+        <label for="email"
+               data-t="email"></label>
+
+        <input id="email"
+               name="email"
+               type="email"
+               autocomplete="email"
+               required
+               maxlength="254">
+
+      </div>
+
+      <div>
+
+        <label for="program"
+               data-t="program"></label>
+
+        <select id="program"
+                name="program"
+                required>
+        </select>
+
+      </div>
+
+      <div>
+
+        <label for="studyLang"
+               data-t="studyLang"></label>
+
+        <select id="studyLang"
+                name="studyLang"
+                required>
+
+          <option value="ht">Kreyòl</option>
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+
+        </select>
+
+      </div>
+
+      <div>
+
+        <label for="level"
+               data-t="level"></label>
+
+        <select id="level"
+                name="level"
+                required>
+        </select>
+
+      </div>
+
+    </div>
+
+    <label class="check">
+
+      <input type="checkbox"
+             id="consent"
+             required>
+
+      <span data-t="consent"></span>
+
+    </label>
+
+    <div class="actions">
+
+      <button type="submit"
+              id="save"
+              disabled
+              class="primary"
+              data-t="save">
+      </button>
+
+      <button type="button"
+              id="restore"
+              data-t="restore">
+      </button>
+
+      <button type="button"
+              id="clear"
+              data-t="clear">
+      </button>
+
+    </div>
+
+    <p id="status"
+       role="status"></p>
+
+  </form>
+
+</section>
+
+<!-- APPLICATION SUMMARY -->
+
+<section class="panel"
+         id="summary"
+         hidden>
+
+  <h2 data-t="summary"></h2>
+
+  <dl id="details"></dl>
+
+  <a class="btn"
+     id="courseLink"
+     data-t="openCourse">
+  </a>
+
+</section>
+
+<noscript>
+  JavaScript nesesè.
+  JavaScript is required.
+</noscript>
+
+</main>
+
+<footer>
+
+  BSS1815 PRO-MAX DMP • PRO-MAX ACADÉMIE
+
+  <br>
+
+  BATI POU JODI A, PARE POU DEMEN. • DEVAN DEVAN NÈT.
+
+</footer>
+
+<script>
+
+(()=>{
+
+'use strict';
+
+const $=id=>document.getElementById(id);
+
+/* ========================================
+   MULTILINGUAL REGISTRATION SYSTEM
+======================================== */
+
+const keys='home title intro notice formTitle first last email program studyLang level consent save restore clear summary openCourse saved restored missing cleared error confirm select beginner intermediate advanced invalid'.split(' ');
+
+const rows={
+
+ht:[
+
+'← AKÈY',
+
+'Sant enskripsyon',
+
+'Prepare demann ou pou youn nan 8 pwogram lekòl la.',
+
+'Vèsyon tès lokal: itilize enfòmasyon fiktif. Done yo rete nan navigatè sa a. Pa gen demann ki voye bay lekòl la, ni kont ofisyèl ki kreye.',
+
+'Fòm enskripsyon',
+
+'Prenon',
+
+'Siyati',
+
+'Imèl',
+
+'Pwogram',
+
+'Lang fòmasyon',
+
+'Nivo aktyèl',
+
+'Mwen konprann se yon bouyon lokal, se pa yon enskripsyon ofisyèl.',
+
+'SOVE BOUYON',
+
+'REKIPERE',
+
+'EFASE BOUYON',
+
+'Rezime demann nan',
+
+'OUVRI KOU A',
+
+'Bouyon sove lokalman. Pa gen demann voye.',
+
+'Bouyon rekipere.',
+
+'Pa gen bouyon sove.',
+
+'Bouyon efase.',
+
+'Sovgad lokal pa disponib.',
+
+'Efase bouyon lokal la ak fòm nan?',
+
+'Chwazi yon pwogram',
+
+'Debitan',
+
+'Entèmedyè',
+
+'Avanse',
+
+'Verifye tout chan obligatwa yo.'
+
+],
+
+fr:[
+
+'← ACCUEIL',
+
+'Centre d’inscription',
+
+'Préparez votre demande pour un des 8 programmes.',
+
+'Version de test locale : utilisez des données fictives. Elles restent dans ce navigateur. Aucune demande ni création de compte officiel.',
+
+'Formulaire d’inscription',
+
+'Prénom',
+
+'Nom',
+
+'E-mail',
+
+'Programme',
+
+'Langue de formation',
+
+'Niveau actuel',
+
+'Je comprends qu’il s’agit d’un brouillon local et non d’une inscription officielle.',
+
+'ENREGISTRER',
+
+'RESTAURER',
+
+'EFFACER',
+
+'Résumé de la demande',
+
+'OUVRIR LE COURS',
+
+'Brouillon enregistré localement. Aucune demande envoyée.',
+
+'Brouillon restauré.',
+
+'Aucun brouillon enregistré.',
+
+'Brouillon effacé.',
+
+'Stockage local indisponible.',
+
+'Effacer le brouillon local et le formulaire ?',
+
+'Choisir un programme',
+
+'Débutant',
+
+'Intermédiaire',
+
+'Avancé',
+
+'Vérifiez les champs obligatoires.'
+
+],
+
+en:[
+
+'← HOME',
+
+'Registration Center',
+
+'Prepare your application for one of the 8 programs.',
+
+'Local test version: use fictional information. Data stays in this browser. No application is sent and no official account is created.',
+
+'Registration form',
+
+'First name',
+
+'Last name',
+
+'Email',
+
+'Program',
+
+'Study language',
+
+'Current level',
+
+'I understand this is a local draft, not official enrollment.',
+
+'SAVE DRAFT',
+
+'RESTORE',
+
+'DELETE DRAFT',
+
+'Application summary',
+
+'OPEN COURSE',
+
+'Draft saved locally. No application sent.',
+
+'Draft restored.',
+
+'No saved draft.',
+
+'Draft deleted.',
+
+'Local storage unavailable.',
+
+'Delete the local draft and clear the form?',
+
+'Choose a program',
+
+'Beginner',
+
+'Intermediate',
+
+'Advanced',
+
+'Check all required fields.'
+
+],
+
+es:[
+
+'← INICIO',
+
+'Centro de inscripción',
+
+'Prepara tu solicitud para uno de los 8 programas.',
+
+'Versión de prueba local: usa datos ficticios. Permanecen en este navegador. No se envía ninguna solicitud ni se crea una cuenta oficial.',
+
+'Formulario de inscripción',
+
+'Nombre',
+
+'Apellido',
+
+'Correo electrónico',
+
+'Programa',
+
+'Idioma de formación',
+
+'Nivel actual',
+
+'Entiendo que es un borrador local, no una inscripción oficial.',
+
+'GUARDAR BORRADOR',
+
+'RESTAURAR',
+
+'BORRAR BORRADOR',
+
+'Resumen de la solicitud',
+
+'ABRIR CURSO',
+
+'Borrador guardado localmente. No se envió ninguna solicitud.',
+
+'Borrador restaurado.',
+
+'No hay borrador guardado.',
+
+'Borrador borrado.',
+
+'Almacenamiento local no disponible.',
+
+'¿Borrar el borrador local y limpiar el formulario?',
+
+'Elige un programa',
+
+'Principiante',
+
+'Intermedio',
+
+'Avanzado',
+
+'Revisa todos los campos obligatorios.'
+
+]
+
+};
+
+/* ========================================
+   EIGHT TRAINING PROGRAMS
+======================================== */
+
+const names={
+
+ht:[
+
+'Enfòmatik fondamantal',
+
+'Biwotik ak pwodiktivite',
+
+'Pwogramasyon ak Web',
+
+'Entèlijans atifisyèl',
+
+'Sibèsekirite',
+
+'Antretyen enfòmatik',
+
+'Rezo ak Cloud Computing',
+
+'Design grafik ak miltimedya'
+
+],
+
+fr:[
+
+'Informatique fondamentale',
+
+'Bureautique et productivité',
+
+'Programmation et Web',
+
+'Intelligence artificielle',
+
+'Cybersécurité',
+
+'Maintenance informatique',
+
+'Réseaux et Cloud Computing',
+
+'Design graphique et multimédia'
+
+],
+
+en:[
+
+'Computer Fundamentals',
+
+'Office and Productivity',
+
+'Programming and Web',
+
+'Artificial Intelligence',
+
+'Cybersecurity',
+
+'Computer Maintenance',
+
+'Networking and Cloud',
+
+'Graphic Design and Multimedia'
+
+],
+
+es:[
+
+'Informática fundamental',
+
+'Ofimática y productividad',
+
+'Programación y Web',
+
+'Inteligencia artificial',
+
+'Ciberseguridad',
+
+'Mantenimiento informático',
+
+'Redes y Cloud Computing',
+
+'Diseño gráfico y multimedia'
+
+]
+
+};
+
+/* ========================================
+   APPLICATION CONFIGURATION
+======================================== */
+
+const storageKey=
+  'promax-technology-registration-draft-v1';
+
+const languageKey=
+  'promax-technology-language';
+
+const fields=[
+
+  'first',
+
+  'last',
+
+  'email',
+
+  'program',
+
+  'studyLang',
+
+  'level'
+
+];
+
+const levels=[
+
+  'beginner',
+
+  'intermediate',
+
+  'advanced'
+
+];
+
+const studyNames={
+
+  ht:'Kreyòl',
+
+  fr:'Français',
+
+  en:'English',
+
+  es:'Español'
+
+};
+
+const validLang=l=>
+  Object.hasOwn(rows,l);
+
+let lang='ht';
+
+let message='';
+
+let draft=null;
+
+const t=k=>
+  rows[lang][keys.indexOf(k)]||k;
+
+/* STATUS NOTIFICATIONS */
+
+function status(k){
+
+  message=k;
+
+  $('status').textContent=k?t(k):'';
+
+}
+
+/* ========================================
+   APPLICATION SUMMARY
+======================================== */
+
+function showSummary(){
+
+  $('summary').hidden=!draft;
+
+  if(!draft)return;
+
+  const items=[
+
+    ['first',draft.first],
+
+    ['last',draft.last],
+
+    ['email',draft.email],
+
+    [
+      'program',
+      names[lang][Number(draft.program)-1]
+    ],
+
+    [
+      'studyLang',
+      studyNames[draft.studyLang]
+    ],
+
+    ['level',t(draft.level)]
+
+  ];
+
+  $('details').replaceChildren();
+
+  for(const [key,value] of items){
+
+    const dt=document.createElement('dt');
+
+    const dd=document.createElement('dd');
+
+    dt.textContent=t(key);
+
+    dd.textContent=value;
+
+    $('details').append(dt,dd);
+
+  }
+
+  $('courseLink').href=
+    'course-'+draft.program+'.html';
+
+}
+
+/* ========================================
+   PROGRAM SELECTION
+======================================== */
+
+function options(){
+
+  const p=$('program').value;
+
+  const l=$('level').value;
+
+  $('program').replaceChildren(
+
+    new Option(t('select'),''),
+
+    ...names[lang].map((n,i)=>
+
+      new Option(
+
+        String(i+1).padStart(2,'0')+
+        ' — '+n,
+
+        String(i+1).padStart(2,'0')
+
+      )
+
+    )
+
+  );
+
+  $('level').replaceChildren(
+
+    ...levels.map(x=>
+
+      new Option(t(x),x)
+
+    )
+
+  );
+
+  $('program').value=p;
+
+  $('level').value=
+    levels.includes(l)?l:levels[0];
+
+}
+
+/* ========================================
+   ACTIVE LANGUAGE SWITCHER
+======================================== */
+
+function setLanguage(l){
+
+  if(!validLang(l))return;
+
+  lang=l;
+
+  document.documentElement.lang=l;
+
+  document.querySelectorAll('[data-t]')
+    .forEach(el=>{
+
+      el.textContent=t(el.dataset.t);
+
+    });
+
+  document.querySelectorAll('[data-lang]')
+    .forEach(b=>{
+
+      b.setAttribute(
+
+        'aria-pressed',
+
+        String(b.dataset.lang===l)
+
+      );
+
+    });
+
+  options();
+
+  status(message);
+
+  showSummary();
+
+  try{
+
+    localStorage.setItem(languageKey,l);
+
+  }catch(e){}
+
+}
+
+/* ========================================
+   FORM VALIDATION
+======================================== */
+
+function readForm(){
+
+  return Object.fromEntries(
+
+    fields.map(id=>[
+
+      id,
+
+      $(id).value.trim()
+
+    ])
+
+  );
+
+}
+
+function validDraft(d){
+
+  return d&&
+
+    fields.every(
+      k=>typeof d[k]==='string'
+    )&&
+
+    d.first.length>0&&
+
+    d.first.length<=80&&
+
+    d.last.length>0&&
+
+    d.last.length<=80&&
+
+    d.email.length<=254&&
+
+    /^[^\s@]+@[^\s@]+$/.test(d.email)&&
+
+    /^0[1-8]$/.test(d.program)&&
+
+    validLang(d.studyLang)&&
+
+    levels.includes(d.level);
+
+}
+
+/* ========================================
+   SAVE REGISTRATION DRAFT
+======================================== */
+
+$('registration').addEventListener(
+
+  'submit',
+
+  e=>{
+
+    e.preventDefault();
+
+    const d=readForm();
+
+    if(
+
+      !validDraft(d)||
+
+      !$('consent').checked
+
+    ){
+
+      status('invalid');
+
+      return;
+
+    }
+
+    try{
+
+      localStorage.setItem(
+
+        storageKey,
+
+        JSON.stringify(d)
+
+      );
+
+      draft=d;
+
+      showSummary();
+
+      status('saved');
+
+    }catch(e){
+
+      status('error');
+
+    }
+
+  }
+
+);
+
+/* ========================================
+   RESTORE REGISTRATION DRAFT
+======================================== */
+
+$('restore').onclick=()=>{
+
+  try{
+
+    const raw=
+      localStorage.getItem(storageKey);
+
+    if(!raw){
+
+      status('missing');
+
+      return;
+
+    }
+
+    const d=JSON.parse(raw);
+
+    if(!validDraft(d)){
+
+      status('invalid');
+
+      return;
+
+    }
+
+    fields.forEach(id=>{
+
+      $(id).value=d[id];
+
+    });
+
+    $('consent').checked=false;
+
+    draft=d;
+
+    showSummary();
+
+    status('restored');
+
+  }catch(e){
+
+    status('error');
+
+  }
+
+};
+
+/* ========================================
+   DELETE REGISTRATION DRAFT
+======================================== */
+
+$('clear').onclick=()=>{
+
+  if(!confirm(t('confirm')))return;
+
+  try{
+
+    localStorage.removeItem(storageKey);
+
+    $('registration').reset();
+
+    options();
+
+    draft=null;
+
+    showSummary();
+
+    status('cleared');
+
+  }catch(e){
+
+    status('error');
+
+  }
+
+};
+
+/* ACTIVE LANGUAGE BUTTONS */
+
+$('languages').onclick=e=>{
+
+  const b=e.target.closest('[data-lang]');
+
+  if(b){
+
+    setLanguage(b.dataset.lang);
+
+  }
+
+};
+
+/* ========================================
+   INITIALIZATION
+======================================== */
+
+try{
+
+  const l=
+    localStorage.getItem(languageKey);
+
+  if(validLang(l)){
+
+    lang=l;
+
+  }
+
+}catch(e){}
+
+setLanguage(lang);
+
+$('save').disabled=false;
+
+})();
+
+</script>
+
+</body>
+</html>
