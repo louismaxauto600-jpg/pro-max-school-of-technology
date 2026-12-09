@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ht">
 <head>
@@ -844,6 +843,72 @@
   </a>
 
 </dialog>
+
+<!-- =====================================
+     AJOUT SELMAN - KONEKTE KAT YO
+     PA RETIRE ANYEN - AJOUT SELMAN
+     01 Basic computing -> #programs
+     02 Office and productivity -> #programs
+     03 Programming and Web -> #programs
+     04 Artificial Intelligence -> #ai-center
+     05 Cybersecurity -> #programs
+     06 Computer maintenance -> #programs
+     07 Networking and Cloud -> #programs
+     08 Graphic and multimedia design -> #programs
+     Tout kat yo louvri modal la + mennen nan ENSKRIPSYON
+====================================== -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  function connectCards() {
+    var grid = document.getElementById("programsGrid");
+    if (!grid) return;
+    var cards = grid.querySelectorAll(".program-card, article, .card, div");
+    // Konekte tout bouton DISCOVER THE PROGRAM yo
+    var buttons = grid.querySelectorAll("button, a, .btn");
+    buttons.forEach(function(btn, index) {
+      btn.setAttribute("type", "button");
+      btn.style.cursor = "pointer";
+      btn.addEventListener("click", function(e) {
+        e.preventDefault();
+        var card = btn.closest("article") || btn.closest("div") || btn.parentElement;
+        var titleEl = card ? card.querySelector("h3, h2, .program-title") : null;
+        var descEl = card ? card.querySelector("p") : null;
+        var title = titleEl ? titleEl.textContent.trim() : "PRO-MAX SCHOOL OF TECHNOLOGY";
+        var desc = descEl ? descEl.textContent.trim() : "Dekouvri pwogram fòmasyon sa a. Chwazi li pou w kontinye nan enskripsyon.";
+        var modal = document.getElementById("infoModal");
+        var modalTitle = document.getElementById("modalTitle");
+        var modalContent = document.getElementById("modalContent");
+        if (modal && modalTitle && modalContent) {
+          modalTitle.textContent = title;
+          modalContent.innerHTML = "<p>" + desc + "</p><p><strong>PRO-MAX SCHOOL OF TECHNOLOGY | PRO-MAX ACADÉMIE</strong><br>Peze ENSKRIPSYON pou w kontinye.</p>";
+          if (typeof modal.showModal === "function") { modal.showModal(); }
+        } else {
+          document.getElementById("admissions").scrollIntoView({behavior:"smooth"});
+        }
+      });
+    });
+    // Konekte kat yo tou - klike sou kat la louvri modal la
+    var allCards = grid.children;
+    for (var i = 0; i < allCards.length; i++) {
+      (function(card) {
+        card.style.cursor = "pointer";
+        card.addEventListener("click", function(e) {
+          if (e.target.closest("button, a")) return;
+          var b = card.querySelector("button, a");
+          if (b) b.click();
+        });
+      })(allCards[i]);
+    }
+  }
+  // javascript.js kreye kat yo otomatikman, nou tann li fini
+  setTimeout(connectCards, 500);
+  setTimeout(connectCards, 1500);
+  setTimeout(connectCards, 3000);
+  var observer = new MutationObserver(function() { connectCards(); });
+  var gridObs = document.getElementById("programsGrid");
+  if (gridObs) observer.observe(gridObs, {childList:true, subtree:true});
+});
+</script>
 
 <!-- =====================================
      END INDEX.HTML
