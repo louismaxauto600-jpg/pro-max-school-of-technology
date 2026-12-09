@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+
+<title>Practical Lab | PRO-MAX SCHOOL OF TECHNOLOGY</title>
+
+<link rel="icon" href="pro-max-school-of-technology.png" type="image/png">
+
+<style>
+
+:root{
+  color-scheme:dark;
+  --orange:#ff8c00;
+  --apricot:#ffb347;
+  --ink:#ffca91;
+  --border:#87420d;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font:16px/1.6 Arial,sans-serif;
+  color:var(--ink);
+  background:radial-gradient(
+    ellipse at top,#281305,#080808 55%,#000
+  );
+}
+
+header,main,footer{
+  max-width:1300px;
+  margin:auto;
+  padding:24px;
+}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+  border-bottom:1px solid var(--border);
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--orange);
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.brand img{
+  width:78px;
+  height:78px;
+  object-fit:contain;
+  border-radius:12px;
+}
+
+.brand small{
+  display:block;
+  letter-spacing:1px;
+}
+
+h1,h2,h3{
+  color:var(--orange);
+  line-height:1.2;
+}
+
+h1{
+  font-size:clamp(30px,5vw,54px);
+}
+
+h2{
+  font-size:22px;
+}
+
+.tag{
+  color:var(--orange);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+button,.btn,select{
+  font:inherit;
+  font-weight:bold;
+  color:var(--apricot);
+  background:#100800;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:9px 14px;
+}
+
+button,.btn{
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-block;
+}
+
+button:hover,
+.btn:hover,
+button[aria-pressed=true],
+.primary{
+  color:#000;
+  background:var(--orange);
+}
+
+:focus-visible{
+  outline:2px solid var(--apricot);
+  outline-offset:3px;
+}
+
+.panel{
+  background:linear-gradient(
+    135deg,#1b0d03,#080808
+  );
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:20px;
+  margin:18px 0;
+}
+
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+}
+
+.editors{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+}
+
+.editor{
+  min-width:0;
+}
+
+label{
+  display:block;
+  font-weight:bold;
+  color:var(--orange);
+  margin-bottom:6px;
+}
+
+textarea{
+  display:block;
+  width:100%;
+  min-height:250px;
+  resize:vertical;
+  background:#080808;
+  color:var(--ink);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:12px;
+  font:14px/1.55 monospace;
+  tab-size:2;
+}
+
+iframe{
+  display:block;
+  width:100%;
+  height:340px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  background:#080808;
+}
+
+#status{
+  min-height:26px;
+  color:var(--apricot);
+}
+
+footer{
+  text-align:center;
+  color:var(--orange);
+  border-top:1px solid var(--border);
+  font-size:13px;
+  font-weight:bold;
+}
+
+@media(max-width:850px){
+
+  .editors{
+    grid-template-columns:1fr;
+  }
+
+  header,main,footer{
+    padding:16px;
+  }
+
+  textarea{
+    min-height:180px;
+  }
+
+  .panel{
+    padding:16px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<a class="brand" href="index.html">
+
+  <img src="pro-max-school-of-technology.png"
+       alt="PRO-MAX SCHOOL OF TECHNOLOGY">
+
+  <div>
+    PRO-MAX
+    <small>SCHOOL OF TECHNOLOGY</small>
+  </div>
+
+</a>
+
+<div class="actions"
+     id="languages"
+     aria-label="Language">
+
+  <button data-lang="ht"
+          aria-pressed="true">KRE</button>
+
+  <button data-lang="fr"
+          aria-pressed="false">FRA</button>
+
+  <button data-lang="en"
+          aria-pressed="false">ENG</button>
+
+  <button data-lang="es"
+          aria-pressed="false">ESP</button>
+
+</div>
+
+</header>
+
+<main>
+
+<a class="btn" href="index.html" id="home">
+  AKÈY
+</a>
+
+<section class="panel">
+
+  <span class="tag">
+    PRO-MAX ACADÉMIE • PRACTICAL LAB
+  </span>
+
+  <h1 id="title"></h1>
+
+  <p id="intro"></p>
+
+  <label for="exercise" id="choose"></label>
+
+  <div class="actions">
+
+    <select id="exercise">
+
+      <option value="0">HTML</option>
+
+      <option value="1">CSS</option>
+
+      <option value="2">JavaScript</option>
+
+    </select>
+
+    <button id="load" type="button"></button>
+
+    <a class="btn"
+       href="course-03.html"
+       id="course"></a>
+
+  </div>
+
+  <p id="task"></p>
+
+</section>
+
+<section class="panel">
+
+  <h2 id="editorTitle"></h2>
+
+  <div class="editors">
+
+    <div class="editor">
+
+      <label for="htmlCode">HTML</label>
+
+      <textarea id="htmlCode"
+                spellcheck="false"></textarea>
+
+    </div>
+
+    <div class="editor">
+
+      <label for="cssCode">CSS</label>
+
+      <textarea id="cssCode"
+                spellcheck="false"></textarea>
+
+    </div>
+
+    <div class="editor">
+
+      <label for="jsCode">JavaScript</label>
+
+      <textarea id="jsCode"
+                spellcheck="false"></textarea>
+
+    </div>
+
+  </div>
+
+  <div class="actions" style="margin-top:16px">
+
+    <button class="primary"
+            id="run"
+            type="button"></button>
+
+    <button id="save"
+            type="button"></button>
+
+    <button id="restore"
+            type="button"></button>
+
+    <button id="clear"
+            type="button"></button>
+
+  </div>
+
+  <p id="status" role="status"></p>
+
+</section>
+
+<section class="panel">
+
+  <h2 id="previewTitle"></h2>
+
+  <iframe id="preview"
+          title="Code preview"
+          sandbox="allow-scripts"
+          referrerpolicy="no-referrer">
+  </iframe>
+
+</section>
+
+<noscript>
+  JavaScript nesesè. JavaScript is required.
+</noscript>
+
+</main>
+
+<footer>
+
+  BSS1815 PRO-MAX DMP • PRO-MAX ACADÉMIE
+
+  <br>
+
+  BATI POU JODI A, PARE POU DEMEN. • DEVAN DEVAN NÈT.
+
+</footer>
+
+<script>
+
+(()=>{
+
+'use strict';
+
+const $=id=>document.getElementById(id);
+
+/* FOUR LANGUAGE SYSTEM */
+
+const labels={
+
+ht:[
+  '← AKÈY',
+  'Laboratwa pratik',
+  'Ekri kòd, teste li epi gade rezilta a. Egzekite sèlman kòd ou konprann.',
+  'Chwazi egzèsis',
+  'Chaje egzanp',
+  'KOU 03 — PWOGRAMASYON',
+  'Editè kòd',
+  'EGZEKITE',
+  'SOVE LOKALMAN',
+  'REKIPERE',
+  'VIDE EDITÈ YO',
+  'Rezilta',
+  'Kòd voye nan fenèt rezilta a.',
+  'Travay sove nan navigatè sa a.',
+  'Travay rekipere.',
+  'Pa gen travay sove.',
+  'Sovgad lokal pa disponib.',
+  'Editè yo vid.',
+  'Aksyon sa a ap ranplase kòd aktyèl la. Kontinye?'
+],
+
+fr:[
+  '← ACCUEIL',
+  'Laboratoire pratique',
+  'Écrivez et testez votre code. Exécutez uniquement du code que vous comprenez.',
+  'Choisir un exercice',
+  'Charger un exemple',
+  'COURS 03 — PROGRAMMATION',
+  'Éditeur de code',
+  'EXÉCUTER',
+  'SAUVEGARDER',
+  'RESTAURER',
+  'VIDER LES ÉDITEURS',
+  'Résultat',
+  'Code envoyé à la fenêtre de résultat.',
+  'Travail enregistré dans ce navigateur.',
+  'Travail restauré.',
+  'Aucun travail sauvegardé.',
+  'Stockage local indisponible.',
+  'Éditeurs vidés.',
+  'Cette action remplacera le code actuel. Continuer ?'
+],
+
+en:[
+  '← HOME',
+  'Practical Lab',
+  'Write and test code. Run only code you understand.',
+  'Choose an exercise',
+  'Load example',
+  'COURSE 03 — PROGRAMMING',
+  'Code editor',
+  'RUN CODE',
+  'SAVE LOCALLY',
+  'RESTORE',
+  'CLEAR EDITORS',
+  'Preview',
+  'Code sent to preview.',
+  'Work saved in this browser.',
+  'Work restored.',
+  'No saved work.',
+  'Local storage unavailable.',
+  'Editors cleared.',
+  'This action replaces current code. Continue?'
+],
+
+es:[
+  '← INICIO',
+  'Laboratorio práctico',
+  'Escribe y prueba código. Ejecuta solo código que comprendas.',
+  'Elige un ejercicio',
+  'Cargar ejemplo',
+  'CURSO 03 — PROGRAMACIÓN',
+  'Editor de código',
+  'EJECUTAR',
+  'GUARDAR',
+  'RESTAURAR',
+  'VACIAR EDITORES',
+  'Resultado',
+  'Código enviado a la vista previa.',
+  'Trabajo guardado en este navegador.',
+  'Trabajo restaurado.',
+  'No hay trabajo guardado.',
+  'Almacenamiento local no disponible.',
+  'Editores vacíos.',
+  'Esta acción sustituye el código actual. ¿Continuar?'
+]
+
+};
+
+/* PRACTICAL EXERCISES */
+
+const tasks={
+
+ht:[
+  'Ajoute yon dezyèm paragraf ak yon lis twa eleman.',
+  'Chanje gwosè tit la, espas ak fòm kat la.',
+  'Ajoute yon bouton pou remete kontè a sou zewo.'
+],
+
+fr:[
+  'Ajoutez un deuxième paragraphe et une liste de trois éléments.',
+  'Modifiez la taille du titre, les espaces et la forme de la carte.',
+  'Ajoutez un bouton pour remettre le compteur à zéro.'
+],
+
+en:[
+  'Add a second paragraph and a list of three items.',
+  'Change the heading size, spacing and card shape.',
+  'Add a button that resets the counter to zero.'
+],
+
+es:[
+  'Añade un segundo párrafo y una lista de tres elementos.',
+  'Cambia el tamaño del título, los espacios y la forma de la tarjeta.',
+  'Añade un botón para reiniciar el contador a cero.'
+]
+
+};
+
+/* CODE EXAMPLES */
+
+const base='body { background: #080808; color: #ffb347; font-family: Arial; padding: 24px; }';
+
+const examples=[
+
+  [
+    '<h1>PRO-MAX</h1>\n<p>HTML</p>',
+    base,
+    ''
+  ],
+
+  [
+    '<article class="card">\n  <h1>PRO-MAX</h1>\n  <p>CSS</p>\n</article>',
+
+    base+'\n.card { border: 2px solid #ff8c00; padding: 20px; border-radius: 12px; }',
+
+    ''
+  ],
+
+  [
+    '<h1>JavaScript</h1>\n<button id="add">+1</button>\n<p id="count">0</p>',
+
+    base+'\nbutton { background: #ff8c00; color: #000; padding: 12px; border: 0; }',
+
+    'let count = 0;\ndocument.getElementById("add").onclick = () => {\n  count++;\n  document.getElementById("count").textContent = count;\n};'
+  ]
+
+];
+
+/* APPLICATION STATE */
+
+const ids=[
+  'htmlCode',
+  'cssCode',
+  'jsCode'
+];
+
+const ui=[
+  'home',
+  'title',
+  'intro',
+  'choose',
+  'load',
+  'course',
+  'editorTitle',
+  'run',
+  'save',
+  'restore',
+  'clear',
+  'previewTitle'
+];
+
+const key='promax-technology-lab-v1';
+
+let lang='ht';
+
+let message=null;
+
+const valid=l=>
+  Object.prototype.hasOwnProperty.call(labels,l);
+
+/* STATUS SYSTEM */
+
+function status(n){
+
+  message=n;
+
+  $('status').textContent=
+    n===null?'':labels[lang][n];
+
+}
+
+/* ACTIVE LANGUAGE SWITCHER */
+
+function setLanguage(l){
+
+  if(!valid(l))return;
+
+  lang=l;
+
+  document.documentElement.lang=l;
+
+  ui.forEach((id,i)=>{
+
+    $(id).textContent=labels[l][i];
+
+  });
+
+  document.querySelectorAll('[data-lang]')
+    .forEach(b=>{
+
+      b.setAttribute(
+        'aria-pressed',
+        String(b.dataset.lang===l)
+      );
+
+    });
+
+  $('task').textContent=
+    tasks[l][Number($('exercise').value)];
+
+  status(message);
+
+  try{
+
+    localStorage.setItem(
+      'promax-technology-language',
+      l
+    );
+
+  }catch(e){}
+
+}
+
+/* EDITOR SYSTEM */
+
+function values(){
+
+  return ids.map(id=>$(id).value);
+
+}
+
+function fill(v){
+
+  ids.forEach((id,i)=>{
+
+    $(id).value=v[i];
+
+  });
+
+}
+
+/* SANDBOXED CODE PREVIEW */
+
+function run(){
+
+  const [html,css,js]=values();
+
+  const encode=s=>
+    JSON.stringify(s).replace(/</g,'\\u003c');
+
+  const boot=
+    'const style=document.createElement("style");'+
+    'style.textContent='+encode(css)+';'+
+    'document.head.append(style);'+
+    'const script=document.createElement("script");'+
+    'script.textContent='+encode(js)+';'+
+    'document.body.append(script);';
+
+  $('preview').srcdoc=
+    '<!DOCTYPE html>'+
+    '<html><head>'+
+    '<meta charset="UTF-8">'+
+    '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data:; connect-src \'none\'; form-action \'none\'; base-uri \'none\'">'+
+    '<style>body{background:#080808;color:#ffb347;font-family:Arial}</style>'+
+    '</head><body>'+
+    html+
+    '<script>'+
+    boot+
+    '</scr'+'ipt>'+
+    '</body></html>';
+
+  status(12);
+
+}
+
+/* ACTIVE LANGUAGE BUTTONS */
+
+$('languages').onclick=e=>{
+
+  const b=e.target.closest('[data-lang]');
+
+  if(b)setLanguage(b.dataset.lang);
+
+};
+
+/* EXERCISE SELECTOR */
+
+$('exercise').onchange=()=>{
+
+  $('task').textContent=
+    tasks[lang][Number($('exercise').value)];
+
+};
+
+/* LOAD EXAMPLE */
+
+$('load').onclick=()=>{
+
+  if(
+    values().some(v=>v.trim())&&
+    !confirm(labels[lang][18])
+  )return;
+
+  fill(
+    examples[Number($('exercise').value)]
+  );
+
+  run();
+
+};
+
+/* RUN CODE */
+
+$('run').onclick=run;
+
+/* SAVE STUDENT WORK */
+
+$('save').onclick=()=>{
+
+  try{
+
+    localStorage.setItem(
+
+      key,
+
+      JSON.stringify({
+
+        code:values(),
+
+        exercise:Number($('exercise').value)
+
+      })
+
+    );
+
+    status(13);
+
+  }catch(e){
+
+    status(16);
+
+  }
+
+};
+
+/* RESTORE STUDENT WORK */
+
+$('restore').onclick=()=>{
+
+  try{
+
+    const s=JSON.parse(
+      localStorage.getItem(key)||'null'
+    );
+
+    if(
+      !s||
+      !Array.isArray(s.code)||
+      s.code.length!==3||
+      !s.code.every(v=>typeof v==='string')
+    ){
+
+      status(15);
+
+      return;
+
+    }
+
+    fill(s.code);
+
+    if(
+      Number.isInteger(s.exercise)&&
+      s.exercise>=0&&
+      s.exercise<=2
+    ){
+
+      $('exercise').value=String(s.exercise);
+
+    }
+
+    $('exercise').onchange();
+
+    run();
+
+    status(14);
+
+  }catch(e){
+
+    status(16);
+
+  }
+
+};
+
+/* CLEAR EDITORS */
+
+$('clear').onclick=()=>{
+
+  if(
+    values().some(v=>v.trim())&&
+    !confirm(labels[lang][18])
+  )return;
+
+  fill(['','','']);
+
+  run();
+
+  status(17);
+
+};
+
+/* INITIALIZATION */
+
+try{
+
+  const l=localStorage.getItem(
+    'promax-technology-language'
+  );
+
+  if(valid(l))lang=l;
+
+}catch(e){}
+
+fill(examples[0]);
+
+setLanguage(lang);
+
+run();
+
+status(null);
+
+})();
+
+</script>
+
+</body>
+</html>
