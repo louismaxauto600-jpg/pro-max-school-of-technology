@@ -2,1203 +2,581 @@
 <html lang="ht">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080808">
-
-<title>Course 01 | PRO-MAX SCHOOL OF TECHNOLOGY</title>
-
-<link rel="icon"
-      href="pro-max-school-of-technology.png"
-      type="image/png">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01 COMPUTER FUNDAMENTALS | PRO-MAX SCHOOL OF TECHNOLOGY</title>
+<link rel="icon" href="pro-max-school-of-technology.jpg">
 <style>
-:root{
-  color-scheme:dark;
-  --orange:#ff8c00;
-  --apricot:#ffb347;
-  --text:#ffca91;
-  --border:#87420d;
-}
-
 *{box-sizing:border-box}
-
+html{scroll-behavior:smooth}
 body{
-  margin:0;
-  font:16px/1.6 Arial,sans-serif;
-  color:var(--text);
-  background:radial-gradient(
-    ellipse at top,#281305,#080808 55%,#000
-  );
-  min-height:100vh;
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(145deg,#382000,#080808 35%,#000);
+color:#ffb347;
+min-height:100vh;
 }
-
-header,main,footer{
-  max-width:1100px;
-  margin:auto;
-  padding:24px;
-}
-
 header{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  justify-content:space-between;
-  gap:16px;
-  border-bottom:1px solid var(--border);
+padding:20px;
+background:#050505;
+border-bottom:2px solid #ff8c00;
+text-align:center;
 }
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:14px;
-  color:var(--orange);
-  font-weight:bold;
-  text-decoration:none;
+.logo{
+width:130px;
+height:130px;
+object-fit:contain;
+border-radius:50%;
+border:2px solid #ff8c00;
 }
-
-.brand img{
-  width:78px;
-  height:78px;
-  object-fit:contain;
-  border-radius:12px;
+h1,h2,h3{color:#ff8c00}
+.container{max-width:1100px;margin:auto;padding:20px}
+.hero{text-align:center;padding:45px 15px}
+.hero h1{font-size:clamp(32px,6vw,60px)}
+.languages,.actions{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin:20px 0;
 }
-
-.brand span{
-  display:block;
-  font-size:12px;
-  letter-spacing:1px;
-}
-
 button,.btn{
-  font:inherit;
-  font-weight:bold;
-  cursor:pointer;
-  background:#100800;
-  color:var(--apricot);
-  border:1px solid var(--border);
-  border-radius:8px;
-  padding:9px 15px;
-  text-decoration:none;
-  display:inline-block;
+display:inline-block;
+padding:13px 20px;
+background:#ff8c00;
+color:#000;
+border:1px solid #ffb347;
+border-radius:8px;
+font-weight:bold;
+font-family:Arial,sans-serif;
+text-decoration:none;
+cursor:pointer;
 }
-
-button:hover,
-.btn:hover,
-button[aria-pressed=true]{
-  background:var(--orange);
-  color:#000;
+button:hover,.btn:hover{
+background:#ffb347;
+box-shadow:0 0 15px #ff8c00;
 }
-
-button:focus-visible,
-a:focus-visible,
-input:focus-visible{
-  outline:2px solid var(--apricot);
-  outline-offset:4px;
-}
-
 button:disabled{
-  opacity:.5;
-  cursor:not-allowed;
+opacity:.4;
+cursor:not-allowed;
 }
-
-h1,h2,h3{
-  color:var(--orange);
-  line-height:1.2;
+.languages button{
+background:#111;
+color:#ff8c00;
 }
-
-h1{
-  font-size:clamp(30px,5vw,54px);
-  margin:12px 0;
+.languages button.active{
+background:#ff8c00;
+color:#000;
 }
-
-h2{font-size:25px}
-h3{font-size:19px}
-
-.panel{
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:24px;
-  margin:20px 0;
-  background:linear-gradient(
-    135deg,#1b0d03,#080808
-  );
+.panel,.lesson{
+background:linear-gradient(135deg,#211200,#080808);
+border:1px solid #ff8c00;
+border-radius:15px;
+padding:25px;
+margin:20px 0;
+line-height:1.8;
 }
-
-.tag{
-  letter-spacing:2px;
-  font-size:12px;
-  font-weight:bold;
-  color:var(--orange);
+.number{
+font-size:35px;
+font-weight:bold;
+color:#ff8c00;
 }
-
-.layout{
-  display:grid;
-  grid-template-columns:280px minmax(0,1fr);
-  gap:20px;
+.progress-track{
+height:16px;
+background:#201500;
+border:1px solid #ff8c00;
+border-radius:20px;
+overflow:hidden;
 }
-
-.lessons{
-  display:grid;
-  gap:10px;
-  align-content:start;
+#progressBar{
+height:100%;
+width:0;
+background:#ff8c00;
+transition:width .3s;
 }
-
-.lessons button{
-  text-align:left;
-  width:100%;
+.exercise{
+padding:15px;
+border-left:4px solid #ff8c00;
+background:#180e00;
+margin:20px 0;
 }
-
-.bar{
-  height:10px;
-  background:#301806;
-  border-radius:12px;
-  overflow:hidden;
+.question{
+border-bottom:1px solid #794300;
+padding:15px 0;
 }
-
-.bar div{
-  height:100%;
-  background:linear-gradient(
-    90deg,#b85500,#ffb347
-  );
-  width:0;
-  transition:width .2s;
+.question label{
+display:block;
+padding:8px;
+cursor:pointer;
 }
-
-.actions{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin-top:20px;
+input[type=radio]{accent-color:#ff8c00}
+.done{
+background:#422600;
+color:#ffb347;
 }
-
-.practice{
-  border-left:3px solid var(--orange);
-  padding:12px 16px;
-  background:#100800;
-}
-
-fieldset{
-  border:1px solid var(--border);
-  border-radius:8px;
-  padding:15px;
-  margin:15px 0;
-  min-width:0;
-}
-
-legend{
-  font-weight:bold;
-  color:var(--orange);
-}
-
-label{
-  display:block;
-  padding:7px;
-  cursor:pointer;
-}
-
-input{
-  accent-color:var(--orange);
-}
-
-#result{
-  font-weight:bold;
-  color:var(--apricot);
-}
-
 footer{
-  text-align:center;
-  border-top:1px solid var(--border);
-  color:var(--orange);
-  font-size:13px;
-  font-weight:bold;
-}
-
-[hidden]{
-  display:none!important;
-}
-
-@media(max-width:720px){
-  .layout{
-    grid-template-columns:1fr;
-  }
-  header,main,footer{
-    padding:16px;
-  }
-  .panel{
-    padding:18px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce){
-  *{transition:none!important}
+text-align:center;
+padding:30px;
+border-top:1px solid #ff8c00;
 }
 </style>
 </head>
-
 <body>
 
 <header>
+<img class="logo"
+src="pro-max-school-of-technology.jpg"
+alt="PRO-MAX SCHOOL OF TECHNOLOGY">
 
-  <a class="brand" href="index.html">
+<h2>PRO-MAX SCHOOL OF TECHNOLOGY</h2>
+<p>PRO-MAX ACADÉMIE | BSS1815 PRO-MAX DMP</p>
 
-    <img src="pro-max-school-of-technology.png"
-         alt="Logo"
-         width="78"
-         height="78">
-
-    <div>
-      PRO-MAX
-      <span>SCHOOL OF TECHNOLOGY</span>
-    </div>
-
-  </a>
-
-  <div id="languages" aria-label="Language">
-
-    <button data-lang="ht" aria-pressed="true">KRE</button>
-    <button data-lang="fr" aria-pressed="false">FRA</button>
-    <button data-lang="en" aria-pressed="false">ENG</button>
-    <button data-lang="es" aria-pressed="false">ESP</button>
-
-  </div>
-
-</header>
-
-<main>
-
-<a class="btn" href="index.html" id="home">
-  ← AKÈY
-</a>
-
-<section class="panel">
-
-  <div class="tag">
-    PRO-MAX ACADÉMIE • COURSE 01
-  </div>
-
-  <h1 id="title">
-    Enfòmatik fondamantal
-  </h1>
-
-  <p id="intro"></p>
-
-  <p id="progress" role="status"></p>
-
-  <div class="bar"
-       id="bar"
-       role="progressbar"
-       aria-label="Progress"
-       aria-valuemin="0"
-       aria-valuemax="6"
-       aria-valuenow="0">
-
-    <div id="fill"></div>
-
-  </div>
-
-</section>
-
-<div class="layout">
-
-  <nav class="panel lessons"
-       id="lessons"
-       aria-label="Lessons">
-  </nav>
-
-  <article class="panel" id="lesson">
-
-    <h2 id="lessonTitle"></h2>
-
-    <p id="body1"></p>
-
-    <p id="body2"></p>
-
-    <div class="practice">
-
-      <h3 id="practiceTitle"></h3>
-
-      <p id="practice"></p>
-
-    </div>
-
-    <div class="actions">
-
-      <button id="complete" type="button"></button>
-
-      <button id="next" type="button"></button>
-
-    </div>
-
-  </article>
-
+<div class="languages">
+<button onclick="setLang('ht')" data-lang="ht">KRE</button>
+<button onclick="setLang('fr')" data-lang="fr">FRA</button>
+<button onclick="setLang('en')" data-lang="en">ENG</button>
+<button onclick="setLang('es')" data-lang="es">ESP</button>
 </div>
 
-<section class="panel" id="exam" hidden>
+<a class="btn" href="./index.html">HOME</a>
+</header>
 
-  <h2 id="examTitle"></h2>
+<main class="container">
 
-  <p id="examIntro"></p>
-
-  <form id="quiz"></form>
-
-  <p id="result" role="status"></p>
-
+<section class="hero">
+<span>COURSE 01 | BEGINNER</span>
+<h1>COMPUTER FUNDAMENTALS</h1>
+<p id="intro"></p>
+<div class="actions">
+<a class="btn" href="#lessons" id="start"></a>
+<a class="btn"
+href="https://bss1815promaxdmp.com/ai-center.html">
+AI CENTER — PROF AVATAR
+</a>
+</div>
 </section>
 
-<noscript>
-  JavaScript nesesè pou ouvri leson yo.
-  JavaScript is required.
-</noscript>
+<section class="panel">
+<h2 id="progressTitle"></h2>
+<h3 id="percent">0%</h3>
+<div class="progress-track">
+<div id="progressBar"></div>
+</div>
+<p id="progressText"></p>
+</section>
+
+<section id="lessons"></section>
+
+<section class="panel" id="exam">
+<h2 id="examTitle"></h2>
+<p id="examInstruction"></p>
+<form id="quiz"></form>
+<button id="submitQuiz" onclick="gradeQuiz()"></button>
+<h3 id="result" aria-live="polite"></h3>
+</section>
+
+<section class="panel">
+<h2 id="completionTitle"></h2>
+<p id="completionMessage"></p>
+<div class="actions">
+<button id="nextCourse" disabled
+onclick="location.href='./course-02.html'">
+02 — OFFICE AND PRODUCTIVITY
+</button>
+<a class="btn" href="./index.html">HOME</a>
+</div>
+</section>
 
 </main>
 
 <footer>
-
-  BSS1815 PRO-MAX DMP • PRO-MAX ACADÉMIE
-
-  <br>
-
-  BATI POU JODI A, PARE POU DEMEN. • DEVAN DEVAN NÈT.
-
+<h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+<p>PRO-MAX ACADÉMIE</p>
+<p>BSS1815 PRO-MAX DMP</p>
+<strong>DEVAN DEVAN NÈT</strong>
+<p>© 2026 — All Rights Reserved</p>
 </footer>
 
 <script>
 "use strict";
 
-/* =========================================
-   COURSE 01 — LANGUAGE SYSTEM
-========================================= */
+const content = {
+ht:{
+intro:"Aprann fondasyon enfòmatik ak itilizasyon òdinatè.",
+start:"KÒMANSE KOU A",
+progress:"PWOGRÈ ETIDYAN",
+lesson:"LESON",
+exercise:"EGZÈSIS PRATIK",
+complete:"MAKE LESON AN FINI",
+done:"LESON FINI",
+exam:"EGZAMEN FINAL",
+instruction:"Fini 6 leson yo epi jwenn omwen 5 bon repons sou 6.",
+submit:"SOUMÈT EGZAMEN AN",
+completion:"FINISMAN KOU A",
+passed:"FELISITASYON! OU FINI KOU 01.",
+pending:"Fini tout leson yo epi pase egzamen final la.",
+failed:"Eseye ankò.",
+lessons:[
+[
+"Entwodiksyon nan enfòmatik",
+"Yon òdinatè se yon aparèy elektwonik ki resevwa, trete, estoke epi prezante enfòmasyon. Kat operasyon prensipal li se antre done, tretman, depo ak sòti done.",
+"Idantifye 3 aparèy enfòmatik ou itilize chak jou."
+],
+[
+"Konpozan fizik òdinatè",
+"Hardware se tout pati fizik òdinatè a. CPU trete enstriksyon, RAM kenbe done tanporèman, SSD oswa HDD estoke fichye. Klavye ak sourit sèvi pou antre done, monitè sèvi pou prezante enfòmasyon.",
+"Idantifye CPU, RAM, SSD, monitè, klavye ak sourit."
+],
+[
+"Lojisyèl ak sistèm operasyon",
+"Software se pwogram ki bay òdinatè enstriksyon. Windows, macOS ak Linux se sistèm operasyon ki jere aparèy la. Word ak navigatè entènèt se aplikasyon.",
+"Idantifye sistèm operasyon ki enstale sou aparèy ou."
+],
+[
+"Jesyon fichye ak dosye",
+"Yon fichye estoke enfòmasyon. Yon dosye òganize fichye yo. Ou kapab kreye, kopye, deplase, chanje non epi efase fichye.",
+"Kreye yon dosye PRO-MAX epi mete yon dokiman ladan l."
+],
+[
+"Entènèt ak kominikasyon dijital",
+"Entènèt konekte rezo atravè lemond. Yon navigatè pèmèt ou vizite sit entènèt. Imèl pèmèt ou voye mesaj ak dokiman.",
+"Louvri yon navigatè epi chèche yon resous edikatif."
+],
+[
+"Sekirite enfòmatik",
+"Pwoteje enfòmasyon ou avèk modpas solid, verifikasyon an de etap, mizajou lojisyèl ak kopi sovgad. Pa klike sou lyen sispèk ni pataje modpas.",
+"Aktive verifikasyon an de etap sou yon kont ou itilize."
+]
+],
+questions:[
+["Kisa yon òdinatè trete?",["Done","Gaz","Dlo"]],
+["Ki konpozan ki trete enstriksyon?",["CPU","Monitè","Sourit"]],
+["Kilès ki yon sistèm operasyon?",["Windows","Klavye","SSD"]],
+["Kisa ki òganize fichye?",["Dosye","Monitè","CPU"]],
+["Ki zouti ki pèmèt ou vizite sit entènèt?",["Navigatè","Enprimant","RAM"]],
+["Ki metòd ki amelyore sekirite?",["Verifikasyon an de etap","Pataje modpas","Klike tout lyen"]]
+]
+},
 
-const ui={
+fr:{
+intro:"Apprenez les bases de l'informatique et de l'utilisation des ordinateurs.",
+start:"COMMENCER LE COURS",
+progress:"PROGRESSION",
+lesson:"LEÇON",
+exercise:"EXERCICE PRATIQUE",
+complete:"TERMINER LA LEÇON",
+done:"LEÇON TERMINÉE",
+exam:"EXAMEN FINAL",
+instruction:"Terminez les 6 leçons et obtenez au moins 5 bonnes réponses sur 6.",
+submit:"SOUMETTRE L'EXAMEN",
+completion:"VALIDATION DU COURS",
+passed:"FÉLICITATIONS ! COURS 01 TERMINÉ.",
+pending:"Terminez les leçons et réussissez l'examen.",
+failed:"Réessayez.",
+lessons:[
+[
+"Introduction à l'informatique",
+"Un ordinateur reçoit, traite, stocke et restitue des informations. Ses quatre opérations principales sont l'entrée, le traitement, le stockage et la sortie des données.",
+"Identifiez trois appareils informatiques."
+],
+[
+"Matériel informatique",
+"Le matériel désigne les composants physiques. Le processeur traite les instructions, la RAM conserve temporairement les données et le SSD ou HDD assure leur stockage.",
+"Identifiez le processeur, la RAM, le SSD, l'écran et le clavier."
+],
+[
+"Logiciels et systèmes d'exploitation",
+"Les logiciels donnent des instructions à l'ordinateur. Windows, macOS et Linux sont des systèmes d'exploitation. Word et les navigateurs sont des applications.",
+"Identifiez votre système d'exploitation."
+],
+[
+"Gestion des fichiers et dossiers",
+"Un fichier contient des informations. Un dossier organise les fichiers. On peut créer, copier, déplacer, renommer et supprimer des fichiers.",
+"Créez un dossier PRO-MAX et ajoutez un document."
+],
+[
+"Internet et communication numérique",
+"Internet relie les réseaux du monde entier. Un navigateur permet de consulter des sites et le courrier électronique permet d'envoyer des messages.",
+"Recherchez une ressource éducative sur Internet."
+],
+[
+"Sécurité informatique",
+"Utilisez des mots de passe robustes, l'authentification à deux facteurs, les mises à jour et les sauvegardes. Évitez les liens suspects.",
+"Activez l'authentification à deux facteurs."
+]
+],
+questions:[
+["Que traite un ordinateur?",["Les données","Le gaz","L'eau"]],
+["Quel composant traite les instructions?",["CPU","Écran","Souris"]],
+["Quel est un système d'exploitation?",["Windows","Clavier","SSD"]],
+["Qu'est-ce qui organise les fichiers?",["Dossier","Écran","CPU"]],
+["Quel outil permet de consulter les sites?",["Navigateur","Imprimante","RAM"]],
+["Quelle méthode améliore la sécurité?",["Authentification à deux facteurs","Partager les mots de passe","Cliquer sur tous les liens"]]
+]
+},
 
- ht:[
-   "Enfòmatik fondamantal",
-   "Kou debaz: konprann òdinatè, òganize fichye, navige epi travay an sekirite.",
-   "AKÈY",
-   "Leson fini",
-   "Egzèsis pratik",
-   "Make leson an fini",
-   "Leson fini ✓",
-   "Pwochen leson",
-   "Egzamen final",
-   "Reponn 6 kesyon yo. Fòk ou jwenn omwen 5 bon repons sou 6.",
-   "Soumèt egzamen",
-   "Rezilta",
-   "Ou pase egzamen an!",
-   "Revize leson yo epi eseye ankò.",
-   "Pwogrè a rete sou navigatè sa a."
- ],
+en:{
+intro:"Learn the essential foundations of computers and digital technology.",
+start:"START COURSE",
+progress:"STUDENT PROGRESS",
+lesson:"LESSON",
+exercise:"PRACTICAL EXERCISE",
+complete:"MARK LESSON COMPLETE",
+done:"LESSON COMPLETED",
+exam:"FINAL EXAM",
+instruction:"Complete all 6 lessons and answer at least 5 of 6 questions correctly.",
+submit:"SUBMIT EXAM",
+completion:"COURSE COMPLETION",
+passed:"CONGRATULATIONS! COURSE 01 COMPLETED.",
+pending:"Complete all lessons and pass the final exam.",
+failed:"Please try again.",
+lessons:[
+[
+"Introduction to Computers",
+"A computer is an electronic device that receives, processes, stores and outputs information. Its four basic operations are input, processing, storage and output.",
+"Identify three computing devices you use every day."
+],
+[
+"Computer Hardware",
+"Hardware includes physical components. The CPU processes instructions, RAM temporarily holds data, and SSDs or HDDs store files. Keyboards and mice provide input, while monitors display output.",
+"Identify the CPU, RAM, SSD, monitor, keyboard and mouse."
+],
+[
+"Software and Operating Systems",
+"Software provides instructions to computers. Windows, macOS and Linux are operating systems that manage computer resources. Word processors and web browsers are applications.",
+"Identify the operating system installed on your device."
+],
+[
+"Files and Folder Management",
+"Files contain information. Folders organize files. Users can create, copy, move, rename and delete files.",
+"Create a folder named PRO-MAX and place a document inside."
+],
+[
+"Internet and Digital Communication",
+"The internet connects networks worldwide. Web browsers access websites, while email allows people to exchange messages and documents.",
+"Use a web browser to find an educational resource."
+],
+[
+"Computer Security and Best Practices",
+"Protect your information with strong passwords, two-factor authentication, software updates and backups. Avoid suspicious links and never share passwords.",
+"Enable two-factor authentication on one of your accounts."
+]
+],
+questions:[
+["What does a computer process?",["Data","Gas","Water"]],
+["Which component processes instructions?",["CPU","Monitor","Mouse"]],
+["Which is an operating system?",["Windows","Keyboard","SSD"]],
+["What organizes files?",["Folder","Monitor","CPU"]],
+["What tool accesses websites?",["Browser","Printer","RAM"]],
+["Which method improves security?",["Two-factor authentication","Sharing passwords","Clicking every link"]]
+]
+},
 
- fr:[
-   "Informatique fondamentale",
-   "Cours de base : comprendre l’ordinateur, organiser les fichiers, naviguer et travailler en sécurité.",
-   "ACCUEIL",
-   "Leçons terminées",
-   "Exercice pratique",
-   "Terminer la leçon",
-   "Leçon terminée ✓",
-   "Leçon suivante",
-   "Examen final",
-   "Répondez aux 6 questions. Il faut au moins 5 bonnes réponses sur 6.",
-   "Soumettre",
-   "Résultat",
-   "Examen réussi !",
-   "Révisez et réessayez.",
-   "Progression conservée dans ce navigateur."
- ],
-
- en:[
-   "Computer Fundamentals",
-   "Basic course: understand computers, organize files, browse and work safely.",
-   "HOME",
-   "Lessons completed",
-   "Practical exercise",
-   "Mark lesson complete",
-   "Lesson completed ✓",
-   "Next lesson",
-   "Final exam",
-   "Answer all 6 questions. At least 5 correct answers out of 6 are required.",
-   "Submit exam",
-   "Score",
-   "You passed the exam!",
-   "Review the lessons and try again.",
-   "Progress is stored in this browser."
- ],
-
- es:[
-   "Informática fundamental",
-   "Curso básico: comprende el ordenador, organiza archivos, navega y trabaja con seguridad.",
-   "INICIO",
-   "Lecciones completadas",
-   "Ejercicio práctico",
-   "Marcar como completada",
-   "Lección completada ✓",
-   "Siguiente lección",
-   "Examen final",
-   "Responde las 6 preguntas. Necesitas al menos 5 respuestas correctas de 6.",
-   "Enviar examen",
-   "Resultado",
-   "¡Aprobaste el examen!",
-   "Repasa las lecciones e inténtalo otra vez.",
-   "El progreso se guarda en este navegador."
- ]
-
+es:{
+intro:"Aprenda los fundamentos de la informática y la tecnología digital.",
+start:"COMENZAR CURSO",
+progress:"PROGRESO DEL ESTUDIANTE",
+lesson:"LECCIÓN",
+exercise:"EJERCICIO PRÁCTICO",
+complete:"MARCAR COMO COMPLETADA",
+done:"LECCIÓN COMPLETADA",
+exam:"EXAMEN FINAL",
+instruction:"Complete las 6 lecciones y responda correctamente al menos 5 de 6 preguntas.",
+submit:"ENVIAR EXAMEN",
+completion:"FINALIZACIÓN DEL CURSO",
+passed:"¡FELICIDADES! CURSO 01 COMPLETADO.",
+pending:"Complete las lecciones y apruebe el examen.",
+failed:"Inténtelo nuevamente.",
+lessons:[
+[
+"Introducción a las computadoras",
+"Una computadora recibe, procesa, almacena y presenta información. Sus operaciones básicas son entrada, procesamiento, almacenamiento y salida.",
+"Identifique tres dispositivos informáticos."
+],
+[
+"Hardware de computadoras",
+"El hardware incluye componentes físicos. La CPU procesa instrucciones, la RAM conserva datos temporalmente y el SSD o HDD almacena archivos.",
+"Identifique la CPU, RAM, SSD, monitor y teclado."
+],
+[
+"Software y sistemas operativos",
+"El software proporciona instrucciones. Windows, macOS y Linux son sistemas operativos. Los procesadores de texto y navegadores son aplicaciones.",
+"Identifique su sistema operativo."
+],
+[
+"Administración de archivos y carpetas",
+"Los archivos contienen información y las carpetas organizan archivos. Es posible crear, copiar, mover, renombrar y eliminar archivos.",
+"Cree una carpeta PRO-MAX y agregue un documento."
+],
+[
+"Internet y comunicación digital",
+"Internet conecta redes mundialmente. Los navegadores permiten visitar sitios web y el correo electrónico permite enviar mensajes y documentos.",
+"Busque un recurso educativo en Internet."
+],
+[
+"Seguridad informática",
+"Utilice contraseñas seguras, autenticación de dos factores, actualizaciones y copias de seguridad. Evite enlaces sospechosos.",
+"Active la autenticación de dos factores."
+]
+],
+questions:[
+["¿Qué procesa una computadora?",["Datos","Gas","Agua"]],
+["¿Qué componente procesa instrucciones?",["CPU","Monitor","Ratón"]],
+["¿Cuál es un sistema operativo?",["Windows","Teclado","SSD"]],
+["¿Qué organiza los archivos?",["Carpeta","Monitor","CPU"]],
+["¿Qué herramienta permite visitar sitios web?",["Navegador","Impresora","RAM"]],
+["¿Qué método mejora la seguridad?",["Autenticación de dos factores","Compartir contraseñas","Abrir todos los enlaces"]]
+]
+}
 };
 
-/* =========================================
-   COURSE CONTENT — FOUR LANGUAGES
-========================================= */
+const STORAGE_KEY="promax_technology_course_01";
 
-const content={
+let state={lang:"ht",completed:[],passed:false};
 
-/* KREYÒL AYISYEN */
+try{
+const saved=JSON.parse(localStorage.getItem(STORAGE_KEY));
+if(saved) state={...state,...saved};
+}catch(e){}
 
- ht:[
-
- [
-   "Entwodiksyon nan enfòmatik",
-
-   "Yon òdinatè resevwa done, trete yo, estoke yo epi bay rezilta. Klavye ak sourit se aparèy antre; ekran ak enprimant se aparèy sòti.",
-
-   "CPU a egzekite enstriksyon. RAM kenbe done tanporè pandan travay la; SSD oswa HDD konsève fichye menm lè òdinatè a etenn. Hardware se pati fizik; software se pwogram yo.",
-
-   "Idantifye 3 pati fizik ak 3 pwogram sou òdinatè ou. Ekri fonksyon chak youn."
- ],
-
- [
-   "Windows ak macOS",
-
-   "Sistèm eksplwatasyon an jere aparèy, fichye ak aplikasyon. Windows sèvi ak Start ak File Explorer; macOS sèvi ak Finder ak Dock.",
-
-   "Louvri aplikasyon, chanje fenèt, minimize epi fèmen yo. Sèvi ak Settings oswa System Settings pou ajiste ekran, son ak mizajou. Fèmen òdinatè a nòmalman ak Shut Down.",
-
-   "Louvri paramèt sistèm ou, jwenn enfòmasyon sou RAM ak vèsyon sistèm nan, epi ekri yo."
- ],
-
- [
-   "Jesyon fichye ak dosye",
-
-   "Yon fichye gen yon non ak souvan yon ekstansyon, tankou .pdf, .png oswa .txt. Dosye pèmèt ou gwoupe fichye. Copy kreye yon kopi; Move deplase fichye orijinal la.",
-
-   "Sèvi ak Ctrl+C/Ctrl+V sou Windows oswa Command+C/Command+V sou macOS. Mete fichye enpòtan nan sovgad separe. Verifye fichye a anvan ou efase li.",
-
-   "Kreye yon dosye PRO-MAX, yon sous-dosye LESON-01, yon fichye tèks epi fè yon kopi li."
- ],
-
- [
-   "Entènèt ak imèl",
-
-   "Navigatè a louvri sit entènèt; motè rechèch la ede jwenn paj. Yon URL se adrès resous la. HTTPS pwoteje koneksyon an, men li pa garanti sit la onèt.",
-
-   "Imèl gen adrès moun k ap resevwa a, sijè, mesaj ak pyès atache. Verifye adrès destinatè ak fichye anvan ou voye. Pa ouvri atachman ou pa t atann.",
-
-   "Prepare yon imèl tès pou tèt ou ak yon sijè, yon mesaj kout ak fichye leson an."
- ],
-
- [
-   "Sekirite dijital debaz",
-
-   "Itilize modpas long, inik ak yon jesyonè modpas. Aktive otantifikasyon plizyè faktè. Enstale mizajou sistèm ak aplikasyon pou korije feblès sekirite.",
-
-   "Phishing se yon tantativ pou twonpe moun pou jwenn enfòmasyon oswa aksè. Verifye moun ki voye mesaj la sou yon lòt kanal, pa klike sou lyen sispèk epi fè sovgad regilyèman.",
-
-   "Egzamine yon mesaj tès san klike sou lyen li. Idantifye twa siy ki ka fè w sispèk."
- ],
-
- [
-   "Pwojè pratik",
-
-   "Konbine sa ou aprann yo: òganize yon dosye, ekri yon ti dokiman, chèche yon resous sou entènèt epi konsève referans li.",
-
-   "Fè yon kopi sovgad, verifye non fichye ak destinatè imèl ou. Evalye si travay la byen òganize, klè, fasil pou jwenn epi an sekirite.",
-
-   "Kreye dosye FINAL-PROJECT ak yon dokiman ki rezime 5 leson yo, yon referans entènèt ak yon kopi sovgad. Fè yon imèl tès pou tèt ou."
- ]
-
- ],
-
-/* FRANÇAIS */
-
- fr:[
-
- [
-   "Introduction à l’informatique",
-
-   "Un ordinateur reçoit, traite, stocke et restitue des données. Clavier et souris sont des périphériques d’entrée ; écran et imprimante sont des sorties.",
-
-   "Le CPU exécute les instructions. La RAM est temporaire ; le SSD ou disque dur conserve les fichiers hors tension. Le matériel est physique ; les logiciels sont des programmes.",
-
-   "Identifiez 3 composants et 3 logiciels et notez leurs fonctions."
- ],
-
- [
-   "Windows et macOS",
-
-   "Le système d’exploitation gère périphériques, fichiers et applications. Windows utilise Démarrer et Explorateur ; macOS utilise Finder et Dock.",
-
-   "Ouvrez, changez, réduisez et fermez les fenêtres. Utilisez les paramètres pour l’écran, le son et les mises à jour. Arrêtez normalement l’ordinateur.",
-
-   "Trouvez la quantité de RAM et la version du système dans les paramètres."
- ],
-
- [
-   "Gestion des fichiers",
-
-   "Un fichier possède un nom et souvent une extension (.pdf, .png, .txt). Les dossiers regroupent les fichiers. Copier duplique ; déplacer change leur emplacement.",
-
-   "Utilisez Ctrl+C/Ctrl+V sous Windows ou Command+C/Command+V sous macOS. Sauvegardez les fichiers importants séparément. Vérifiez avant de supprimer.",
-
-   "Créez PRO-MAX, un sous-dossier LESON-01, un fichier texte et sa copie."
- ],
-
- [
-   "Internet et e-mail",
-
-   "Le navigateur ouvre les sites ; le moteur de recherche aide à trouver des pages. Une URL indique une adresse. HTTPS protège la connexion sans garantir l’honnêteté du site.",
-
-   "Un e-mail contient destinataire, objet, message et éventuellement des pièces jointes. Vérifiez l’adresse et les fichiers avant l’envoi. Méfiez-vous des pièces jointes inattendues.",
-
-   "Préparez un e-mail de test à vous-même avec objet, message et fichier de la leçon."
- ],
-
- [
-   "Sécurité numérique",
-
-   "Utilisez des mots de passe longs et uniques et un gestionnaire. Activez l’authentification multifacteur. Installez les mises à jour de sécurité.",
-
-   "Le phishing tente de voler des données ou des accès par tromperie. Vérifiez l’expéditeur par un autre canal, évitez les liens suspects et sauvegardez régulièrement.",
-
-   "Examinez un message de test sans cliquer et trouvez trois signes suspects."
- ],
-
- [
-   "Projet pratique",
-
-   "Combinez les compétences : organisez un dossier, rédigez un document, recherchez une ressource et conservez sa référence.",
-
-   "Créez une sauvegarde, vérifiez les noms et le destinataire. Évaluez la clarté, l’organisation et la sécurité de votre travail.",
-
-   "Créez FINAL-PROJECT avec un résumé des 5 leçons, une référence Web et une sauvegarde. Envoyez-vous un e-mail de test."
- ]
-
- ],
-
-/* ENGLISH */
-
- en:[
-
- [
-   "Introduction to computing",
-
-   "A computer receives, processes, stores and outputs data. Keyboards and mice are input devices; monitors and printers are output devices.",
-
-   "The CPU executes instructions. RAM holds temporary working data; SSDs and hard drives retain files without power. Hardware is physical; software consists of programs.",
-
-   "Identify 3 hardware components and 3 software programs. Write down their functions."
- ],
-
- [
-   "Windows and macOS",
-
-   "An operating system manages devices, files and applications. Windows uses Start and File Explorer; macOS uses Finder and Dock.",
-
-   "Open, switch, minimize and close windows. Use Settings or System Settings for display, sound and updates. Shut down normally using the system menu.",
-
-   "Find your RAM capacity and operating system version in system settings."
- ],
-
- [
-   "File management",
-
-   "A file has a name and often an extension such as .pdf, .png or .txt. Folders group files. Copy duplicates a file; move changes its location.",
-
-   "Use Ctrl+C/Ctrl+V on Windows or Command+C/Command+V on macOS. Back up important files separately. Verify files before deleting them.",
-
-   "Create a PRO-MAX folder, a LESON-01 subfolder, a text file and a copy."
- ],
-
- [
-   "Internet and email",
-
-   "A browser opens websites; a search engine helps find pages. A URL is a resource address. HTTPS protects the connection but does not guarantee an honest site.",
-
-   "Email includes a recipient, subject, message and optional attachments. Verify addresses and files before sending. Avoid unexpected attachments.",
-
-   "Prepare a test email to yourself with a subject, short message and lesson file."
- ],
-
- [
-   "Basic digital security",
-
-   "Use long, unique passwords and a password manager. Enable multifactor authentication. Install security updates for your system and apps.",
-
-   "Phishing uses deception to obtain data or access. Verify the sender through another channel, avoid suspicious links and back up files regularly.",
-
-   "Inspect a test message without clicking its links. Identify three suspicious signs."
- ],
-
- [
-   "Practical project",
-
-   "Combine your skills: organize a folder, write a document, find an online resource and save its reference.",
-
-   "Create a backup and verify filenames and email recipients. Evaluate whether your work is organized, clear, easy to find and secure.",
-
-   "Create FINAL-PROJECT with a summary of the 5 lessons, a web reference and a backup. Send yourself a test email."
- ]
-
- ],
-
-/* ESPAÑOL */
-
- es:[
-
- [
-   "Introducción a la informática",
-
-   "Un ordenador recibe, procesa, almacena y entrega datos. Teclado y ratón son dispositivos de entrada; pantalla e impresora son de salida.",
-
-   "La CPU ejecuta instrucciones. La RAM guarda datos temporales; el SSD o disco duro conserva archivos sin energía. Hardware es físico; software son programas.",
-
-   "Identifica 3 componentes físicos y 3 programas. Escribe sus funciones."
- ],
-
- [
-   "Windows y macOS",
-
-   "El sistema operativo gestiona dispositivos, archivos y aplicaciones. Windows usa Inicio y Explorador; macOS usa Finder y Dock.",
-
-   "Abre, cambia, minimiza y cierra ventanas. Usa Ajustes para pantalla, sonido y actualizaciones. Apaga el ordenador desde el menú del sistema.",
-
-   "Busca la capacidad de RAM y la versión del sistema en Ajustes."
- ],
-
- [
-   "Gestión de archivos",
-
-   "Un archivo tiene nombre y a menudo extensión (.pdf, .png, .txt). Las carpetas agrupan archivos. Copiar duplica; mover cambia la ubicación.",
-
-   "Usa Ctrl+C/Ctrl+V en Windows o Command+C/Command+V en macOS. Haz copias de seguridad separadas. Verifica antes de borrar archivos.",
-
-   "Crea PRO-MAX, una subcarpeta LESON-01, un archivo de texto y una copia."
- ],
-
- [
-   "Internet y correo electrónico",
-
-   "El navegador abre sitios y el buscador ayuda a encontrar páginas. Una URL es una dirección. HTTPS protege la conexión, pero no garantiza un sitio honesto.",
-
-   "Un correo contiene destinatario, asunto, mensaje y archivos adjuntos opcionales. Verifica direcciones y archivos antes de enviar. Evita adjuntos inesperados.",
-
-   "Prepara un correo de prueba para ti con asunto, mensaje y archivo de la lección."
- ],
-
- [
-   "Seguridad digital básica",
-
-   "Usa contraseñas largas y únicas y un gestor. Activa la autenticación multifactor. Instala actualizaciones de seguridad del sistema y aplicaciones.",
-
-   "El phishing intenta obtener datos o acceso mediante engaño. Verifica al remitente por otro canal, evita enlaces sospechosos y realiza copias de seguridad.",
-
-   "Examina un mensaje de prueba sin pulsar enlaces. Identifica tres señales sospechosas."
- ],
-
- [
-   "Proyecto práctico",
-
-   "Combina las habilidades: organiza una carpeta, redacta un documento, busca un recurso en Internet y guarda su referencia.",
-
-   "Haz una copia de seguridad y verifica nombres y destinatarios. Evalúa la organización, claridad y seguridad del trabajo.",
-
-   "Crea FINAL-PROJECT con un resumen de las 5 lecciones, una referencia Web y una copia de seguridad. Envíate un correo de prueba."
- ]
-
- ]
-
-};
-
-/* =========================================
-   FINAL EXAM — FOUR LANGUAGES
-========================================= */
-
-const questions={
-
- ht:[
-
- ["Ki konpozan egzekite enstriksyon?",
-  "Ekran","CPU","Klavye"],
-
- ["Ki zouti macOS pou jere fichye?",
-  "Finder","Start","Enprimant"],
-
- ["Kisa Copy fè?",
-  "Efase fichye","Etenn òdinatè","Kreye yon kopi"],
-
- ["Kisa HTTPS pwoteje?",
-  "Koneksyon an","Tout sit kont fwod","Batri a"],
-
- ["Ki bon pratik sekirite?",
-  "Menm modpas tout kote",
-  "Otantifikasyon plizyè faktè",
-  "Klike tout lyen"],
-
- ["Ki bon pratik pou pwojè final la?",
-  "Efase orijinal la",
-  "Pa verifye fichye",
-  "Fè sovgad"]
-
- ],
-
- fr:[
-
- ["Quel composant exécute les instructions ?",
-  "Écran","CPU","Clavier"],
-
- ["Quel outil macOS gère les fichiers ?",
-  "Finder","Démarrer","Imprimante"],
-
- ["Que fait Copier ?",
-  "Supprime","Éteint","Duplique"],
-
- ["Que protège HTTPS ?",
-  "La connexion",
-  "Tous les sites contre la fraude",
-  "La batterie"],
-
- ["Quelle bonne pratique de sécurité ?",
-  "Même mot de passe partout",
-  "Authentification multifacteur",
-  "Cliquer sur tous les liens"],
-
- ["Quelle bonne pratique pour le projet ?",
-  "Supprimer l’original",
-  "Ne rien vérifier",
-  "Faire une sauvegarde"]
-
- ],
-
- en:[
-
- ["Which component executes instructions?",
-  "Monitor","CPU","Keyboard"],
-
- ["Which macOS tool manages files?",
-  "Finder","Start","Printer"],
-
- ["What does Copy do?",
-  "Deletes a file","Shuts down","Duplicates a file"],
-
- ["What does HTTPS protect?",
-  "The connection",
-  "All sites from fraud",
-  "The battery"],
-
- ["Which is a good security practice?",
-  "Reuse one password",
-  "Multifactor authentication",
-  "Click every link"],
-
- ["Which is a good project practice?",
-  "Delete the original",
-  "Skip verification",
-  "Create a backup"]
-
- ],
-
- es:[
-
- ["¿Qué componente ejecuta instrucciones?",
-  "Pantalla","CPU","Teclado"],
-
- ["¿Qué herramienta macOS gestiona archivos?",
-  "Finder","Inicio","Impresora"],
-
- ["¿Qué hace Copiar?",
-  "Borra archivos","Apaga el equipo","Duplica archivos"],
-
- ["¿Qué protege HTTPS?",
-  "La conexión",
-  "Todos los sitios del fraude",
-  "La batería"],
-
- ["¿Qué práctica mejora la seguridad?",
-  "Reutilizar contraseñas",
-  "Autenticación multifactor",
-  "Pulsar todos los enlaces"],
-
- ["¿Qué práctica es buena para el proyecto?",
-  "Borrar el original",
-  "No verificar nada",
-  "Hacer una copia de seguridad"]
-
- ]
-
-};
-
-/* =========================================
-   APPLICATION STATE
-========================================= */
-
-const correct=[1,0,2,0,1,2];
-
-const key="promax-tech-course01";
+if(!content[state.lang]) state.lang="ht";
 
 const $=id=>document.getElementById(id);
 
-let lang="ht";
-let current=0;
-let done=new Set();
-let answers={};
-let score=null;
-let storageOK=true;
-
-/* RESTORE STUDENT PROGRESS */
-
-try{
-
-  const saved=JSON.parse(
-    localStorage.getItem(key)||"{}"
-  );
-
-  if(Array.isArray(saved.done)){
-
-    done=new Set(
-      saved.done.filter(
-        i=>Number.isInteger(i)&&i>=0&&i<6
-      )
-    );
-
-  }
-
-  const l=localStorage.getItem(
-    "promax-technology-language"
-  );
-
-  if(Object.hasOwn(ui,l)){
-
-    lang=l;
-
-  }
-
-}catch(e){
-
-  storageOK=false;
-
-}
-
-/* SAVE STUDENT PROGRESS */
-
 function save(){
-
-  try{
-
-    localStorage.setItem(
-      key,
-      JSON.stringify({done:[...done]})
-    );
-
-    localStorage.setItem(
-      "promax-technology-language",
-      lang
-    );
-
-  }catch(e){
-
-    storageOK=false;
-
-  }
-
+try{
+localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
+}catch(e){}
 }
 
-function text(id,value){
-
-  $(id).textContent=value;
-
+function setLang(lang){
+state.lang=lang;
+save();
+render();
 }
 
-/* =========================================
-   RENDER LESSONS AND PROGRESS
-========================================= */
+function completeLesson(index){
+if(!state.completed.includes(index)){
+state.completed.push(index);
+}
+save();
+render();
+}
 
 function render(){
+const t=content[state.lang];
 
-  const u=ui[lang];
-  const data=content[lang];
-  const row=data[current];
+document.documentElement.lang=state.lang;
 
-  document.documentElement.lang=lang;
-
-  document.querySelectorAll("[data-lang]")
-    .forEach(b=>{
-
-      b.setAttribute(
-        "aria-pressed",
-        String(b.dataset.lang===lang)
-      );
-
-    });
-
-  text("home","← "+u[2]);
-
-  text("title",u[0]);
-
-  text("intro",u[1]);
-
-  text(
-    "progress",
-    u[3]+": "+done.size+"/6"+
-    (storageOK?" — "+u[14]:"")
-  );
-
-  $("fill").style.width=
-    done.size/6*100+"%";
-
-  $("bar").setAttribute(
-    "aria-valuenow",
-    done.size
-  );
-
-  $("bar").setAttribute(
-    "aria-label",
-    u[3]
-  );
-
-  $("lessons").replaceChildren();
-
-  data.forEach((r,i)=>{
-
-    const b=document.createElement("button");
-
-    b.type="button";
-
-    b.textContent=
-      (done.has(i)?"✓ ":"")+
-      (i+1)+". "+r[0];
-
-    b.setAttribute(
-      "aria-pressed",
-      String(i===current)
-    );
-
-    b.onclick=()=>{
-
-      current=i;
-
-      render();
-
-    };
-
-    $("lessons").append(b);
-
-  });
-
-  text(
-    "lessonTitle",
-    (current+1)+". "+row[0]
-  );
-
-  text("body1",row[1]);
-
-  text("body2",row[2]);
-
-  text("practiceTitle",u[4]);
-
-  text("practice",row[3]);
-
-  text(
-    "complete",
-    done.has(current)?u[6]:u[5]
-  );
-
-  $("complete").disabled=
-    done.has(current);
-
-  text("next",u[7]);
-
-  $("next").hidden=current===5;
-
-  $("exam").hidden=done.size!==6;
-
-  text("examTitle",u[8]);
-
-  text("examIntro",u[9]);
-
-  renderQuiz();
-
-}
-
-/* =========================================
-   RENDER FINAL EXAM
-========================================= */
-
-function renderQuiz(){
-
-  const form=$("quiz");
-
-  form.replaceChildren();
-
-  questions[lang].forEach((q,i)=>{
-
-    const fs=document.createElement(
-      "fieldset"
-    );
-
-    const lg=document.createElement(
-      "legend"
-    );
-
-    lg.textContent=(i+1)+". "+q[0];
-
-    fs.append(lg);
-
-    q.slice(1).forEach((choice,j)=>{
-
-      const label=document.createElement(
-        "label"
-      );
-
-      const input=document.createElement(
-        "input"
-      );
-
-      input.type="radio";
-
-      input.name="q"+i;
-
-      input.value=String(j);
-
-      input.required=true;
-
-      input.checked=answers[i]===j;
-
-      input.onchange=()=>{
-
-        answers[i]=j;
-
-        score=null;
-
-        text("result","");
-
-      };
-
-      label.append(
-        input,
-        document.createTextNode(" "+choice)
-      );
-
-      fs.append(label);
-
-    });
-
-    form.append(fs);
-
-  });
-
-  const submit=document.createElement(
-    "button"
-  );
-
-  submit.type="submit";
-
-  submit.textContent=ui[lang][10];
-
-  form.append(submit);
-
-  showScore();
-
-}
-
-/* =========================================
-   AUTOMATIC EXAM CORRECTION
-========================================= */
-
-function showScore(){
-
-  const u=ui[lang];
-
-  text(
-    "result",
-    score===null
-      ?""
-      :u[11]+": "+score+"/6 — "+
-      (score>=5?u[12]:u[13])
-  );
-
-}
-
-$("quiz").addEventListener("submit",e=>{
-
-  e.preventDefault();
-
-  if(
-    done.size!==6||
-    !correct.every(
-      (_,i)=>Object.hasOwn(answers,i)
-    )
-  )return;
-
-  score=correct.filter(
-    (v,i)=>answers[i]===v
-  ).length;
-
-  showScore();
-
+document.querySelectorAll("[data-lang]").forEach(button=>{
+button.classList.toggle(
+"active",button.dataset.lang===state.lang
+);
 });
 
-/* =========================================
-   ACTIVE LESSON BUTTONS
-========================================= */
+$("intro").textContent=t.intro;
+$("start").textContent=t.start;
+$("progressTitle").textContent=t.progress;
+$("examTitle").textContent=t.exam;
+$("examInstruction").textContent=t.instruction;
+$("submitQuiz").textContent=t.submit;
+$("completionTitle").textContent=t.completion;
 
-$("complete").onclick=()=>{
+$("lessons").innerHTML=t.lessons.map((lesson,i)=>`
+<article class="lesson" id="lesson-${i+1}">
+<div class="number">0${i+1}</div>
+<span>${t.lesson} 0${i+1}</span>
+<h2>${lesson[0]}</h2>
+<p>${lesson[1]}</p>
+<div class="exercise">
+<strong>${t.exercise}</strong>
+<p>${lesson[2]}</p>
+</div>
+<button
+class="${state.completed.includes(i)?"done":""}"
+onclick="completeLesson(${i})"
+${state.completed.includes(i)?"disabled":""}>
+${state.completed.includes(i)?t.done:t.complete}
+</button>
+</article>
+`).join("");
 
-  done.add(current);
+$("quiz").innerHTML=t.questions.map((q,i)=>{
 
-  save();
+const orders=[
+[1,0,2],[2,1,0],[0,2,1],
+[2,0,1],[1,2,0],[0,2,1]
+];
 
-  render();
+return `
+<div class="question">
+<strong>${i+1}. ${q[0]}</strong>
+${orders[i].map(j=>`
+<label>
+<input type="radio"
+name="question${i}" value="${j}">
+${q[1][j]}
+</label>
+`).join("")}
+</div>`;
+}).join("");
 
-};
+$("result").textContent="";
+updateProgress();
+}
 
-$("next").onclick=()=>{
+function updateProgress(){
+const t=content[state.lang];
+const completed=state.completed.length;
+const total=completed+(state.passed?1:0);
+const percent=Math.round(total/7*100);
 
-  if(current<5){
+$("percent").textContent=percent+"%";
+$("progressBar").style.width=percent+"%";
+$("progressText").textContent=completed+"/6 "+t.lesson;
 
-    current++;
+$("submitQuiz").disabled=completed!==6;
 
-    render();
+const finished=completed===6&&state.passed;
 
-  }
+$("nextCourse").disabled=!finished;
+$("completionMessage").textContent=
+finished?t.passed:t.pending;
+}
 
-};
+function gradeQuiz(){
+if(state.completed.length!==6)return;
 
-/* =========================================
-   ACTIVE LANGUAGE SWITCHER
-========================================= */
+let score=0;
+let answered=0;
+const t=content[state.lang];
 
-$("languages").addEventListener(
-  "click",e=>{
-
-    const b=e.target.closest("[data-lang]");
-
-    if(
-      b&&Object.hasOwn(ui,b.dataset.lang)
-    ){
-
-      lang=b.dataset.lang;
-
-      save();
-
-      render();
-
-    }
-
-  }
+for(let i=0;i<6;i++){
+const answer=document.querySelector(
+`input[name="question${i}"]:checked`
 );
+if(answer){
+answered++;
+if(answer.value==="0")score++;
+}
+}
 
-/* INITIALIZATION */
+if(answered!==6){
+$("result").textContent=answered+"/6 — "+t.instruction;
+return;
+}
+
+if(score>=5){
+state.passed=true;
+}
+
+$("result").textContent=
+score+"/6 — "+(score>=5?t.passed:t.failed);
+
+save();
+updateProgress();
+}
 
 render();
-
 </script>
 
 </body>
