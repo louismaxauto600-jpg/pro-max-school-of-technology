@@ -3,581 +3,325 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>01 COMPUTER FUNDAMENTALS | PRO-MAX SCHOOL OF TECHNOLOGY</title>
-<link rel="icon" href="pro-max-school-of-technology.jpg">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="PRO-MAX SCHOOL OF TECHNOLOGY — Informatique, Innovation et Intelligence Artificielle. Une école de PRO-MAX ACADÉMIE.">
+<title>PRO-MAX SCHOOL OF TECHNOLOGY</title>
+<link rel="icon" type="image/jpeg" href="school-of-technology.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script src="javascript.js" defer></script>
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:linear-gradient(145deg,#382000,#080808 35%,#000);
-color:#ffb347;
-min-height:100vh;
-}
-header{
-padding:20px;
-background:#050505;
-border-bottom:2px solid #ff8c00;
-text-align:center;
-}
-.logo{
-width:130px;
-height:130px;
-object-fit:contain;
-border-radius:50%;
-border:2px solid #ff8c00;
-}
-h1,h2,h3{color:#ff8c00}
-.container{max-width:1100px;margin:auto;padding:20px}
-.hero{text-align:center;padding:45px 15px}
-.hero h1{font-size:clamp(32px,6vw,60px)}
-.languages,.actions{
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-gap:10px;
-margin:20px 0;
-}
-button,.btn{
-display:inline-block;
-padding:13px 20px;
-background:#ff8c00;
-color:#000;
-border:1px solid #ffb347;
-border-radius:8px;
-font-weight:bold;
-font-family:Arial,sans-serif;
-text-decoration:none;
-cursor:pointer;
-}
-button:hover,.btn:hover{
-background:#ffb347;
-box-shadow:0 0 15px #ff8c00;
-}
-button:disabled{
-opacity:.4;
-cursor:not-allowed;
-}
-.languages button{
-background:#111;
-color:#ff8c00;
-}
-.languages button.active{
-background:#ff8c00;
-color:#000;
-}
-.panel,.lesson{
-background:linear-gradient(135deg,#211200,#080808);
-border:1px solid #ff8c00;
-border-radius:15px;
-padding:25px;
-margin:20px 0;
-line-height:1.8;
-}
-.number{
-font-size:35px;
-font-weight:bold;
-color:#ff8c00;
-}
-.progress-track{
-height:16px;
-background:#201500;
-border:1px solid #ff8c00;
-border-radius:20px;
-overflow:hidden;
-}
-#progressBar{
-height:100%;
-width:0;
-background:#ff8c00;
-transition:width .3s;
-}
-.exercise{
-padding:15px;
-border-left:4px solid #ff8c00;
-background:#180e00;
-margin:20px 0;
-}
-.question{
-border-bottom:1px solid #794300;
-padding:15px 0;
-}
-.question label{
-display:block;
-padding:8px;
-cursor:pointer;
-}
-input[type=radio]{accent-color:#ff8c00}
-.done{
-background:#422600;
-color:#ffb347;
-}
-footer{
-text-align:center;
-padding:30px;
-border-top:1px solid #ff8c00;
-}
+.contact-section{background:#000;padding:50px 0;}
+.contact-panel{background:#000;border:2px solid #ff8c00;border-radius:16px;padding:28px 22px;max-width:1100px;margin:0 auto;}
+.contact-panel h2{color:#ff8c00;text-align:center;font-size:32px;margin:0 0 22px 0;letter-spacing:1px;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:22px;}
+.contact-box{background:#000;border:1px solid #ff8c00;border-radius:12px;padding:18px;}
+.contact-box h3{color:#ff8c00;font-size:24px;margin:0 0 14px 0;}
+.contact-box a{display:block;color:#fff;text-decoration:underline;text-decoration-color:#ff8c00;font-size:20px;margin-bottom:12px;word-break:break-word;}
+.contact-box a:hover{color:#ff8c00;}
+.social-title{color:#ff8c00;text-align:center;font-size:26px;margin:8px 0 16px 0;}
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.social-btn{display:flex;justify-content:space-between;align-items:center;background:#000;border:1px solid #ff8c00;border-radius:10px;padding:14px 14px;color:#ffaa00;font-size:19px;font-weight:bold;cursor:pointer;text-decoration:none;width:100%;text-align:left;}
+.social-btn:hover{border-color:#ffaa00;background:#111;}
+.social-btn .social-left{display:flex;align-items:center;gap:12px;}
+.social-btn i{font-size:22px;}
+.social-btn span:last-child{font-size:14px;color:#ff8c00;}
+.contact-motto{color:#ff8c00;text-align:center;font-size:24px;font-weight:bold;margin:26px 0 0 0;letter-spacing:1px;}
+.prof-avatar-full{width:100%;max-width:340px;border:3px solid #ff8c00;border-radius:16px;overflow:hidden;background:#000;margin:0 auto;}
+.prof-avatar-full video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block;}
+.fm-btn{background:#ff8c00 !important;color:#000 !important;border:2px solid #ff8c00 !important;font-weight:bold !important;}
+.fm-btn:hover{background:#ffaa00 !important;}
+@media(max-width:600px){.contact-grid,.social-grid{grid-template-columns:1fr;}.contact-panel h2{font-size:26px;}}
 </style>
 </head>
 <body>
 
-<header>
-<img class="logo"
-src="pro-max-school-of-technology.jpg"
-alt="PRO-MAX SCHOOL OF TECHNOLOGY">
+<!-- PRO-MAX SCHOOL OF TECHNOLOGY - PRO-MAX ACADÉMIE - BSS1815 PRO-MAX DMP -->
 
-<h2>PRO-MAX SCHOOL OF TECHNOLOGY</h2>
-<p>PRO-MAX ACADÉMIE | BSS1815 PRO-MAX DMP</p>
-
-<div class="languages">
-<button onclick="setLang('ht')" data-lang="ht">KRE</button>
-<button onclick="setLang('fr')" data-lang="fr">FRA</button>
-<button onclick="setLang('en')" data-lang="en">ENG</button>
-<button onclick="setLang('es')" data-lang="es">ESP</button>
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-text">BSS1815 PRO-MAX DMP | PRO-MAX ACADÉMIE</div>
+    <div class="language-switcher" aria-label="Language">
+      <button type="button" class="lang-btn active" data-lang="ht" aria-pressed="true">KRE</button>
+      <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FRA</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ESP</button>
+    </div>
+  </div>
 </div>
 
-<a class="btn" href="./index.html">HOME</a>
+<header class="header">
+  <div class="container header-inner">
+    <a href="#home" class="brand">
+      <img src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" width="78" height="78">
+      <div><div class="brand-name">PRO-MAX</div><div class="brand-subtitle">SCHOOL OF TECHNOLOGY</div></div>
+    </a>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false">&#9776;</button>
+    <nav class="nav" id="navigation">
+      <a href="#home" data-i18n="home">AKÈY</a>
+      <a href="#about" data-i18n="about">LEKÒL LA</a>
+      <a href="#programs" data-i18n="programs">PWOGRAM</a>
+      <a href="#centers" data-i18n="centers">SANT DIJITAL</a>
+      <a href="#ai-center">AI CENTER</a>
+      <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
+      <a href="#contact">KONTAK</a>
+      <!-- KOREKSYON 404: FM KOUNYE A SOU SPOTIFY KI AP MACHE - PA SOU PAJ BLANCH ANKÒ -->
+      <a href="https://open.spotify.com/user/31tjmtdar45qgcpjpiwps5rqrici" target="_blank" rel="noopener" class="fm-btn">📻 PRO-MAX FM 106.5</a>
+    </nav>
+  </div>
 </header>
 
-<main class="container">
+<main>
 
-<section class="hero">
-<span>COURSE 01 | BEGINNER</span>
-<h1>COMPUTER FUNDAMENTALS</h1>
-<p id="intro"></p>
-<div class="actions">
-<a class="btn" href="#lessons" id="start"></a>
-<a class="btn"
-href="https://bss1815promaxdmp.com/ai-center.html">
-AI CENTER — PROF AVATAR
-</a>
-</div>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="eyebrow" data-i18n="heroBadge">LEKÒL ENFÒMATIK 100% ANLIY</div>
+      <h1>PRO-MAX <span>SCHOOL OF TECHNOLOGY</span></h1>
+      <div class="hero-tagline" data-i18n="tagline">ENFÒMATIK • INOVASYON • ENTÈLIJANS ATIFISYÈL</div>
+      <p class="hero-description" data-i18n="heroDesc">Dekouvri yon nouvo jenerasyon edikasyon dijital. Devlope konpetans ou nan enfòmatik, teknoloji ak entèlijans atifisyèl avèk PRO-MAX ACADÉMIE.</p>
+      <div class="hero-buttons">
+        <a href="#programs" class="btn btn-primary" data-i18n="explore">DEKOUVRI PWOGRAM YO</a>
+        <a href="#admissions" class="btn btn-outline" data-i18n="admission">ENSKRIPSYON</a>
+        <a href="#centers" class="btn btn-outline">STUDENT PORTAL</a>
+        <a href="https://open.spotify.com/user/31tjmtdar45qgcpjpiwps5rqrici" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="hero-logo" src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" width="530" height="530" fetchpriority="high">
+    </div>
+  </div>
 </section>
 
-<section class="panel">
-<h2 id="progressTitle"></h2>
-<h3 id="percent">0%</h3>
-<div class="progress-track">
-<div id="progressBar"></div>
+<div class="container stats">
+  <div class="stat"><span class="stat-number">08</span><span class="stat-label" data-i18n="statPrograms">PWOGRAM FÒMASYON</span></div>
+  <div class="stat"><span class="stat-number">04</span><span class="stat-label" data-i18n="statLanguages">LANG SOU PLATFÒM NAN</span></div>
+  <div class="stat"><span class="stat-number">100%</span><span class="stat-label" data-i18n="statOnline">FÒMASYON ANLIY</span></div>
+  <div class="stat"><span class="stat-number">AI</span><span class="stat-label" data-i18n="statAI">ASISTANS ENTÈLIJAN</span></div>
 </div>
-<p id="progressText"></p>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <span class="section-label">PRO-MAX ACADÉMIE</span>
+      <h2 data-i18n="aboutTitle">Yon nouvo vizyon pou edikasyon</h2>
+      <div class="heading-line"></div>
+      <p data-i18n="aboutSubtitle">Fòmasyon dijital pou prepare jenerasyon demen an.</p>
+    </div>
+    <div class="about-grid">
+      <article class="about-card">
+        <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+        <p data-i18n="aboutText">Yon lekòl enfòmatik ki fèt pou bay tout moun opòtinite aprann teknoloji, soti nan nivo debitan rive nan konpetans avanse.</p>
+        <p data-i18n="aboutText2">Lekòl la fè pati PRO-MAX ACADÉMIE, nan ekosistèm BSS1815 PRO-MAX DMP. Objektif li se mete edikasyon dijital ak inovasyon nan sèvis kominote a.</p>
+        <a href="#programs" class="btn btn-primary" data-i18n="explore">DEKOUVRI PWOGRAM YO</a>
+      </article>
+      <div class="vision">
+        <div class="vision-item"><strong data-i18n="mission">MISYON NOU</strong><span data-i18n="missionText">Rann konesans teknolojik aksesib pou tout moun.</span></div>
+        <div class="vision-item"><strong data-i18n="vision">VIZYON NOU</strong><span data-i18n="visionText">Prepare pwofesyonèl pou ekonomi dijital demen an.</span></div>
+        <div class="vision-item"><strong data-i18n="objective">OBJEKTIF NOU</strong><span data-i18n="objectiveText">Konbine teyori, pratik, inovasyon ak AI.</span></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="lessons"></section>
-
-<section class="panel" id="exam">
-<h2 id="examTitle"></h2>
-<p id="examInstruction"></p>
-<form id="quiz"></form>
-<button id="submitQuiz" onclick="gradeQuiz()"></button>
-<h3 id="result" aria-live="polite"></h3>
+<section class="section section-dark" id="programs">
+  <div class="container">
+    <div class="section-heading">
+      <span class="section-label">PRO-MAX TECHNOLOGY</span>
+      <h2 data-i18n="programTitle">8 pwogram fòmasyon</h2>
+      <div class="heading-line"></div>
+      <p data-i18n="programSubtitle">Chwazi domèn ou vle aprann nan epi dekouvri kontni chak pwogram.</p>
+    </div>
+    <div class="programs-grid" id="programsGrid"></div>
+  </div>
 </section>
 
-<section class="panel">
-<h2 id="completionTitle"></h2>
-<p id="completionMessage"></p>
-<div class="actions">
-<button id="nextCourse" disabled
-onclick="location.href='./course-02.html'">
-02 — OFFICE AND PRODUCTIVITY
-</button>
-<a class="btn" href="./index.html">HOME</a>
-</div>
+<section class="section" id="centers">
+  <div class="container">
+    <div class="section-heading">
+      <span class="section-label">DIGITAL LEARNING ECOSYSTEM</span>
+      <h2 data-i18n="centerTitle">Sant dijital lekòl la</h2>
+      <div class="heading-line"></div>
+      <p data-i18n="centerSubtitle">Dekouvri sèvis ak zouti edikatif ki prevwa pou akonpaye etidyan yo.</p>
+    </div>
+    <div class="centers-grid" id="centersGrid"></div>
+  </div>
+</section>
+
+<!-- CENTRAL AI CENTER - PROF AVATAR FULL BODY -->
+<section class="section section-dark" id="ai-center">
+  <div class="container">
+    <div class="ai-panel">
+      <div>
+        <span class="section-label">BSS1815 PRO-MAX DMP</span>
+        <h2>AI CENTER<br>PROF AVATAR</h2>
+        <p data-i18n="aiDescription">Yon asistans edikatif entèlijan ki prevwa pou ede etidyan konprann leson, pratike enfòmatik ak devlope konpetans yo.</p>
+        <div class="ai-features">
+          <div class="ai-feature" data-i18n="ai1">ASISTANS AKADEMIK</div>
+          <div class="ai-feature" data-i18n="ai2">KOREKSYON KÒD</div>
+          <div class="ai-feature" data-i18n="ai3">EGZÈSIS PRATIK</div>
+          <div class="ai-feature" data-i18n="ai4">ASISTANS PLIZYÈ LANG</div>
+        </div>
+        <!-- KOREKSYON 404: PA ALE SOU ai-center.html KI PA EGZISTE ANKÒ - RETE SOU MENM PAJ LA -->
+        <a href="#ai-center" class="btn btn-primary" data-i18n="aiButton">AKSÈ AI CENTER SANTRAL</a>
+        <br><br>
+        <a href="https://open.spotify.com/user/31tjmtdar45qgcpjpiwps5rqrici" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
+      </div>
+      <div class="ai-visual">
+        <div class="prof-avatar-full">
+          <video src="school-of-technology.mp4" autoplay muted loop playsinline preload="auto"></video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="admissions">
+  <div class="container">
+    <div class="admission-panel">
+      <span class="section-label">REGISTRATION CENTER</span>
+      <h2 data-i18n="admissionTitle">Prepare avni ou nan teknoloji</h2>
+      <p data-i18n="admissionText">Dekouvri pwogram fòmasyon ou vle suiv la. Sant enskripsyon lekòl la an preparasyon.</p>
+      <div class="admission-actions">
+        <a href="#programs" class="btn btn-primary" data-i18n="chooseProgram">CHWAZI YON PWOGRAM</a>
+        <!-- KOREKSYON 404: PA ALE SOU BSS1815PROMAXDMP.COM KI BAY 404 - RETE SOU MENM PAJ LA -->
+        <a href="#contact" class="btn btn-outline">BSS1815 PRO-MAX DMP</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-panel">
+      <h2>PRO-MAX SCHOOL OF TECHNOLOGY</h2>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>USA</h3>
+          <a href="tel:+13175381150">🇺🇸 (317) 538-1150</a>
+          <a href="tel:+15162168494">🇺🇸 (516) 216-8494</a>
+          <a href="tel:+14076405166">🇺🇸 (407) 640-5166</a>
+        </div>
+        <div class="contact-box">
+          <h3>HAÏTI</h3>
+          <a href="tel:+50942544447">🇭🇹 +509 42 54 4447</a>
+          <a href="tel:+50943437488">🇭🇹 +509 43 43 7488</a>
+        </div>
+      </div>
+
+      <h3 class="social-title">10 SOCIAL NETWORKS</h3>
+
+      <div class="social-grid">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-facebook" style="color:#1877F2"></i><span>Facebook</span></span><span>↗</span></a>
+        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i><span>WhatsApp</span></span><span>↗</span></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-tiktok" style="color:#00F2EA"></i><span>TikTok</span></span><span>↗</span></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-instagram" style="color:#E1306C"></i><span>Instagram</span></span><span>↗</span></a>
+        <a href="https://telegram.org/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-telegram" style="color:#26A5E4"></i><span>Telegram</span></span><span>↗</span></a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-youtube" style="color:#FF0000"></i><span>YouTube</span></span><span>↗</span></a>
+        <a href="https://open.spotify.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa- spotify" style="color:#1DB954"></i><span> Spotify</span></span><span>↗</span></a>
+        <a href="https://x.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-x-twitter" style="color:#FFFFFF"></i><span>X / Twitter</span></span><span>↗</span></a>
+        <a href="https://truthsocial.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5448EE" aria-hidden="true"><text x="2" y="18" font-size="16" font-weight="bold" fill="#5448EE" font-family="Arial">T</text></svg><span>Truth Social</span></span><span>↗</span></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-linkedin" style="color:#0A66C2"></i><span>LinkedIn</span></span><span>↗</span></a>
+      </div>
+
+      <p class="contact-motto">DEVAN DEVAN NÈT</p>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <h2>DEVAN DEVAN NÈT</h2>
+  <p>BATI POU JODI A, PARE POU DEMEN.</p>
 </section>
 
 </main>
 
-<footer>
-<h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
-<p>PRO-MAX ACADÉMIE</p>
-<p>BSS1815 PRO-MAX DMP</p>
-<strong>DEVAN DEVAN NÈT</strong>
-<p>© 2026 — All Rights Reserved</p>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" loading="lazy" width="125" height="125">
+        <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+        <p data-i18n="footerText">Yon lekòl PRO-MAX ACADÉMIE, entegre nan vizyon BSS1815 PRO-MAX DMP.</p>
+      </div>
+      <div>
+        <h3 data-i18n="quickLinks">LYEN RAPID</h3>
+        <div class="footer-links">
+          <a href="#home" data-i18n="home">AKÈY</a>
+          <a href="#about" data-i18n="about">LEKÒL LA</a>
+          <a href="#programs" data-i18n="programs">PWOGRAM</a>
+          <a href="#centers" data-i18n="centers">SANT DIJITAL</a>
+          <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
+          <a href="#contact">KONTAK</a>
+        </div>
+      </div>
+      <div>
+        <h3>PRO-MAX ACADÉMIE</h3>
+        <div class="footer-links">
+          <!-- KOREKSYON 404: TOUT LYEN BSS1815 YO RETE SOU MENM PAJ LA - PA GEN 404 ANKÒ -->
+          <a href="#home">BSS1815 PRO-MAX DMP</a>
+          <a href="#ai-center">AI CENTER</a>
+          <a href="#centers">STUDENT PORTAL</a>
+          <a href="#admissions">REGISTRATION CENTER</a>
+          <a href="#contact">KONTAK</a>
+          <a href="https://open.spotify.com/user/31tjmtdar45qgcpjpiwps5rqrici" target="_blank" rel="noopener">📻 PRO-MAX FM 106.5</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year"></span> PRO-MAX SCHOOL OF TECHNOLOGY | BSS1815 PRO-MAX DMP. <span data-i18n="rights">Tout dwa rezève.</span>
+    </div>
+  </div>
 </footer>
 
+<dialog id="infoModal" aria-labelledby="modalTitle">
+  <button type="button" class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+  <span class="section-label">PRO-MAX SCHOOL OF TECHNOLOGY</span>
+  <h2 id="modalTitle"></h2>
+  <div class="modal-content" id="modalContent"></div>
+  <a href="#admissions" id="modalAction" class="btn btn-primary modal-action" data-i18n="admission">ENSKRIPSYON</a>
+</dialog>
+
 <script>
-"use strict";
-
-const content = {
-ht:{
-intro:"Aprann fondasyon enfòmatik ak itilizasyon òdinatè.",
-start:"KÒMANSE KOU A",
-progress:"PWOGRÈ ETIDYAN",
-lesson:"LESON",
-exercise:"EGZÈSIS PRATIK",
-complete:"MAKE LESON AN FINI",
-done:"LESON FINI",
-exam:"EGZAMEN FINAL",
-instruction:"Fini 6 leson yo epi jwenn omwen 5 bon repons sou 6.",
-submit:"SOUMÈT EGZAMEN AN",
-completion:"FINISMAN KOU A",
-passed:"FELISITASYON! OU FINI KOU 01.",
-pending:"Fini tout leson yo epi pase egzamen final la.",
-failed:"Eseye ankò.",
-lessons:[
-[
-"Entwodiksyon nan enfòmatik",
-"Yon òdinatè se yon aparèy elektwonik ki resevwa, trete, estoke epi prezante enfòmasyon. Kat operasyon prensipal li se antre done, tretman, depo ak sòti done.",
-"Idantifye 3 aparèy enfòmatik ou itilize chak jou."
-],
-[
-"Konpozan fizik òdinatè",
-"Hardware se tout pati fizik òdinatè a. CPU trete enstriksyon, RAM kenbe done tanporèman, SSD oswa HDD estoke fichye. Klavye ak sourit sèvi pou antre done, monitè sèvi pou prezante enfòmasyon.",
-"Idantifye CPU, RAM, SSD, monitè, klavye ak sourit."
-],
-[
-"Lojisyèl ak sistèm operasyon",
-"Software se pwogram ki bay òdinatè enstriksyon. Windows, macOS ak Linux se sistèm operasyon ki jere aparèy la. Word ak navigatè entènèt se aplikasyon.",
-"Idantifye sistèm operasyon ki enstale sou aparèy ou."
-],
-[
-"Jesyon fichye ak dosye",
-"Yon fichye estoke enfòmasyon. Yon dosye òganize fichye yo. Ou kapab kreye, kopye, deplase, chanje non epi efase fichye.",
-"Kreye yon dosye PRO-MAX epi mete yon dokiman ladan l."
-],
-[
-"Entènèt ak kominikasyon dijital",
-"Entènèt konekte rezo atravè lemond. Yon navigatè pèmèt ou vizite sit entènèt. Imèl pèmèt ou voye mesaj ak dokiman.",
-"Louvri yon navigatè epi chèche yon resous edikatif."
-],
-[
-"Sekirite enfòmatik",
-"Pwoteje enfòmasyon ou avèk modpas solid, verifikasyon an de etap, mizajou lojisyèl ak kopi sovgad. Pa klike sou lyen sispèk ni pataje modpas.",
-"Aktive verifikasyon an de etap sou yon kont ou itilize."
-]
-],
-questions:[
-["Kisa yon òdinatè trete?",["Done","Gaz","Dlo"]],
-["Ki konpozan ki trete enstriksyon?",["CPU","Monitè","Sourit"]],
-["Kilès ki yon sistèm operasyon?",["Windows","Klavye","SSD"]],
-["Kisa ki òganize fichye?",["Dosye","Monitè","CPU"]],
-["Ki zouti ki pèmèt ou vizite sit entènèt?",["Navigatè","Enprimant","RAM"]],
-["Ki metòd ki amelyore sekirite?",["Verifikasyon an de etap","Pataje modpas","Klike tout lyen"]]
-]
-},
-
-fr:{
-intro:"Apprenez les bases de l'informatique et de l'utilisation des ordinateurs.",
-start:"COMMENCER LE COURS",
-progress:"PROGRESSION",
-lesson:"LEÇON",
-exercise:"EXERCICE PRATIQUE",
-complete:"TERMINER LA LEÇON",
-done:"LEÇON TERMINÉE",
-exam:"EXAMEN FINAL",
-instruction:"Terminez les 6 leçons et obtenez au moins 5 bonnes réponses sur 6.",
-submit:"SOUMETTRE L'EXAMEN",
-completion:"VALIDATION DU COURS",
-passed:"FÉLICITATIONS ! COURS 01 TERMINÉ.",
-pending:"Terminez les leçons et réussissez l'examen.",
-failed:"Réessayez.",
-lessons:[
-[
-"Introduction à l'informatique",
-"Un ordinateur reçoit, traite, stocke et restitue des informations. Ses quatre opérations principales sont l'entrée, le traitement, le stockage et la sortie des données.",
-"Identifiez trois appareils informatiques."
-],
-[
-"Matériel informatique",
-"Le matériel désigne les composants physiques. Le processeur traite les instructions, la RAM conserve temporairement les données et le SSD ou HDD assure leur stockage.",
-"Identifiez le processeur, la RAM, le SSD, l'écran et le clavier."
-],
-[
-"Logiciels et systèmes d'exploitation",
-"Les logiciels donnent des instructions à l'ordinateur. Windows, macOS et Linux sont des systèmes d'exploitation. Word et les navigateurs sont des applications.",
-"Identifiez votre système d'exploitation."
-],
-[
-"Gestion des fichiers et dossiers",
-"Un fichier contient des informations. Un dossier organise les fichiers. On peut créer, copier, déplacer, renommer et supprimer des fichiers.",
-"Créez un dossier PRO-MAX et ajoutez un document."
-],
-[
-"Internet et communication numérique",
-"Internet relie les réseaux du monde entier. Un navigateur permet de consulter des sites et le courrier électronique permet d'envoyer des messages.",
-"Recherchez une ressource éducative sur Internet."
-],
-[
-"Sécurité informatique",
-"Utilisez des mots de passe robustes, l'authentification à deux facteurs, les mises à jour et les sauvegardes. Évitez les liens suspects.",
-"Activez l'authentification à deux facteurs."
-]
-],
-questions:[
-["Que traite un ordinateur?",["Les données","Le gaz","L'eau"]],
-["Quel composant traite les instructions?",["CPU","Écran","Souris"]],
-["Quel est un système d'exploitation?",["Windows","Clavier","SSD"]],
-["Qu'est-ce qui organise les fichiers?",["Dossier","Écran","CPU"]],
-["Quel outil permet de consulter les sites?",["Navigateur","Imprimante","RAM"]],
-["Quelle méthode améliore la sécurité?",["Authentification à deux facteurs","Partager les mots de passe","Cliquer sur tous les liens"]]
-]
-},
-
-en:{
-intro:"Learn the essential foundations of computers and digital technology.",
-start:"START COURSE",
-progress:"STUDENT PROGRESS",
-lesson:"LESSON",
-exercise:"PRACTICAL EXERCISE",
-complete:"MARK LESSON COMPLETE",
-done:"LESSON COMPLETED",
-exam:"FINAL EXAM",
-instruction:"Complete all 6 lessons and answer at least 5 of 6 questions correctly.",
-submit:"SUBMIT EXAM",
-completion:"COURSE COMPLETION",
-passed:"CONGRATULATIONS! COURSE 01 COMPLETED.",
-pending:"Complete all lessons and pass the final exam.",
-failed:"Please try again.",
-lessons:[
-[
-"Introduction to Computers",
-"A computer is an electronic device that receives, processes, stores and outputs information. Its four basic operations are input, processing, storage and output.",
-"Identify three computing devices you use every day."
-],
-[
-"Computer Hardware",
-"Hardware includes physical components. The CPU processes instructions, RAM temporarily holds data, and SSDs or HDDs store files. Keyboards and mice provide input, while monitors display output.",
-"Identify the CPU, RAM, SSD, monitor, keyboard and mouse."
-],
-[
-"Software and Operating Systems",
-"Software provides instructions to computers. Windows, macOS and Linux are operating systems that manage computer resources. Word processors and web browsers are applications.",
-"Identify the operating system installed on your device."
-],
-[
-"Files and Folder Management",
-"Files contain information. Folders organize files. Users can create, copy, move, rename and delete files.",
-"Create a folder named PRO-MAX and place a document inside."
-],
-[
-"Internet and Digital Communication",
-"The internet connects networks worldwide. Web browsers access websites, while email allows people to exchange messages and documents.",
-"Use a web browser to find an educational resource."
-],
-[
-"Computer Security and Best Practices",
-"Protect your information with strong passwords, two-factor authentication, software updates and backups. Avoid suspicious links and never share passwords.",
-"Enable two-factor authentication on one of your accounts."
-]
-],
-questions:[
-["What does a computer process?",["Data","Gas","Water"]],
-["Which component processes instructions?",["CPU","Monitor","Mouse"]],
-["Which is an operating system?",["Windows","Keyboard","SSD"]],
-["What organizes files?",["Folder","Monitor","CPU"]],
-["What tool accesses websites?",["Browser","Printer","RAM"]],
-["Which method improves security?",["Two-factor authentication","Sharing passwords","Clicking every link"]]
-]
-},
-
-es:{
-intro:"Aprenda los fundamentos de la informática y la tecnología digital.",
-start:"COMENZAR CURSO",
-progress:"PROGRESO DEL ESTUDIANTE",
-lesson:"LECCIÓN",
-exercise:"EJERCICIO PRÁCTICO",
-complete:"MARCAR COMO COMPLETADA",
-done:"LECCIÓN COMPLETADA",
-exam:"EXAMEN FINAL",
-instruction:"Complete las 6 lecciones y responda correctamente al menos 5 de 6 preguntas.",
-submit:"ENVIAR EXAMEN",
-completion:"FINALIZACIÓN DEL CURSO",
-passed:"¡FELICIDADES! CURSO 01 COMPLETADO.",
-pending:"Complete las lecciones y apruebe el examen.",
-failed:"Inténtelo nuevamente.",
-lessons:[
-[
-"Introducción a las computadoras",
-"Una computadora recibe, procesa, almacena y presenta información. Sus operaciones básicas son entrada, procesamiento, almacenamiento y salida.",
-"Identifique tres dispositivos informáticos."
-],
-[
-"Hardware de computadoras",
-"El hardware incluye componentes físicos. La CPU procesa instrucciones, la RAM conserva datos temporalmente y el SSD o HDD almacena archivos.",
-"Identifique la CPU, RAM, SSD, monitor y teclado."
-],
-[
-"Software y sistemas operativos",
-"El software proporciona instrucciones. Windows, macOS y Linux son sistemas operativos. Los procesadores de texto y navegadores son aplicaciones.",
-"Identifique su sistema operativo."
-],
-[
-"Administración de archivos y carpetas",
-"Los archivos contienen información y las carpetas organizan archivos. Es posible crear, copiar, mover, renombrar y eliminar archivos.",
-"Cree una carpeta PRO-MAX y agregue un documento."
-],
-[
-"Internet y comunicación digital",
-"Internet conecta redes mundialmente. Los navegadores permiten visitar sitios web y el correo electrónico permite enviar mensajes y documentos.",
-"Busque un recurso educativo en Internet."
-],
-[
-"Seguridad informática",
-"Utilice contraseñas seguras, autenticación de dos factores, actualizaciones y copias de seguridad. Evite enlaces sospechosos.",
-"Active la autenticación de dos factores."
-]
-],
-questions:[
-["¿Qué procesa una computadora?",["Datos","Gas","Agua"]],
-["¿Qué componente procesa instrucciones?",["CPU","Monitor","Ratón"]],
-["¿Cuál es un sistema operativo?",["Windows","Teclado","SSD"]],
-["¿Qué organiza los archivos?",["Carpeta","Monitor","CPU"]],
-["¿Qué herramienta permite visitar sitios web?",["Navegador","Impresora","RAM"]],
-["¿Qué método mejora la seguridad?",["Autenticación de dos factores","Compartir contraseñas","Abrir todos los enlaces"]]
-]
-}
-};
-
-const STORAGE_KEY="promax_technology_course_01";
-
-let state={lang:"ht",completed:[],passed:false};
-
-try{
-const saved=JSON.parse(localStorage.getItem(STORAGE_KEY));
-if(saved) state={...state,...saved};
-}catch(e){}
-
-if(!content[state.lang]) state.lang="ht";
-
-const $=id=>document.getElementById(id);
-
-function save(){
-try{
-localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
-}catch(e){}
-}
-
-function setLang(lang){
-state.lang=lang;
-save();
-render();
-}
-
-function completeLesson(index){
-if(!state.completed.includes(index)){
-state.completed.push(index);
-}
-save();
-render();
-}
-
-function render(){
-const t=content[state.lang];
-
-document.documentElement.lang=state.lang;
-
-document.querySelectorAll("[data-lang]").forEach(button=>{
-button.classList.toggle(
-"active",button.dataset.lang===state.lang
-);
+document.addEventListener("DOMContentLoaded", function() {
+  function connectCards() {
+    var grid = document.getElementById("programsGrid");
+    if (!grid) return;
+    var buttons = grid.querySelectorAll("button, a, .btn");
+    buttons.forEach(function(btn) {
+      if(btn.dataset.connected) return;
+      btn.dataset.connected = "1";
+      btn.setAttribute("type", "button");
+      btn.style.cursor = "pointer";
+      btn.addEventListener("click", function(e) {
+        if(btn.closest(".social-grid")) return;
+        if(btn.classList.contains("fm-btn")) return;
+        e.preventDefault();
+        var card = btn.closest("article") || btn.closest("div") || btn.parentElement;
+        var titleEl = card ? card.querySelector("h3, h2, .program-title") : null;
+        var descEl = card ? card.querySelector("p") : null;
+        var title = titleEl ? titleEl.textContent.trim() : "PRO-MAX SCHOOL OF TECHNOLOGY";
+        var desc = descEl ? descEl.textContent.trim() : "Dekouvri pwogram fòmasyon sa a. Chwazi li pou w kontinye nan enskripsyon.";
+        var modal = document.getElementById("infoModal");
+        var modalTitle = document.getElementById("modalTitle");
+        var modalContent = document.getElementById("modalContent");
+        if (modal && modalTitle && modalContent) {
+          modalTitle.textContent = title;
+          modalContent.innerHTML = "<p>" + desc + "</p><p><strong>PRO-MAX SCHOOL OF TECHNOLOGY | PRO-MAX ACADÉMIE</strong><br>Peze ENSKRIPSYON pou w kontinye.</p>";
+          if (typeof modal.showModal === "function") { modal.showModal(); }
+        }
+      });
+    });
+  }
+  setTimeout(connectCards, 500);
+  setTimeout(connectCards, 1500);
+  setTimeout(connectCards, 3000);
+  var gridObs = document.getElementById("programsGrid");
+  if(gridObs){ var observer = new MutationObserver(function(){ connectCards(); }); observer.observe(gridObs, {childList:true, subtree:true}); }
 });
-
-$("intro").textContent=t.intro;
-$("start").textContent=t.start;
-$("progressTitle").textContent=t.progress;
-$("examTitle").textContent=t.exam;
-$("examInstruction").textContent=t.instruction;
-$("submitQuiz").textContent=t.submit;
-$("completionTitle").textContent=t.completion;
-
-$("lessons").innerHTML=t.lessons.map((lesson,i)=>`
-<article class="lesson" id="lesson-${i+1}">
-<div class="number">0${i+1}</div>
-<span>${t.lesson} 0${i+1}</span>
-<h2>${lesson[0]}</h2>
-<p>${lesson[1]}</p>
-<div class="exercise">
-<strong>${t.exercise}</strong>
-<p>${lesson[2]}</p>
-</div>
-<button
-class="${state.completed.includes(i)?"done":""}"
-onclick="completeLesson(${i})"
-${state.completed.includes(i)?"disabled":""}>
-${state.completed.includes(i)?t.done:t.complete}
-</button>
-</article>
-`).join("");
-
-$("quiz").innerHTML=t.questions.map((q,i)=>{
-
-const orders=[
-[1,0,2],[2,1,0],[0,2,1],
-[2,0,1],[1,2,0],[0,2,1]
-];
-
-return `
-<div class="question">
-<strong>${i+1}. ${q[0]}</strong>
-${orders[i].map(j=>`
-<label>
-<input type="radio"
-name="question${i}" value="${j}">
-${q[1][j]}
-</label>
-`).join("")}
-</div>`;
-}).join("");
-
-$("result").textContent="";
-updateProgress();
-}
-
-function updateProgress(){
-const t=content[state.lang];
-const completed=state.completed.length;
-const total=completed+(state.passed?1:0);
-const percent=Math.round(total/7*100);
-
-$("percent").textContent=percent+"%";
-$("progressBar").style.width=percent+"%";
-$("progressText").textContent=completed+"/6 "+t.lesson;
-
-$("submitQuiz").disabled=completed!==6;
-
-const finished=completed===6&&state.passed;
-
-$("nextCourse").disabled=!finished;
-$("completionMessage").textContent=
-finished?t.passed:t.pending;
-}
-
-function gradeQuiz(){
-if(state.completed.length!==6)return;
-
-let score=0;
-let answered=0;
-const t=content[state.lang];
-
-for(let i=0;i<6;i++){
-const answer=document.querySelector(
-`input[name="question${i}"]:checked`
-);
-if(answer){
-answered++;
-if(answer.value==="0")score++;
-}
-}
-
-if(answered!==6){
-$("result").textContent=answered+"/6 — "+t.instruction;
-return;
-}
-
-if(score>=5){
-state.passed=true;
-}
-
-$("result").textContent=
-score+"/6 — "+(score>=5?t.passed:t.failed);
-
-save();
-updateProgress();
-}
-
-render();
 </script>
+
+<!-- END INDEX.HTML - PRO-MAX SCHOOL OF TECHNOLOGY - ORANGE APRICOT & BLACK FADE - DEVAN DEVAN NÈT -->
 
 </body>
 </html>
