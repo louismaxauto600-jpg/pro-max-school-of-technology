@@ -13,6 +13,9 @@
 
 <link rel="stylesheet" href="style.css">
 
+<!-- AJOUT SELMAN - FONT AWESOME POU IKON REZO SOSYAL YO -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <script src="javascript.js" defer></script>
 
 <style>
@@ -28,6 +31,8 @@
 .social-title{color:#ff8c00;text-align:center;font-size:26px;margin:8px 0 16px 0;}
 .social-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .social-btn{display:flex;justify-content:space-between;align-items:center;background:#000;border:1px solid #ff8c00;border-radius:10px;padding:14px 14px;color:#ffaa00;font-size:19px;font-weight:bold;}
+.social-btn .social-left{display:flex;align-items:center;gap:12px;}
+.social-btn i{font-size:22px;}
 .social-btn span:last-child{font-size:14px;color:#ff8c00;}
 .contact-motto{color:#ff8c00;text-align:center;font-size:24px;font-weight:bold;margin:26px 0 0 0;letter-spacing:1px;}
 @media(max-width:600px){.contact-grid,.social-grid{grid-template-columns:1fr;}.contact-panel h2{font-size:26px;}}
@@ -679,8 +684,8 @@
 
 <!-- =====================================
      AJOUT SELMAN - SEKSYON KONTAK - SAN LYEN
+     + IKON FONT AWESOME + KOULÈ CHAK REZO
      PA RETIRE ANYEN - AJOUT SELMAN
-     10 SOCIAL NETWORKS - SAN LYEN - JIS AFICHE
 ====================================== -->
 <section class="contact-section" id="contact">
   <div class="container">
@@ -708,16 +713,37 @@
       <h3 class="social-title">10 SOCIAL NETWORKS</h3>
 
       <div class="social-grid">
-        <span class="social-btn"><span>Facebook</span><span>↗</span></span>
-        <span class="social-btn"><span>WhatsApp</span><span>↗</span></span>
-        <span class="social-btn"><span>TikTok</span><span>↗</span></span>
-        <span class="social-btn"><span>Instagram</span><span>↗</span></span>
-        <span class="social-btn"><span>Telegram</span><span>↗</span></span>
-        <span class="social-btn"><span>YouTube</span><span>↗</span></span>
-        <span class="social-btn"><span>【entity-Spotify¦canonical_name=Spotify】</span><span>↗</span></span>
-        <span class="social-btn"><span>X / Twitter</span><span>↗</span></span>
-        <span class="social-btn"><span>Truth Social</span><span>↗</span></span>
-        <span class="social-btn"><span>LinkedIn</span><span>↗</span></span>
+
+        <!-- Facebook - fa-facebook - #1877F2 -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-facebook" style="color:#1877F2"></i><span>Facebook</span></span><span>↗</span></span>
+
+        <!-- WhatsApp - fa-whatsapp - #25D366 -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i><span>WhatsApp</span></span><span>↗</span></span>
+
+        <!-- TikTok - fa-tiktok -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-tiktok" style="color:#00F2EA"></i><span>TikTok</span></span><span>↗</span></span>
+
+        <!-- Instagram - fa-instagram -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-instagram" style="color:#E1306C"></i><span>Instagram</span></span><span>↗</span></span>
+
+        <!-- Telegram - fa-telegram - #26A5E4 -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-telegram" style="color:#26A5E4"></i><span>Telegram</span></span><span>↗</span></span>
+
+        <!-- YouTube - fa-youtube - #FF0000 -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-youtube" style="color:#FF0000"></i><span>YouTube</span></span><span>↗</span></span>
+
+        <!-- 【entity-Spotify¦canonical_name=Spotify】 - fa-【entity-spotify¦canonical_name=Spotify】 - #1DB954 -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-【entity-spotify¦canonical_name=Spotify】" style="color:#1DB954"></i><span>【entity-Spotify¦canonical_name=Spotify】</span></span><span>↗</span></span>
+
+        <!-- X / Twitter - fa-x-twitter - #FFFFFF -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-x-twitter" style="color:#FFFFFF"></i><span>X / Twitter</span></span><span>↗</span></span>
+
+        <!-- Truth Social - SVG Truth Social - #5448EE -->
+        <span class="social-btn"><span class="social-left"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5448EE" aria-hidden="true"><text x="2" y="18" font-size="16" font-weight="bold" fill="#5448EE" font-family="Arial">T</text></svg><span>Truth Social</span></span><span>↗</span></span>
+
+        <!-- LinkedIn - fa-linkedin - #0A66C2 -->
+        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-linkedin" style="color:#0A66C2"></i><span>LinkedIn</span></span><span>↗</span></span>
+
       </div>
 
       <p class="contact-motto">DEVAN DEVAN NÈT</p>
@@ -725,7 +751,7 @@
     </div>
   </div>
 </section>
-<!-- FIN AJOUT SEKSYON KONTAK - SAN LYEN -->
+<!-- FIN AJOUT SEKSYON KONTAK - IKON + KOULÈ -->
 
 <!-- OFFICIAL MANIFESTO -->
 
