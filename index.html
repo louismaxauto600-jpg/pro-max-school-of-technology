@@ -9,17 +9,17 @@
 
 <title>PRO-MAX SCHOOL OF TECHNOLOGY</title>
 
-<link rel="icon" type="image/jpeg" href="pro-max-academy-schoolof-ftechnology.jpg">
+<!-- LOGO NAN RASINN GITHUB LA -->
+<link rel="icon" type="image/jpeg" href="school-of-technology.jpg">
 
 <link rel="stylesheet" href="style.css">
 
-<!-- AJOUT SELMAN - FONT AWESOME POU IKON REZO SOSYAL YO -->
+<!-- FONT AWESOME POU IKON REZO SOSYAL YO -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <script src="javascript.js" defer></script>
 
 <style>
-/* AJOUT SELMAN - SEKSYON KONTAK - ORANGE APRICOT & BLACK FADE ONLY - PA GEN BLAN */
 .contact-section{background:#000;padding:50px 0;}
 .contact-panel{background:#000;border:2px solid #ff8c00;border-radius:16px;padding:28px 22px;max-width:1100px;margin:0 auto;}
 .contact-panel h2{color:#ff8c00;text-align:center;font-size:32px;margin:0 0 22px 0;letter-spacing:1px;}
@@ -30,11 +30,16 @@
 .contact-box a:hover{color:#ff8c00;}
 .social-title{color:#ff8c00;text-align:center;font-size:26px;margin:8px 0 16px 0;}
 .social-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.social-btn{display:flex;justify-content:space-between;align-items:center;background:#000;border:1px solid #ff8c00;border-radius:10px;padding:14px 14px;color:#ffaa00;font-size:19px;font-weight:bold;}
+.social-btn{display:flex;justify-content:space-between;align-items:center;background:#000;border:1px solid #ff8c00;border-radius:10px;padding:14px 14px;color:#ffaa00;font-size:19px;font-weight:bold;cursor:pointer;text-decoration:none;width:100%;text-align:left;}
+.social-btn:hover{border-color:#ffaa00;background:#111;}
 .social-btn .social-left{display:flex;align-items:center;gap:12px;}
 .social-btn i{font-size:22px;}
 .social-btn span:last-child{font-size:14px;color:#ff8c00;}
 .contact-motto{color:#ff8c00;text-align:center;font-size:24px;font-weight:bold;margin:26px 0 0 0;letter-spacing:1px;}
+.prof-avatar-box{width:260px;height:260px;border:3px solid #ff8c00;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#000;margin:0 auto;}
+.prof-avatar-box video{width:100%;height:100%;object-fit:cover;}
+.fm-btn{background:#ff8c00 !important;color:#000 !important;border:2px solid #ff8c00 !important;font-weight:bold !important;}
+.fm-btn:hover{background:#ffaa00 !important;}
 @media(max-width:600px){.contact-grid,.social-grid{grid-template-columns:1fr;}.contact-panel h2{font-size:26px;}}
 </style>
 
@@ -42,940 +47,297 @@
 
 <body>
 
-<!-- =====================================
-     PRO-MAX SCHOOL OF TECHNOLOGY
-     PRO-MAX ACADÉMIE
-     BSS1815 PRO-MAX DMP
-====================================== -->
+<!-- PRO-MAX SCHOOL OF TECHNOLOGY - PRO-MAX ACADÉMIE - BSS1815 PRO-MAX DMP -->
 
 <!-- TOP BAR -->
-
 <div class="topbar">
-
   <div class="container topbar-inner">
-
-    <div class="topbar-text">
-      BSS1815 PRO-MAX DMP | PRO-MAX ACADÉMIE
-    </div>
-
+    <div class="topbar-text">BSS1815 PRO-MAX DMP | PRO-MAX ACADÉMIE</div>
     <div class="language-switcher" aria-label="Language">
-
-      <button type="button"
-              class="lang-btn active"
-              data-lang="ht"
-              aria-pressed="true">
-        KRE
-      </button>
-
-      <button type="button"
-              class="lang-btn"
-              data-lang="fr"
-              aria-pressed="false">
-        FRA
-      </button>
-
-      <button type="button"
-              class="lang-btn"
-              data-lang="en"
-              aria-pressed="false">
-        ENG
-      </button>
-
-      <button type="button"
-              class="lang-btn"
-              data-lang="es"
-              aria-pressed="false">
-        ESP
-      </button>
-
+      <button type="button" class="lang-btn active" data-lang="ht" aria-pressed="true">KRE</button>
+      <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FRA</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ESP</button>
     </div>
-
   </div>
-
 </div>
 
 <!-- HEADER -->
-
 <header class="header">
-
   <div class="container header-inner">
-
     <a href="#home" class="brand">
-
-      <img src="pro-max-academy-schoolof-ftechnology.jpg"
-           alt="PRO-MAX SCHOOL OF TECHNOLOGY"
-           width="78"
-           height="78">
-
+      <!-- LOGO: school-of-technology.jpg - NAN RASINN GITHUB LA -->
+      <img src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" width="78" height="78">
       <div>
-
-        <div class="brand-name">
-          PRO-MAX
-        </div>
-
-        <div class="brand-subtitle">
-          SCHOOL OF TECHNOLOGY
-        </div>
-
+        <div class="brand-name">PRO-MAX</div>
+        <div class="brand-subtitle">SCHOOL OF TECHNOLOGY</div>
       </div>
-
     </a>
-
-    <button type="button"
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="Menu"
-            aria-controls="navigation"
-            aria-expanded="false">
-
-      &#9776;
-
-    </button>
-
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false">&#9776;</button>
     <nav class="nav" id="navigation">
-
-      <a href="#home" data-i18n="home">
-        AKÈY
-      </a>
-
-      <a href="#about" data-i18n="about">
-        LEKÒL LA
-      </a>
-
-      <a href="#programs" data-i18n="programs">
-        PWOGRAM
-      </a>
-
-      <a href="#centers" data-i18n="centers">
-        SANT DIJITAL
-      </a>
-
-      <a href="#ai-center">
-        AI CENTER
-      </a>
-
-      <a href="#admissions" data-i18n="admission">
-        ENSKRIPSYON
-      </a>
-
-      <a href="#contact">
-        KONTAK
-      </a>
-
+      <a href="#home" data-i18n="home">AKÈY</a>
+      <a href="#about" data-i18n="about">LEKÒL LA</a>
+      <a href="#programs" data-i18n="programs">PWOGRAM</a>
+      <a href="#centers" data-i18n="centers">SANT DIJITAL</a>
+      <a href="#ai-center">AI CENTER</a>
+      <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
+      <a href="#contact">KONTAK</a>
+      <!-- BOUTON PRO-MAX FM 106.5 -->
+      <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener" class="fm-btn">📻 PRO-MAX FM 106.5</a>
     </nav>
-
   </div>
-
 </header>
 
 <main>
 
 <!-- HERO -->
-
 <section class="hero" id="home">
-
   <div class="container hero-grid">
-
     <div class="hero-content">
-
-      <div class="eyebrow" data-i18n="heroBadge">
-
-        LEKÒL ENFÒMATIK 100% ANLIY
-
-      </div>
-
-      <h1>
-
-        PRO-MAX
-
-        <span>SCHOOL OF TECHNOLOGY</span>
-
-      </h1>
-
-      <div class="hero-tagline" data-i18n="tagline">
-
-        ENFÒMATIK • INOVASYON • ENTÈLIJANS ATIFISYÈL
-
-      </div>
-
+      <div class="eyebrow" data-i18n="heroBadge">LEKÒL ENFÒMATIK 100% ANLIY</div>
+      <h1>PRO-MAX <span>SCHOOL OF TECHNOLOGY</span></h1>
+      <div class="hero-tagline" data-i18n="tagline">ENFÒMATIK • INOVASYON • ENTÈLIJANS ATIFISYÈL</div>
       <p class="hero-description" data-i18n="heroDesc">
-
         Dekouvri yon nouvo jenerasyon edikasyon dijital.
         Devlope konpetans ou nan enfòmatik,
         teknoloji ak entèlijans atifisyèl
         avèk PRO-MAX ACADÉMIE.
-
       </p>
-
       <div class="hero-buttons">
-
-        <a href="#programs"
-           class="btn btn-primary"
-           data-i18n="explore">
-
-          DEKOUVRI PWOGRAM YO
-
-        </a>
-
-        <a href="#admissions"
-           class="btn btn-outline"
-           data-i18n="admission">
-
-          ENSKRIPSYON
-
-        </a>
-
-        <a href="#centers"
-           class="btn btn-outline">
-
-          STUDENT PORTAL
-
-        </a>
-
+        <a href="#programs" class="btn btn-primary" data-i18n="explore">DEKOUVRI PWOGRAM YO</a>
+        <a href="#admissions" class="btn btn-outline" data-i18n="admission">ENSKRIPSYON</a>
+        <a href="#centers" class="btn btn-outline">STUDENT PORTAL</a>
+        <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
       </div>
-
     </div>
-
     <div class="hero-visual">
-
-      <img class="hero-logo"
-           src="pro-max-academy-schoolof-ftechnology.jpg"
-           alt="PRO-MAX SCHOOL OF TECHNOLOGY"
-           width="530"
-           height="530"
-           fetchpriority="high">
-
+      <!-- LOGO: school-of-technology.jpg -->
+      <img class="hero-logo" src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" width="530" height="530" fetchpriority="high">
     </div>
-
   </div>
-
 </section>
 
 <!-- SCHOOL STATISTICS -->
-
 <div class="container stats">
-
-  <div class="stat">
-
-    <span class="stat-number">
-      08
-    </span>
-
-    <span class="stat-label" data-i18n="statPrograms">
-
-      PWOGRAM FÒMASYON
-
-    </span>
-
-  </div>
-
-  <div class="stat">
-
-    <span class="stat-number">
-      04
-    </span>
-
-    <span class="stat-label" data-i18n="statLanguages">
-
-      LANG SOU PLATFÒM NAN
-
-    </span>
-
-  </div>
-
-  <div class="stat">
-
-    <span class="stat-number">
-      100%
-    </span>
-
-    <span class="stat-label" data-i18n="statOnline">
-
-      FÒMASYON ANLIY
-
-    </span>
-
-  </div>
-
-  <div class="stat">
-
-    <span class="stat-number">
-      AI
-    </span>
-
-    <span class="stat-label" data-i18n="statAI">
-
-      ASISTANS ENTÈLIJAN
-
-    </span>
-
-  </div>
-
+  <div class="stat"><span class="stat-number">08</span><span class="stat-label" data-i18n="statPrograms">PWOGRAM FÒMASYON</span></div>
+  <div class="stat"><span class="stat-number">04</span><span class="stat-label" data-i18n="statLanguages">LANG SOU PLATFÒM NAN</span></div>
+  <div class="stat"><span class="stat-number">100%</span><span class="stat-label" data-i18n="statOnline">FÒMASYON ANLIY</span></div>
+  <div class="stat"><span class="stat-number">AI</span><span class="stat-label" data-i18n="statAI">ASISTANS ENTÈLIJAN</span></div>
 </div>
 
 <!-- ABOUT SCHOOL -->
-
 <section class="section" id="about">
-
   <div class="container">
-
     <div class="section-heading">
-
-      <span class="section-label">
-
-        PRO-MAX ACADÉMIE
-
-      </span>
-
-      <h2 data-i18n="aboutTitle">
-
-        Yon nouvo vizyon pou edikasyon
-
-      </h2>
-
+      <span class="section-label">PRO-MAX ACADÉMIE</span>
+      <h2 data-i18n="aboutTitle">Yon nouvo vizyon pou edikasyon</h2>
       <div class="heading-line"></div>
-
-      <p data-i18n="aboutSubtitle">
-
-        Fòmasyon dijital pou prepare jenerasyon demen an.
-
-      </p>
-
+      <p data-i18n="aboutSubtitle">Fòmasyon dijital pou prepare jenerasyon demen an.</p>
     </div>
-
     <div class="about-grid">
-
       <article class="about-card">
-
-        <h3>
-
-          PRO-MAX SCHOOL OF TECHNOLOGY
-
-        </h3>
-
-        <p data-i18n="aboutText">
-
-          Yon lekòl enfòmatik ki fèt pou bay tout moun
-          opòtinite aprann teknoloji, soti nan nivo
-          debitan rive nan konpetans avanse.
-
-        </p>
-
-        <p data-i18n="aboutText2">
-
-          Lekòl la fè pati PRO-MAX ACADÉMIE,
-          nan ekosistèm BSS1815 PRO-MAX DMP.
-          Objektif li se mete edikasyon dijital
-          ak inovasyon nan sèvis kominote a.
-
-        </p>
-
-        <a href="#programs"
-           class="btn btn-primary"
-           data-i18n="explore">
-
-          DEKOUVRI PWOGRAM YO
-
-        </a>
-
+        <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+        <p data-i18n="aboutText">Yon lekòl enfòmatik ki fèt pou bay tout moun opòtinite aprann teknoloji, soti nan nivo debitan rive nan konpetans avanse.</p>
+        <p data-i18n="aboutText2">Lekòl la fè pati PRO-MAX ACADÉMIE, nan ekosistèm BSS1815 PRO-MAX DMP. Objektif li se mete edikasyon dijital ak inovasyon nan sèvis kominote a.</p>
+        <a href="#programs" class="btn btn-primary" data-i18n="explore">DEKOUVRI PWOGRAM YO</a>
       </article>
-
       <div class="vision">
-
-        <div class="vision-item">
-
-          <strong data-i18n="mission">
-
-            MISYON NOU
-
-          </strong>
-
-          <span data-i18n="missionText">
-
-            Rann konesans teknolojik aksesib pou tout moun.
-
-          </span>
-
-        </div>
-
-        <div class="vision-item">
-
-          <strong data-i18n="vision">
-
-            VIZYON NOU
-
-          </strong>
-
-          <span data-i18n="visionText">
-
-            Prepare pwofesyonèl pou ekonomi dijital demen an.
-
-          </span>
-
-        </div>
-
-        <div class="vision-item">
-
-          <strong data-i18n="objective">
-
-            OBJEKTIF NOU
-
-          </strong>
-
-          <span data-i18n="objectiveText">
-
-            Konbine teyori, pratik, inovasyon ak AI.
-
-          </span>
-
-        </div>
-
+        <div class="vision-item"><strong data-i18n="mission">MISYON NOU</strong><span data-i18n="missionText">Rann konesans teknolojik aksesib pou tout moun.</span></div>
+        <div class="vision-item"><strong data-i18n="vision">VIZYON NOU</strong><span data-i18n="visionText">Prepare pwofesyonèl pou ekonomi dijital demen an.</span></div>
+        <div class="vision-item"><strong data-i18n="objective">OBJEKTIF NOU</strong><span data-i18n="objectiveText">Konbine teyori, pratik, inovasyon ak AI.</span></div>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
 <!-- EIGHT TRAINING PROGRAMS -->
-
 <section class="section section-dark" id="programs">
-
   <div class="container">
-
     <div class="section-heading">
-
-      <span class="section-label">
-
-        PRO-MAX TECHNOLOGY
-
-      </span>
-
-      <h2 data-i18n="programTitle">
-
-        8 pwogram fòmasyon
-
-      </h2>
-
+      <span class="section-label">PRO-MAX TECHNOLOGY</span>
+      <h2 data-i18n="programTitle">8 pwogram fòmasyon</h2>
       <div class="heading-line"></div>
-
-      <p data-i18n="programSubtitle">
-
-        Chwazi domèn ou vle aprann nan epi dekouvri
-        kontni chak pwogram.
-
-      </p>
-
+      <p data-i18n="programSubtitle">Chwazi domèn ou vle aprann nan epi dekouvri kontni chak pwogram.</p>
     </div>
-
-    <!--
-      Eight training programs are rendered
-      automatically by javascript.js.
-
-      01 - Computer Fundamentals
-      02 - Office and Productivity
-      03 - Programming and Web
-      04 - Artificial Intelligence
-      05 - Cybersecurity
-      06 - Computer Maintenance
-      07 - Networking and Cloud
-      08 - Graphic Design and Multimedia
-    -->
-
     <div class="programs-grid" id="programsGrid"></div>
-
   </div>
-
 </section>
 
 <!-- DIGITAL CENTERS -->
-
 <section class="section" id="centers">
-
   <div class="container">
-
     <div class="section-heading">
-
-      <span class="section-label">
-
-        DIGITAL LEARNING ECOSYSTEM
-
-      </span>
-
-      <h2 data-i18n="centerTitle">
-
-        Sant dijital lekòl la
-
-      </h2>
-
+      <span class="section-label">DIGITAL LEARNING ECOSYSTEM</span>
+      <h2 data-i18n="centerTitle">Sant dijital lekòl la</h2>
       <div class="heading-line"></div>
-
-      <p data-i18n="centerSubtitle">
-
-        Dekouvri sèvis ak zouti edikatif
-        ki prevwa pou akonpaye etidyan yo.
-
-      </p>
-
+      <p data-i18n="centerSubtitle">Dekouvri sèvis ak zouti edikatif ki prevwa pou akonpaye etidyan yo.</p>
     </div>
-
-    <!--
-      Nine digital centers are rendered
-      automatically by javascript.js.
-
-      01 - Registration Center
-      02 - Student Portal
-      03 - Student Dashboard
-      04 - Virtual Classroom
-      05 - Practical Lab
-      06 - Digital Library
-      07 - Exam Center
-      08 - Certificate Center
-      09 - Admin Dashboard
-    -->
-
     <div class="centers-grid" id="centersGrid"></div>
-
   </div>
-
 </section>
 
-<!-- CENTRAL AI CENTER -->
-
+<!-- CENTRAL AI CENTER - PROF AVATAR MP4 -->
 <section class="section section-dark" id="ai-center">
-
   <div class="container">
-
     <div class="ai-panel">
-
       <div>
-
-        <span class="section-label">
-
-          BSS1815 PRO-MAX DMP
-
-        </span>
-
-        <h2>
-
-          AI CENTER<br>PROF AVATAR
-
-        </h2>
-
-        <p data-i18n="aiDescription">
-
-          Yon asistans edikatif entèlijan ki prevwa
-          pou ede etidyan konprann leson,
-          pratike enfòmatik ak devlope konpetans yo.
-
-        </p>
-
+        <span class="section-label">BSS1815 PRO-MAX DMP</span>
+        <h2>AI CENTER<br>PROF AVATAR</h2>
+        <p data-i18n="aiDescription">Yon asistans edikatif entèlijan ki prevwa pou ede etidyan konprann leson, pratike enfòmatik ak devlope konpetans yo.</p>
         <div class="ai-features">
-
-          <div class="ai-feature" data-i18n="ai1">
-
-            ASISTANS AKADEMIK
-
-          </div>
-
-          <div class="ai-feature" data-i18n="ai2">
-
-            KOREKSYON KÒD
-
-          </div>
-
-          <div class="ai-feature" data-i18n="ai3">
-
-            EGZÈSIS PRATIK
-
-          </div>
-
-          <div class="ai-feature" data-i18n="ai4">
-
-            ASISTANS PLIZYÈ LANG
-
-          </div>
-
+          <div class="ai-feature" data-i18n="ai1">ASISTANS AKADEMIK</div>
+          <div class="ai-feature" data-i18n="ai2">KOREKSYON KÒD</div>
+          <div class="ai-feature" data-i18n="ai3">EGZÈSIS PRATIK</div>
+          <div class="ai-feature" data-i18n="ai4">ASISTANS PLIZYÈ LANG</div>
         </div>
-
-        <a id="centralAiLink"
-           href="https://bss1815promaxdmp.com/ai-center.html"
-           class="btn btn-primary"
-           data-i18n="aiButton">
-
-          AKSÈ AI CENTER SANTRAL
-
-        </a>
-
+        <a id="centralAiLink" href="https://bss1815promaxdmp.com/ai-center.html" class="btn btn-primary" data-i18n="aiButton">AKSÈ AI CENTER SANTRAL</a>
+        <br><br>
+        <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
       </div>
-
-      <div class="ai-visual" aria-hidden="true">
-
-        <div class="ai-ring outer"></div>
-
-        <div class="ai-ring"></div>
-
-        <div class="ai-core">
-
-          AI
-
+      <!-- PROF AVATAR: school-of-technology.mp4 - NAN RASINN GITHUB LA - 10 SEGONN ANIMASYON -->
+      <div class="ai-visual">
+        <div class="prof-avatar-box">
+          <video src="school-of-technology.mp4" autoplay muted loop playsinline preload="auto"></video>
         </div>
-
+        <div class="ai-core" style="margin-top:12px;text-align:center;">PROF AVATAR AI</div>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
 <!-- REGISTRATION CENTER -->
-
 <section class="section" id="admissions">
-
   <div class="container">
-
     <div class="admission-panel">
-
-      <span class="section-label">
-
-        REGISTRATION CENTER
-
-      </span>
-
-      <h2 data-i18n="admissionTitle">
-
-        Prepare avni ou nan teknoloji
-
-      </h2>
-
-      <p data-i18n="admissionText">
-
-        Dekouvri pwogram fòmasyon ou vle suiv la.
-        Sant enskripsyon lekòl la an preparasyon.
-
-      </p>
-
+      <span class="section-label">REGISTRATION CENTER</span>
+      <h2 data-i18n="admissionTitle">Prepare avni ou nan teknoloji</h2>
+      <p data-i18n="admissionText">Dekouvri pwogram fòmasyon ou vle suiv la. Sant enskripsyon lekòl la an preparasyon.</p>
       <div class="admission-actions">
-
-        <a href="#programs"
-           class="btn btn-primary"
-           data-i18n="chooseProgram">
-
-          CHWAZI YON PWOGRAM
-
-        </a>
-
-        <a href="https://bss1815promaxdmp.com/"
-           class="btn btn-outline">
-
-          BSS1815 PRO-MAX DMP
-
-        </a>
-
+        <a href="#programs" class="btn btn-primary" data-i18n="chooseProgram">CHWAZI YON PWOGRAM</a>
+        <a href="https://bss1815promaxdmp.com/" class="btn btn-outline">BSS1815 PRO-MAX DMP</a>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-<!-- =====================================
-     AJOUT SELMAN - SEKSYON KONTAK - SAN LYEN
-     + IKON FONT AWESOME + KOULÈ CHAK REZO
-     PA RETIRE ANYEN - AJOUT SELMAN
-====================================== -->
+<!-- SEKSYON KONTAK - BOUTON KLIKAB -->
 <section class="contact-section" id="contact">
   <div class="container">
     <div class="contact-panel">
-
       <h2>PRO-MAX SCHOOL OF TECHNOLOGY</h2>
-
       <div class="contact-grid">
-
         <div class="contact-box">
           <h3>USA</h3>
           <a href="tel:+13175381150">🇺🇸 (317) 538-1150</a>
           <a href="tel:+15162168494">🇺🇸 (516) 216-8494</a>
           <a href="tel:+14076405166">🇺🇸 (407) 640-5166</a>
         </div>
-
         <div class="contact-box">
           <h3>HAÏTI</h3>
           <a href="tel:+50942544447">🇭🇹 +509 42 54 4447</a>
           <a href="tel:+50943437488">🇭🇹 +509 43 43 7488</a>
         </div>
-
       </div>
 
       <h3 class="social-title">10 SOCIAL NETWORKS</h3>
 
       <div class="social-grid">
-
-        <!-- Facebook - fa-facebook - #1877F2 -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-facebook" style="color:#1877F2"></i><span>Facebook</span></span><span>↗</span></span>
-
-        <!-- WhatsApp - fa-whatsapp - #25D366 -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i><span>WhatsApp</span></span><span>↗</span></span>
-
-        <!-- TikTok - fa-tiktok -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-tiktok" style="color:#00F2EA"></i><span>TikTok</span></span><span>↗</span></span>
-
-        <!-- Instagram - fa-instagram -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-instagram" style="color:#E1306C"></i><span>Instagram</span></span><span>↗</span></span>
-
-        <!-- Telegram - fa-telegram - #26A5E4 -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-telegram" style="color:#26A5E4"></i><span>Telegram</span></span><span>↗</span></span>
-
-        <!-- YouTube - fa-youtube - #FF0000 -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-youtube" style="color:#FF0000"></i><span>YouTube</span></span><span>↗</span></span>
-
-        <!-- 【entity-Spotify¦canonical_name=Spotify】 - fa-【entity-spotify¦canonical_name=Spotify】 - #1DB954 -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-【entity-spotify¦canonical_name=Spotify】" style="color:#1DB954"></i><span>【entity-Spotify¦canonical_name=Spotify】</span></span><span>↗</span></span>
-
-        <!-- X / Twitter - fa-x-twitter - #FFFFFF -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-x-twitter" style="color:#FFFFFF"></i><span>X / Twitter</span></span><span>↗</span></span>
-
-        <!-- Truth Social - SVG Truth Social - #5448EE -->
-        <span class="social-btn"><span class="social-left"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5448EE" aria-hidden="true"><text x="2" y="18" font-size="16" font-weight="bold" fill="#5448EE" font-family="Arial">T</text></svg><span>Truth Social</span></span><span>↗</span></span>
-
-        <!-- LinkedIn - fa-linkedin - #0A66C2 -->
-        <span class="social-btn"><span class="social-left"><i class="fa-brands fa-linkedin" style="color:#0A66C2"></i><span>LinkedIn</span></span><span>↗</span></span>
-
+        <a href="#contact" class="social-btn social-link" data-network="Facebook"><span class="social-left"><i class="fa-brands fa-facebook" style="color:#1877F2"></i><span>Facebook</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="WhatsApp"><span class="social-left"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i><span>WhatsApp</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="TikTok"><span class="social-left"><i class="fa-brands fa-tiktok" style="color:#00F2EA"></i><span>TikTok</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="Instagram"><span class="social-left"><i class="fa-brands fa-instagram" style="color:#E1306C"></i><span>Instagram</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="Telegram"><span class="social-left"><i class="fa-brands fa-telegram" style="color:#26A5E4"></i><span>Telegram</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="YouTube"><span class="social-left"><i class="fa-brands fa-youtube" style="color:#FF0000"></i><span>YouTube</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network=" Spotify"><span class="social-left"><i class="fa-brands fa- spotify" style="color:#1DB954"></i><span> Spotify</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="X / Twitter"><span class="social-left"><i class="fa-brands fa-x-twitter" style="color:#FFFFFF"></i><span>X / Twitter</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="Truth Social"><span class="social-left"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5448EE" aria-hidden="true"><text x="2" y="18" font-size="16" font-weight="bold" fill="#5448EE" font-family="Arial">T</text></svg><span>Truth Social</span></span><span>↗</span></a>
+        <a href="#contact" class="social-btn social-link" data-network="LinkedIn"><span class="social-left"><i class="fa-brands fa-linkedin" style="color:#0A66C2"></i><span>LinkedIn</span></span><span>↗</span></a>
       </div>
 
       <p class="contact-motto">DEVAN DEVAN NÈT</p>
-
     </div>
   </div>
 </section>
-<!-- FIN AJOUT SEKSYON KONTAK - IKON + KOULÈ -->
 
 <!-- OFFICIAL MANIFESTO -->
-
 <section class="manifesto">
-
-  <h2>
-
-    DEVAN DEVAN NÈT
-
-  </h2>
-
-  <p>
-
-    BATI POU JODI A, PARE POU DEMEN.
-
-  </p>
-
+  <h2>DEVAN DEVAN NÈT</h2>
+  <p>BATI POU JODI A, PARE POU DEMEN.</p>
 </section>
 
 </main>
 
 <!-- FOOTER -->
-
 <footer class="footer">
-
   <div class="container">
-
     <div class="footer-grid">
-
       <div>
-
-        <img class="footer-logo"
-             src="pro-max-academy-schoolof-ftechnology.jpg"
-             alt="PRO-MAX SCHOOL OF TECHNOLOGY"
-             loading="lazy"
-             width="125"
-             height="125">
-
-        <h3>
-
-          PRO-MAX SCHOOL OF TECHNOLOGY
-
-        </h3>
-
-        <p data-i18n="footerText">
-
-          Yon lekòl PRO-MAX ACADÉMIE,
-          entegre nan vizyon BSS1815 PRO-MAX DMP.
-
-        </p>
-
+        <!-- LOGO: school-of-technology.jpg -->
+        <img class="footer-logo" src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" loading="lazy" width="125" height="125">
+        <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
+        <p data-i18n="footerText">Yon lekòl PRO-MAX ACADÉMIE, entegre nan vizyon BSS1815 PRO-MAX DMP.</p>
       </div>
-
       <div>
-
-        <h3 data-i18n="quickLinks">
-
-          LYEN RAPID
-
-        </h3>
-
+        <h3 data-i18n="quickLinks">LYEN RAPID</h3>
         <div class="footer-links">
-
-          <a href="#home" data-i18n="home">
-
-            AKÈY
-
-          </a>
-
-          <a href="#about" data-i18n="about">
-
-            LEKÒL LA
-
-          </a>
-
-          <a href="#programs" data-i18n="programs">
-
-            PWOGRAM
-
-          </a>
-
-          <a href="#centers" data-i18n="centers">
-
-            SANT DIJITAL
-
-          </a>
-
-          <a href="#admissions" data-i18n="admission">
-
-            ENSKRIPSYON
-
-          </a>
-
-          <a href="#contact">
-
-            KONTAK
-
-          </a>
-
+          <a href="#home" data-i18n="home">AKÈY</a>
+          <a href="#about" data-i18n="about">LEKÒL LA</a>
+          <a href="#programs" data-i18n="programs">PWOGRAM</a>
+          <a href="#centers" data-i18n="centers">SANT DIJITAL</a>
+          <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
+          <a href="#contact">KONTAK</a>
         </div>
-
       </div>
-
       <div>
-
-        <h3>
-
-          PRO-MAX ACADÉMIE
-
-        </h3>
-
+        <h3>PRO-MAX ACADÉMIE</h3>
         <div class="footer-links">
-
-          <a href="https://bss1815promaxdmp.com/">
-
-            BSS1815 PRO-MAX DMP
-
-          </a>
-
-          <a href="#ai-center">
-
-            AI CENTER
-
-          </a>
-
-          <a href="#centers">
-
-            STUDENT PORTAL
-
-          </a>
-
-          <a href="#admissions">
-
-            REGISTRATION CENTER
-
-          </a>
-
-          <a href="#contact">
-
-            KONTAK
-
-          </a>
-
+          <a href="https://bss1815promaxdmp.com/">BSS1815 PRO-MAX DMP</a>
+          <a href="#ai-center">AI CENTER</a>
+          <a href="#centers">STUDENT PORTAL</a>
+          <a href="#admissions">REGISTRATION CENTER</a>
+          <a href="#contact">KONTAK</a>
+          <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener">📻 PRO-MAX FM 106.5</a>
         </div>
-
       </div>
-
     </div>
-
     <div class="copyright">
-
-      © <span id="year"></span>
-
-      PRO-MAX SCHOOL OF TECHNOLOGY |
-      BSS1815 PRO-MAX DMP.
-
-      <span data-i18n="rights">
-
-        Tout dwa rezève.
-
-      </span>
-
+      © <span id="year"></span> PRO-MAX SCHOOL OF TECHNOLOGY | BSS1815 PRO-MAX DMP. <span data-i18n="rights">Tout dwa rezève.</span>
     </div>
-
   </div>
-
 </footer>
 
 <!-- INFORMATION MODAL -->
-
 <dialog id="infoModal" aria-labelledby="modalTitle">
-
-  <button type="button"
-          class="modal-close"
-          id="closeModal"
-          aria-label="Close">
-
-    &times;
-
-  </button>
-
-  <span class="section-label">
-
-    PRO-MAX SCHOOL OF TECHNOLOGY
-
-  </span>
-
+  <button type="button" class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+  <span class="section-label">PRO-MAX SCHOOL OF TECHNOLOGY</span>
   <h2 id="modalTitle"></h2>
-
   <div class="modal-content" id="modalContent"></div>
-
-  <a href="#admissions"
-     id="modalAction"
-     class="btn btn-primary modal-action"
-     data-i18n="admission">
-
-    ENSKRIPSYON
-
-  </a>
-
+  <a href="#admissions" id="modalAction" class="btn btn-primary modal-action" data-i18n="admission">ENSKRIPSYON</a>
 </dialog>
 
-<!-- =====================================
-     AJOUT SELMAN - KONEKTE KAT YO
-     PA RETIRE ANYEN - AJOUT SELMAN
-     01 Basic computing -> #programs
-     02 Office and productivity -> #programs
-     03 Programming and Web -> #programs
-     04 Artificial Intelligence -> #ai-center
-     05 Cybersecurity -> #programs
-     06 Computer maintenance -> #programs
-     07 Networking and Cloud -> #programs
-     08 Graphic and multimedia design -> #programs
-     Tout kat yo louvri modal la + mennen nan ENSKRIPSYON
-====================================== -->
 <script>
 document.addEventListener("DOMContentLoaded", function() {
+  document.querySelectorAll(".social-link").forEach(function(link){
+    link.addEventListener("click", function(e){
+      e.preventDefault();
+      var name = link.getAttribute("data-network") || "Social Network";
+      var modal = document.getElementById("infoModal");
+      var modalTitle = document.getElementById("modalTitle");
+      var modalContent = document.getElementById("modalContent");
+      if(modal && modalTitle && modalContent){
+        modalTitle.textContent = name;
+        modalContent.innerHTML = "<p>Bouton <strong>"+name+"</strong> la ap travay, li konekte.</p><p>Chemin ikon an: Font Awesome - fa-brands.</p>";
+        if(typeof modal.showModal === "function"){ modal.showModal(); }
+      }
+    });
+  });
   function connectCards() {
     var grid = document.getElementById("programsGrid");
     if (!grid) return;
-    var cards = grid.querySelectorAll(".program-card, article, .card, div");
-    // Konekte tout bouton DISCOVER THE PROGRAM yo
     var buttons = grid.querySelectorAll("button, a, .btn");
-    buttons.forEach(function(btn, index) {
+    buttons.forEach(function(btn) {
+      if(btn.dataset.connected) return;
+      btn.dataset.connected = "1";
       btn.setAttribute("type", "button");
       btn.style.cursor = "pointer";
       btn.addEventListener("click", function(e) {
@@ -992,47 +354,19 @@ document.addEventListener("DOMContentLoaded", function() {
           modalTitle.textContent = title;
           modalContent.innerHTML = "<p>" + desc + "</p><p><strong>PRO-MAX SCHOOL OF TECHNOLOGY | PRO-MAX ACADÉMIE</strong><br>Peze ENSKRIPSYON pou w kontinye.</p>";
           if (typeof modal.showModal === "function") { modal.showModal(); }
-        } else {
-          document.getElementById("admissions").scrollIntoView({behavior:"smooth"});
         }
       });
     });
-    // Konekte kat yo tou - klike sou kat la louvri modal la
-    var allCards = grid.children;
-    for (var i = 0; i < allCards.length; i++) {
-      (function(card) {
-        card.style.cursor = "pointer";
-        card.addEventListener("click", function(e) {
-          if (e.target.closest("button, a")) return;
-          var b = card.querySelector("button, a");
-          if (b) b.click();
-        });
-      })(allCards[i]);
-    }
   }
-  // javascript.js kreye kat yo otomatikman, nou tann li fini
   setTimeout(connectCards, 500);
   setTimeout(connectCards, 1500);
   setTimeout(connectCards, 3000);
-  var observer = new MutationObserver(function() { connectCards(); });
   var gridObs = document.getElementById("programsGrid");
-  if (gridObs) observer.observe(gridObs, {childList:true, subtree:true});
+  if(gridObs){ var observer = new MutationObserver(function(){ connectCards(); }); observer.observe(gridObs, {childList:true, subtree:true}); }
 });
 </script>
 
-<!-- =====================================
-     END INDEX.HTML
-
-     PRO-MAX SCHOOL OF TECHNOLOGY
-     PRO-MAX ACADÉMIE
-     BSS1815 PRO-MAX DMP
-
-     ORANGE APRICOT & BLACK FADE
-
-     BATI POU JODI A, PARE POU DEMEN.
-     DEVAN DEVAN NÈT.
-====================================== -->
+<!-- END INDEX.HTML - PRO-MAX SCHOOL OF TECHNOLOGY - ORANGE APRICOT & BLACK FADE - DEVAN DEVAN NÈT -->
 
 </body>
-
 </html>
