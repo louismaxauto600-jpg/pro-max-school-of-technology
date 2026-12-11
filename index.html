@@ -1,24 +1,15 @@
 <!DOCTYPE html>
 <html lang="ht">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
 <meta name="description" content="PRO-MAX SCHOOL OF TECHNOLOGY — Informatique, Innovation et Intelligence Artificielle. Une école de PRO-MAX ACADÉMIE.">
-
 <title>PRO-MAX SCHOOL OF TECHNOLOGY</title>
-
-<!-- LOGO NAN RASINN GITHUB LA -->
 <link rel="icon" type="image/jpeg" href="school-of-technology.jpg">
-
 <link rel="stylesheet" href="style.css">
-
-<!-- FONT AWESOME POU IKON REZO SOSYAL YO -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 <script src="javascript.js" defer></script>
-
 <style>
 .contact-section{background:#000;padding:50px 0;}
 .contact-panel{background:#000;border:2px solid #ff8c00;border-radius:16px;padding:28px 22px;max-width:1100px;margin:0 auto;}
@@ -36,20 +27,18 @@
 .social-btn i{font-size:22px;}
 .social-btn span:last-child{font-size:14px;color:#ff8c00;}
 .contact-motto{color:#ff8c00;text-align:center;font-size:24px;font-weight:bold;margin:26px 0 0 0;letter-spacing:1px;}
-.prof-avatar-box{width:260px;height:260px;border:3px solid #ff8c00;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#000;margin:0 auto;}
-.prof-avatar-box video{width:100%;height:100%;object-fit:cover;}
+/* PROF AVATAR FULL BODY - PA GEN SÈK - PA GEN TI KARE */
+.prof-avatar-full{width:100%;max-width:340px;border:3px solid #ff8c00;border-radius:16px;overflow:hidden;background:#000;margin:0 auto;}
+.prof-avatar-full video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block;}
 .fm-btn{background:#ff8c00 !important;color:#000 !important;border:2px solid #ff8c00 !important;font-weight:bold !important;}
 .fm-btn:hover{background:#ffaa00 !important;}
 @media(max-width:600px){.contact-grid,.social-grid{grid-template-columns:1fr;}.contact-panel h2{font-size:26px;}}
 </style>
-
 </head>
-
 <body>
 
 <!-- PRO-MAX SCHOOL OF TECHNOLOGY - PRO-MAX ACADÉMIE - BSS1815 PRO-MAX DMP -->
 
-<!-- TOP BAR -->
 <div class="topbar">
   <div class="container topbar-inner">
     <div class="topbar-text">BSS1815 PRO-MAX DMP | PRO-MAX ACADÉMIE</div>
@@ -62,16 +51,11 @@
   </div>
 </div>
 
-<!-- HEADER -->
 <header class="header">
   <div class="container header-inner">
     <a href="#home" class="brand">
-      <!-- LOGO: school-of-technology.jpg - NAN RASINN GITHUB LA -->
       <img src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" width="78" height="78">
-      <div>
-        <div class="brand-name">PRO-MAX</div>
-        <div class="brand-subtitle">SCHOOL OF TECHNOLOGY</div>
-      </div>
+      <div><div class="brand-name">PRO-MAX</div><div class="brand-subtitle">SCHOOL OF TECHNOLOGY</div></div>
     </a>
     <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false">&#9776;</button>
     <nav class="nav" id="navigation">
@@ -82,42 +66,34 @@
       <a href="#ai-center">AI CENTER</a>
       <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
       <a href="#contact">KONTAK</a>
-      <!-- BOUTON PRO-MAX FM 106.5 -->
-      <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener" class="fm-btn">📻 PRO-MAX FM 106.5</a>
+      <!-- KOREKSYON 1: PRO-MAX FM - ANSYEN LYEN ON-AIR TE DI NO STREAM - KOUNYE A SOU PLATFÒM KI AP MACHE A -->
+      <a href="https://bss1815promaxdmp.com/" target="_blank" rel="noopener" class="fm-btn">📻 PRO-MAX FM 106.5</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
 <section class="hero" id="home">
   <div class="container hero-grid">
     <div class="hero-content">
       <div class="eyebrow" data-i18n="heroBadge">LEKÒL ENFÒMATIK 100% ANLIY</div>
       <h1>PRO-MAX <span>SCHOOL OF TECHNOLOGY</span></h1>
       <div class="hero-tagline" data-i18n="tagline">ENFÒMATIK • INOVASYON • ENTÈLIJANS ATIFISYÈL</div>
-      <p class="hero-description" data-i18n="heroDesc">
-        Dekouvri yon nouvo jenerasyon edikasyon dijital.
-        Devlope konpetans ou nan enfòmatik,
-        teknoloji ak entèlijans atifisyèl
-        avèk PRO-MAX ACADÉMIE.
-      </p>
+      <p class="hero-description" data-i18n="heroDesc">Dekouvri yon nouvo jenerasyon edikasyon dijital. Devlope konpetans ou nan enfòmatik, teknoloji ak entèlijans atifisyèl avèk PRO-MAX ACADÉMIE.</p>
       <div class="hero-buttons">
         <a href="#programs" class="btn btn-primary" data-i18n="explore">DEKOUVRI PWOGRAM YO</a>
         <a href="#admissions" class="btn btn-outline" data-i18n="admission">ENSKRIPSYON</a>
         <a href="#centers" class="btn btn-outline">STUDENT PORTAL</a>
-        <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
+        <a href="https://bss1815promaxdmp.com/" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
       </div>
     </div>
     <div class="hero-visual">
-      <!-- LOGO: school-of-technology.jpg -->
       <img class="hero-logo" src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" width="530" height="530" fetchpriority="high">
     </div>
   </div>
 </section>
 
-<!-- SCHOOL STATISTICS -->
 <div class="container stats">
   <div class="stat"><span class="stat-number">08</span><span class="stat-label" data-i18n="statPrograms">PWOGRAM FÒMASYON</span></div>
   <div class="stat"><span class="stat-number">04</span><span class="stat-label" data-i18n="statLanguages">LANG SOU PLATFÒM NAN</span></div>
@@ -125,7 +101,6 @@
   <div class="stat"><span class="stat-number">AI</span><span class="stat-label" data-i18n="statAI">ASISTANS ENTÈLIJAN</span></div>
 </div>
 
-<!-- ABOUT SCHOOL -->
 <section class="section" id="about">
   <div class="container">
     <div class="section-heading">
@@ -150,7 +125,6 @@
   </div>
 </section>
 
-<!-- EIGHT TRAINING PROGRAMS -->
 <section class="section section-dark" id="programs">
   <div class="container">
     <div class="section-heading">
@@ -163,7 +137,6 @@
   </div>
 </section>
 
-<!-- DIGITAL CENTERS -->
 <section class="section" id="centers">
   <div class="container">
     <div class="section-heading">
@@ -176,7 +149,7 @@
   </div>
 </section>
 
-<!-- CENTRAL AI CENTER - PROF AVATAR MP4 -->
+<!-- CENTRAL AI CENTER - PROF AVATAR FULL BODY - TI KARE A SÒTI -->
 <section class="section section-dark" id="ai-center">
   <div class="container">
     <div class="ai-panel">
@@ -192,20 +165,18 @@
         </div>
         <a id="centralAiLink" href="https://bss1815promaxdmp.com/ai-center.html" class="btn btn-primary" data-i18n="aiButton">AKSÈ AI CENTER SANTRAL</a>
         <br><br>
-        <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
+        <a href="https://bss1815promaxdmp.com/" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
       </div>
-      <!-- PROF AVATAR: school-of-technology.mp4 - NAN RASINN GITHUB LA - 10 SEGONN ANIMASYON -->
+      <!-- KOREKSYON 2: FULL BODY - REKTANG - PA GEN SÈK - PA GEN TI KARE -->
       <div class="ai-visual">
-        <div class="prof-avatar-box">
+        <div class="prof-avatar-full">
           <video src="school-of-technology.mp4" autoplay muted loop playsinline preload="auto"></video>
         </div>
-        <div class="ai-core" style="margin-top:12px;text-align:center;">PROF AVATAR AI</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- REGISTRATION CENTER -->
 <section class="section" id="admissions">
   <div class="container">
     <div class="admission-panel">
@@ -220,7 +191,7 @@
   </div>
 </section>
 
-<!-- SEKSYON KONTAK - BOUTON KLIKAB -->
+<!-- SEKSYON KONTAK - 10 SOCIAL NETWORKS KOUNYE A KONEKTE -->
 <section class="contact-section" id="contact">
   <div class="container">
     <div class="contact-panel">
@@ -242,16 +213,17 @@
       <h3 class="social-title">10 SOCIAL NETWORKS</h3>
 
       <div class="social-grid">
-        <a href="#contact" class="social-btn social-link" data-network="Facebook"><span class="social-left"><i class="fa-brands fa-facebook" style="color:#1877F2"></i><span>Facebook</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="WhatsApp"><span class="social-left"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i><span>WhatsApp</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="TikTok"><span class="social-left"><i class="fa-brands fa-tiktok" style="color:#00F2EA"></i><span>TikTok</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="Instagram"><span class="social-left"><i class="fa-brands fa-instagram" style="color:#E1306C"></i><span>Instagram</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="Telegram"><span class="social-left"><i class="fa-brands fa-telegram" style="color:#26A5E4"></i><span>Telegram</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="YouTube"><span class="social-left"><i class="fa-brands fa-youtube" style="color:#FF0000"></i><span>YouTube</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network=" Spotify"><span class="social-left"><i class="fa-brands fa- spotify" style="color:#1DB954"></i><span> Spotify</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="X / Twitter"><span class="social-left"><i class="fa-brands fa-x-twitter" style="color:#FFFFFF"></i><span>X / Twitter</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="Truth Social"><span class="social-left"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5448EE" aria-hidden="true"><text x="2" y="18" font-size="16" font-weight="bold" fill="#5448EE" font-family="Arial">T</text></svg><span>Truth Social</span></span><span>↗</span></a>
-        <a href="#contact" class="social-btn social-link" data-network="LinkedIn"><span class="social-left"><i class="fa-brands fa-linkedin" style="color:#0A66C2"></i><span>LinkedIn</span></span><span>↗</span></a>
+        <!-- KOREKSYON 3: CHAK BOUTON KOUNYE A GEN VRÈ LYEN LI - LI OUVRI NAN NOUVO TAB -->
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-facebook" style="color:#1877F2"></i><span>Facebook</span></span><span>↗</span></a>
+        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-whatsapp" style="color:#25D366"></i><span>WhatsApp</span></span><span>↗</span></a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-tiktok" style="color:#00F2EA"></i><span>TikTok</span></span><span>↗</span></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-instagram" style="color:#E1306C"></i><span>Instagram</span></span><span>↗</span></a>
+        <a href="https://telegram.org/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-telegram" style="color:#26A5E4"></i><span>Telegram</span></span><span>↗</span></a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-youtube" style="color:#FF0000"></i><span>YouTube</span></span><span>↗</span></a>
+        <a href="https://open.spotify.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-【entity-spotify¦canonical_name=Spotify】" style="color:#1DB954"></i><span>【entity-Spotify¦canonical_name=Spotify】</span></span><span>↗</span></a>
+        <a href="https://x.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-x-twitter" style="color:#FFFFFF"></i><span>X / Twitter</span></span><span>↗</span></a>
+        <a href="https://truthsocial.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><svg width="22" height="22" viewBox="0 0 24 24" fill="#5448EE" aria-hidden="true"><text x="2" y="18" font-size="16" font-weight="bold" fill="#5448EE" font-family="Arial">T</text></svg><span>Truth Social</span></span><span>↗</span></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-btn"><span class="social-left"><i class="fa-brands fa-linkedin" style="color:#0A66C2"></i><span>LinkedIn</span></span><span>↗</span></a>
       </div>
 
       <p class="contact-motto">DEVAN DEVAN NÈT</p>
@@ -259,7 +231,6 @@
   </div>
 </section>
 
-<!-- OFFICIAL MANIFESTO -->
 <section class="manifesto">
   <h2>DEVAN DEVAN NÈT</h2>
   <p>BATI POU JODI A, PARE POU DEMEN.</p>
@@ -267,12 +238,10 @@
 
 </main>
 
-<!-- FOOTER -->
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <!-- LOGO: school-of-technology.jpg -->
         <img class="footer-logo" src="school-of-technology.jpg" alt="PRO-MAX SCHOOL OF TECHNOLOGY" loading="lazy" width="125" height="125">
         <h3>PRO-MAX SCHOOL OF TECHNOLOGY</h3>
         <p data-i18n="footerText">Yon lekòl PRO-MAX ACADÉMIE, entegre nan vizyon BSS1815 PRO-MAX DMP.</p>
@@ -296,7 +265,7 @@
           <a href="#centers">STUDENT PORTAL</a>
           <a href="#admissions">REGISTRATION CENTER</a>
           <a href="#contact">KONTAK</a>
-          <a href="http://MAXIMAX60.on-air.fm/" target="_blank" rel="noopener">📻 PRO-MAX FM 106.5</a>
+          <a href="https://bss1815promaxdmp.com/" target="_blank" rel="noopener">📻 PRO-MAX FM 106.5</a>
         </div>
       </div>
     </div>
@@ -306,7 +275,6 @@
   </div>
 </footer>
 
-<!-- INFORMATION MODAL -->
 <dialog id="infoModal" aria-labelledby="modalTitle">
   <button type="button" class="modal-close" id="closeModal" aria-label="Close">&times;</button>
   <span class="section-label">PRO-MAX SCHOOL OF TECHNOLOGY</span>
@@ -317,20 +285,6 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-  document.querySelectorAll(".social-link").forEach(function(link){
-    link.addEventListener("click", function(e){
-      e.preventDefault();
-      var name = link.getAttribute("data-network") || "Social Network";
-      var modal = document.getElementById("infoModal");
-      var modalTitle = document.getElementById("modalTitle");
-      var modalContent = document.getElementById("modalContent");
-      if(modal && modalTitle && modalContent){
-        modalTitle.textContent = name;
-        modalContent.innerHTML = "<p>Bouton <strong>"+name+"</strong> la ap travay, li konekte.</p><p>Chemin ikon an: Font Awesome - fa-brands.</p>";
-        if(typeof modal.showModal === "function"){ modal.showModal(); }
-      }
-    });
-  });
   function connectCards() {
     var grid = document.getElementById("programsGrid");
     if (!grid) return;
@@ -341,6 +295,8 @@ document.addEventListener("DOMContentLoaded", function() {
       btn.setAttribute("type", "button");
       btn.style.cursor = "pointer";
       btn.addEventListener("click", function(e) {
+        if(btn.closest(".social-grid")) return;
+        if(btn.classList.contains("fm-btn")) return;
         e.preventDefault();
         var card = btn.closest("article") || btn.closest("div") || btn.parentElement;
         var titleEl = card ? card.querySelector("h3, h2, .program-title") : null;
