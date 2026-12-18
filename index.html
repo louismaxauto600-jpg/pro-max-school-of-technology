@@ -65,7 +65,7 @@
       <a href="#ai-center">AI CENTER</a>
       <a href="#admissions" data-i18n="admission">ENSKRIPSYON</a>
       <a href="#contact">KONTAK</a>
-      <!-- KOREKSYON 404: FM KOUNYE A SOU SPOTIFY KI AP MACHE - PA SOU PAJ BLANCH ANKÒ -->
+      
       <a href="https://open.spotify.com/user/31tjmtdar45qgcpjpiwps5rqrici" target="_blank" rel="noopener" class="fm-btn">📻 PRO-MAX FM 106.5</a>
     </nav>
   </div>
@@ -163,7 +163,10 @@
           <div class="ai-feature" data-i18n="ai4">ASISTANS PLIZYÈ LANG</div>
         </div>
         <!-- KOREKSYON 404: PA ALE SOU ai-center.html KI PA EGZISTE ANKÒ - RETE SOU MENM PAJ LA -->
-        <a href="#ai-center" class="btn btn-primary" data-i18n="aiButton">AKSÈ AI CENTER SANTRAL</a>
+        <a data-dmp-link href="https://bss1815pro-maxdmp.com/ai-center?project=academy&amp;school=School%20of%20Technology&amp;lang=ht" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="aiButton">AKSÈ AI CENTER SANTRAL</a><div data-dmp-panel style="width:100%;min-width:0;grid-column:1/-1;margin:18px auto;max-width:780px;text-align:center;box-sizing:border-box">
+<a data-dmp-link href="https://bss1815pro-maxdmp.com/ai-center?project=academy&amp;school=School%20of%20Technology&amp;lang=ht" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#130900;color:#ffac57;border:1px solid #ff7900;border-radius:10px;padding:12px;font:bold 16px Arial;text-decoration:none">AI CENTER • PROF AVATAR ↗</a>
+<iframe title="BSS1815 AI — School of Technology" loading="lazy" referrerpolicy="no-referrer" src="https://bss1815pro-maxdmp.com/ai-center?project=academy&amp;school=School%20of%20Technology&amp;lang=ht&amp;embed=1" style="display:block;width:100%;height:530px;max-width:100%;margin:12px auto 0;border:1px solid #ff7900;border-radius:15px;box-sizing:border-box;background:#000"></iframe>
+</div>
         <br><br>
         <a href="https://open.spotify.com/user/31tjmtdar45qgcpjpiwps5rqrici" target="_blank" rel="noopener" class="btn fm-btn">📻 PRO-MAX FM 106.5</a>
       </div>
@@ -324,5 +327,21 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- END INDEX.HTML - PRO-MAX SCHOOL OF TECHNOLOGY - ORANGE APRICOT & BLACK FADE - DEVAN DEVAN NÈT -->
 
+<script>
+(()=>{
+ const frame=document.querySelector('[data-dmp-panel] iframe');
+ const links=document.querySelectorAll('a[data-dmp-link]');
+ function syncLanguage(){
+   const lang=document.documentElement.lang.split('-')[0].toLowerCase();
+   if(!['en','ht','fr'].includes(lang))return;
+   for(const el of [...links,frame]){
+     const key=el===frame?'src':'href', url=new URL(el[key]);
+     if(url.searchParams.get('lang')!==lang){url.searchParams.set('lang',lang);el[key]=url.href;}
+   }
+ }
+ syncLanguage();
+ new MutationObserver(syncLanguage).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
 </body>
 </html>
